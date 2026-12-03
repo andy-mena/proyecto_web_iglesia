@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Iglesia Cristiana del Dios Vivo",
+    "description": "Sitio web oficial de la Iglesia Cristiana del Dios Vivo. Conoce nuestros horarios, ministerios, prédicas y comunidad."
+  },
+  "nav": {
+    "churchName": "Iglesia Cristiana del Dios Vivo",
+    "links": {
+      "home": "Inicio",
+      "newHere": "Soy Nuevo",
+      "about": "Sobre Nosotros",
+      "ministries": "Ministerios",
+      "sermons": "Prédicas",
+      "contact": "Contacto"
+    },
+    "planVisit": "Planifica tu visita",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mainNavLabel": "Navegación principal",
+    "mobileNavLabel": "Navegación móvil",
+    "switchToEs": "Cambiar idioma a español",
+    "switchToEn": "Cambiar idioma a inglés"
+  },
+  "footer": {
+    "churchName": "Iglesia Cristiana del Dios Vivo",
+    "tagline": "Una comunidad de fe centrada en Cristo, comprometida con amar a Dios, servir a las familias y compartir el evangelio.",
+    "navigationTitle": "Navegación",
+    "visitTitle": "Horarios y Contacto",
+    "serviceTimesLabel": "Reuniones Dominicales",
+    "serviceTimesValue": "Domingos · 10:00 AM",
+    "locationLabel": "Ubicación",
+    "locationValue": "Por definir · Sede Central",
+    "copyright": "Iglesia Cristiana del Dios Vivo. Todos los derechos reservados."
+  },
+  "pages": {
+    "home": {
+      "eyebrow": "Bienvenidos a Casa",
+      "title": "Ama a Dios. Ama a las Personas.",
+      "subtitle": "Somos una iglesia cristocéntrica dedicada a adorar a Dios, edificar familias y servir a nuestra comunidad con esperanza."
+    },
+    "soyNuevo": {
+      "eyebrow": "Tu Primera Visita",
+      "title": "Soy Nuevo",
+      "subtitle": "Queremos que te sientas en casa desde el primer momento. Descubre qué esperar este domingo y cómo podemos recibirte."
+    },
+    "sobreNosotros": {
+      "eyebrow": "Nuestra Identidad",
+      "title": "Sobre Nosotros",
+      "subtitle": "Conoce nuestra historia, visión, valores fundamentales y el equipo pastoral que sirve a nuestra congregación."
+    },
+    "ministerios": {
+      "eyebrow": "Comunidad y Servicio",
+      "title": "Ministerios",
+      "subtitle": "Espacios diseñados para crecer en la fe y servir juntos en cada etapa de la vida: niños, jóvenes y adultos."
+    },
+    "predicas": {
+      "eyebrow": "Escucha y Crece",
+      "title": "Prédicas",
+      "subtitle": "Explora nuestras enseñanzas bíblicas recientes y revive cada mensaje para fortalecer tu caminar diario con Cristo."
+    },
+    "contacto": {
+      "eyebrow": "Estamos Contigo",
+      "title": "Contacto y Oración",
+      "subtitle": "¿Tienes una petición de oración o deseas comunicarte con nuestro equipo pastoral? Escríbenos, será un privilegio atenderte."
+    }
+  }
+}

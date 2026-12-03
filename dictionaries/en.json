@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Iglesia Cristiana del Dios Vivo",
+    "description": "Official website of Iglesia Cristiana del Dios Vivo. Explore our service times, ministries, sermons, and community."
+  },
+  "nav": {
+    "churchName": "Iglesia Cristiana del Dios Vivo",
+    "links": {
+      "home": "Home",
+      "newHere": "I'm New",
+      "about": "About Us",
+      "ministries": "Ministries",
+      "sermons": "Sermons",
+      "contact": "Contact"
+    },
+    "planVisit": "Plan Your Visit",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNavLabel": "Main navigation",
+    "mobileNavLabel": "Mobile navigation",
+    "switchToEs": "Switch language to Spanish",
+    "switchToEn": "Switch language to English"
+  },
+  "footer": {
+    "churchName": "Iglesia Cristiana del Dios Vivo",
+    "tagline": "A Christ-centered community of faith committed to loving God, serving families, and sharing the hope of the Gospel.",
+    "navigationTitle": "Navigation",
+    "visitTitle": "Service Times & Info",
+    "serviceTimesLabel": "Sunday Worship",
+    "serviceTimesValue": "Sundays · 10:00 AM",
+    "locationLabel": "Location",
+    "locationValue": "To be announced · Main Campus",
+    "copyright": "Iglesia Cristiana del Dios Vivo. All rights reserved."
+  },
+  "pages": {
+    "home": {
+      "eyebrow": "Welcome Home",
+      "title": "Love God. Love People.",
+      "subtitle": "We are a Christ-centered church dedicated to worshipping God, strengthening families, and serving our community with hope."
+    },
+    "soyNuevo": {
+      "eyebrow": "Your First Visit",
+      "title": "I'm New",
+      "subtitle": "We want you to feel right at home from the moment you arrive. Learn what to expect this Sunday and how we can welcome you."
+    },
+    "sobreNosotros": {
+      "eyebrow": "Our Identity",
+      "title": "About Us",
+      "subtitle": "Discover our story, vision, core values, and the pastoral team serving our congregation."
+    },
+    "ministerios": {
+      "eyebrow": "Community & Service",
+      "title": "Ministries",
+      "subtitle": "Spaces designed to grow in faith and serve together at every stage of life: kids, youth, and adults."
+    },
+    "predicas": {
+      "eyebrow": "Watch & Listen",
+      "title": "Sermons",
+      "subtitle": "Explore our recent biblical teachings and revisit each message to strengthen your daily walk with Christ."
+    },
+    "contacto": {
+      "eyebrow": "We Are With You",
+      "title": "Contact & Prayer",
+      "subtitle": "Do you have a prayer request or want to reach our pastoral team? Send us a message—it will be our privilege to connect with you."
+    }
+  }
+}
