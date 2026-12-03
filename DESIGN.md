@@ -64,81 +64,81 @@ colors:
   border-dark: '#374151'
 typography:
   display-hero:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 56px
-    fontWeight: '800'
+    fontWeight: '700'
     lineHeight: 64px
     letterSpacing: -0.03em
   display-hero-mobile:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 36px
-    fontWeight: '800'
+    fontWeight: '700'
     lineHeight: 44px
     letterSpacing: -0.02em
   headline-xl:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 40px
-    fontWeight: '800'
+    fontWeight: '700'
     lineHeight: 48px
     letterSpacing: -0.02em
   headline-xl-mobile:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 28px
     fontWeight: '700'
     lineHeight: 36px
     letterSpacing: -0.01em
   headline-lg:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 32px
     fontWeight: '700'
     lineHeight: 40px
     letterSpacing: -0.01em
   headline-md:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 24px
     fontWeight: '700'
     lineHeight: 32px
   headline-sm:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 20px
     fontWeight: '600'
     lineHeight: 28px
   title-card:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 18px
     fontWeight: '700'
     lineHeight: 24px
   body-lg:
-    fontFamily: Inter
+    fontFamily: Source Sans 3
     fontSize: 18px
     fontWeight: '400'
     lineHeight: 28px
   body-md:
-    fontFamily: Inter
+    fontFamily: Source Sans 3
     fontSize: 16px
     fontWeight: '400'
     lineHeight: 24px
   body-sm:
-    fontFamily: Inter
+    fontFamily: Source Sans 3
     fontSize: 14px
     fontWeight: '400'
     lineHeight: 20px
   label-uppercase:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 12px
     fontWeight: '700'
     lineHeight: 16px
-    letterSpacing: 0.12em
+    letterSpacing: 0.1em
   button-text:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 14px
     fontWeight: '700'
     lineHeight: 20px
     letterSpacing: 0.02em
   ticker-text:
-    fontFamily: Montserrat
+    fontFamily: Lora
     fontSize: 48px
-    fontWeight: '900'
+    fontWeight: '700'
     lineHeight: 56px
     letterSpacing: -0.02em
 rounded:
@@ -165,7 +165,7 @@ spacing:
 
 ## Brand & Style
 
-This design system delivers a bold, modern, and high-impact digital presence inspired by the energetic visual communication of contemporary ministries. It synthesizes geometric typography, immersive dark photographic sections, dynamic marquee banners, and structured content cards into an experience that feels welcoming, reverent, and forward-looking.
+This design system delivers a bold, modern, and high-impact digital presence inspired by the energetic visual communication of contemporary ministries. It synthesizes editorial serif typography, immersive dark photographic sections, dynamic marquee banners, and structured content cards into an experience that feels welcoming, reverent, and forward-looking.
 
 The system addresses both seekers looking for a welcoming home and active congregants seeking discipleship, event details, and service streams. It moves away from dated traditional church aesthetics, adopting an impactful editorial stance: massive uppercase display headlines, rich photographic overlays, and intentional bursts of crimson and gold against deep slate navy foundations.
 
@@ -182,11 +182,11 @@ The palette establishes an immediate tension between the deep, reverent weight o
 
 ## Typography
 
-The typographic hierarchy is defined by high-impact geometric structuralism paired with crisp, functional legibility. 
+The typographic hierarchy is defined by warm editorial elegance paired with crisp, functional legibility. 
 
-- **Display & Headlines (`Montserrat`)**: Rendered in heavy weights (700 and 800) with slight negative tracking for punchy presence. Display statements ("Love God. Love People. Change the World.") command attention with uncompromising solidity.
-- **Body (`Inter`)**: Neutral, tall x-height sans-serif providing optimal legibility across desktop screens and mobile church apps. Used for sermons, sermon notes, and ministry narratives.
-- **Labels & Super-Headlines (`Montserrat`)**: Styled uppercase with generous letter tracking (`0.12em`) to introduce sections such as `LATEST HAPPENINGS` or `WATCH & LISTEN`.
+- **Display & Headlines (`Lora`)**: Rendered in weights 600 and 700 with slight negative tracking for a reverent, editorial presence. Display statements ("Love God. Love People. Change the World.") command attention with quiet authority.
+- **Body (`Source Sans 3`)**: Humanist, tall x-height sans-serif providing optimal legibility across desktop screens and mobile church apps. Used for sermons, sermon notes, and ministry narratives.
+- **Labels & Super-Headlines (`Lora`)**: Styled uppercase with generous letter tracking (`0.1em`) to introduce sections such as `LATEST HAPPENINGS` or `WATCH & LISTEN`.
 - **Marquee/Ticker Type**: Outsized 48px to 64px display tokens deployed either as solid fills or hollow outlines (`-webkit-text-stroke: 1px`) to create rhythmic horizontal banners.
 
 ## Layout & Spacing
@@ -221,19 +221,19 @@ The design adopts a cohesive **Soft (`1`)** roundedness setting.
 ## Components
 
 ### Buttons
-- **Primary Button**: Solid crimson background (`#9B0000`), white uppercase/semi-bold Montserrat text, `0.25rem` radius, `0.75rem 1.5rem` padding. Hover shifts to `#7D0000`.
+- **Primary Button**: Solid crimson background (`#9B0000`), white uppercase/semi-bold Lora text, `0.25rem` radius, `0.75rem 1.5rem` padding. Hover shifts to `#7D0000`.
 - **Secondary Button (Gold)**: Solid warm gold background (`#C19A2D`), white text, used for high-importance secondary actions like theological statements or donations.
 - **Dark Inverted Outline**: 2px solid white border, transparent background, white text with trailing right-arrow icon (`→`). Used directly over photographic and dark navy hero sections.
 
 ### Event & Ministry Cards
-- **Photo Overlay Cards**: Full vertical aspect image (3:4 ratio) featuring a rich gradient overlay, bold white Montserrat title anchored to the lower quadrant, and a bottom-aligned primary button or text-link.
+- **Photo Overlay Cards**: Full vertical aspect image (3:4 ratio) featuring a rich gradient overlay, bold white Lora title anchored to the lower quadrant, and a bottom-aligned primary button or text-link.
 - **Schedule Cards**: Solid white background, 1px `#E5E7EB` border, featuring a graphic header block, event title, date metadata accompanied by calendar glyphs, and a bottom utility button.
 
 ### Ticker / Marquee Ribbons
 - Full-bleed horizontal scrolling ribbon alternating between solid black/white and outlined uppercase text ("WELCOME HOME", "JOIN US THIS SUNDAY"). Serves as a dynamic visual divider between high-density content blocks.
 
 ### Input Fields & Forms
-- Inset light gray background (`#F9FAFB`) with 1px border (`#D1D5DB`). On focus, shifts to a 1px border with a soft 2px ring in primary crimson (`#9B0000`). Labels sit above in uppercase `12px` Montserrat.
+- Inset light gray background (`#F9FAFB`) with 1px border (`#D1D5DB`). On focus, shifts to a 1px border with a soft 2px ring in primary crimson (`#9B0000`). Labels sit above in uppercase `12px` Lora.
 
 ### Sermon & Media Players
 - Dark-themed card (`#1F2937`) with embedded 16:9 thumbnail, progress scrubber styled in warm gold (`#C19A2D`), and floating play trigger badge with 4px corner radius.
