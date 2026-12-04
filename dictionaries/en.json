@@ -19,18 +19,38 @@
     "mainNavLabel": "Main navigation",
     "mobileNavLabel": "Mobile navigation",
     "switchToEs": "Switch language to Spanish",
-    "switchToEn": "Switch language to English"
+    "switchToEn": "Switch language to English",
+    "languageSelectorLabel": "Language selector"
   },
   "footer": {
     "churchName": "Iglesia Cristiana del Dios Vivo",
-    "tagline": "A Christ-centered community of faith committed to loving God, serving families, and sharing the hope of the Gospel.",
+    "tagline": "A vibrant and welcoming community of faith committed to proclaiming the truths of the Gospel and making disciples of Jesus Christ.",
+    "social": {
+      "facebook": "Facebook",
+      "youtube": "YouTube",
+      "instagram": "Instagram"
+    },
     "navigationTitle": "Navigation",
-    "visitTitle": "Service Times & Info",
-    "serviceTimesLabel": "Sunday Worship",
-    "serviceTimesValue": "Sundays · 10:00 AM",
-    "locationLabel": "Location",
-    "locationValue": "To be announced · Main Campus",
-    "copyright": "Iglesia Cristiana del Dios Vivo. All rights reserved."
+    "visitTitle": "Schedule & Location",
+    "serviceTimesLabel": "Sunday Services",
+    "serviceTimesValue": "10:00 AM",
+    "bibleStudyLabel": "Bible Study & Prayer",
+    "bibleStudyValue": "Wednesdays 7:30 PM",
+    "locationLabel": "Main Auditorium",
+    "locationValue": "1204 Central Ave, North District",
+    "prayer": {
+      "title": "Prayer Requests",
+      "description": "Need prayer support? Our pastoral and ministry team prays continuously for you and your family.",
+      "cta": "Request Prayer",
+      "pastoralLineLabel": "Pastoral Line:",
+      "pastoralLineValue": "(800) 555-3467"
+    },
+    "copyright": "Iglesia Cristiana del Dios Vivo. All rights reserved.",
+    "bottomLinks": {
+      "contact": "Contact",
+      "faq": "FAQ",
+      "privacy": "Privacy"
+    }
   },
   "pages": {
     "home": {
@@ -62,6 +82,143 @@
       "eyebrow": "We Are With You",
       "title": "Contact & Prayer",
       "subtitle": "Do you have a prayer request or want to reach our pastoral team? Send us a message—it will be our privilege to connect with you."
+    }
+  },
+  "homePage": {
+    "hero": {
+      "churchPrefix": "IGLESIA",
+      "churchName": "CRISTIANA",
+      "churchSuffix": "DEL DIOS VIVO",
+      "motto": "A place of faith, fellowship, and hope in Christ.",
+      "description": "We invite you to worship with us and become an active part of our community of faith, growing together in the light of the living Word.",
+      "cta": "Plan Your Visit",
+      "placeholderTag": "Official sanctuary photography pending"
+    },
+    "welcome": {
+      "statement": "At Iglesia Cristiana del Dios Vivo, faith and fellowship unite in worship, prayer, and brotherhood. We invite you to join and become part of our spiritual family.",
+      "subtitle": "A place of prayer and shared life."
+    },
+    "story": {
+      "eyebrow": "About Us",
+      "title": "Our Story & Mission",
+      "paragraph1": "Iglesia Cristiana del Dios Vivo has been a refuge of faith, restoration, and warmth for entire families across generations. Founded upon the unchanging principles of Holy Scripture, our deepest longing is to lead every person into a living, transforming relationship with God.",
+      "paragraph2": "Through biblical study, intercessory prayer, and loving support, we cultivate a community rooted in Christ's love and ready to serve our neighbors at all times.",
+      "cta": "Learn More",
+      "placeholderLabel": "Official congregation photography"
+    },
+    "worship": {
+      "eyebrow": "Schedules & Gatherings",
+      "title": "Join Us in Worship",
+      "subtitle": "We welcome you with open arms at each of our weekly gatherings.",
+      "cards": [
+        {
+          "title": "Sunday Service",
+          "schedule": "10:00 AM & 12:00 PM"
+        },
+        {
+          "title": "Morning Prayer",
+          "schedule": "8:00 AM (Monday - Saturday)"
+        },
+        {
+          "title": "Bible Study & Reflection",
+          "schedule": "7:00 PM (Wednesday)"
+        },
+        {
+          "title": "Vigils & Special Nights",
+          "schedule": "Per monthly calendar"
+        }
+      ],
+      "ticker": [
+        "Main Service: Sundays 10:00 AM",
+        "Main Campus · Welcome Home",
+        "Everyone is welcome to share in fellowship",
+        "Sunday Livestream Available"
+      ]
+    },
+    "events": {
+      "eyebrow": "Get Involved",
+      "title": "Events & Gatherings",
+      "subtitle": "Discover the upcoming activities in our church community.",
+      "detailsCta": "View details",
+      "allCta": "View all events",
+      "items": [
+        {
+          "title": "Youth Worship Night",
+          "description": "A time of worship, unity, and fellowship for youth and students.",
+          "date": "September 12 · 6:00 PM - 8:30 PM"
+        },
+        {
+          "title": "Leaders & Bible Groups Gathering",
+          "description": "Strengthen your spirit through shared prayer and Scripture study.",
+          "date": "September 18 · 7:00 PM - 9:00 PM"
+        },
+        {
+          "title": "Community Outreach Day",
+          "description": "Bringing hope, food, and the Gospel to families in need.",
+          "date": "September 25 · 9:00 AM - 1:00 PM"
+        }
+      ]
+    },
+    "ministries": {
+      "title": "Our Ministries",
+      "subtitle": "Spaces designed to serve, grow, and flourish in every season of life.",
+      "cta": "View all ministries",
+      "cards": [
+        { "title": "Youth Ministry" },
+        { "title": "Adult Ministry" },
+        { "title": "Life Groups" },
+        { "title": "Prayer Ministry" }
+      ]
+    },
+    "sermons": {
+      "eyebrow": "Spiritual Nourishment",
+      "title": "Sermons Online",
+      "subtitle": "Build your faith and go deeper in God's Word through our Sunday messages and teachings.",
+      "cta": "View all sermons",
+      "items": [
+        {
+          "series": "Series: Restoration",
+          "title": "Peace in the Midst of the Storm",
+          "description": "Learn to rest completely in Christ's promises during seasons of trial.",
+          "speaker": "Lead Pastor",
+          "date": "Sep 10"
+        },
+        {
+          "series": "Life of Faith",
+          "title": "The Power of Fervent Prayer",
+          "description": "Discover spiritual intimacy and God's response to a sincere cry.",
+          "speaker": "Associate Pastor",
+          "date": "Sep 03"
+        },
+        {
+          "series": "Brotherly Fellowship",
+          "title": "Walking in Love and Grace",
+          "description": "How to build strong relationships inspired by the grace of the Gospel.",
+          "speaker": "Pastoral Leadership",
+          "date": "Aug 27"
+        },
+        {
+          "series": "Doctrine & Life",
+          "title": "The Eternal Purpose of God",
+          "description": "Understand the redemptive plan of salvation and its impact on daily life.",
+          "speaker": "Lead Pastor",
+          "date": "Aug 20"
+        }
+      ]
+    },
+    "verse": {
+      "quote": "“Behold, how good and how pleasant it is for brethren to dwell together in unity!”",
+      "reference": "Psalm 133:1"
+    },
+    "contactCta": {
+      "eyebrow": "Community & Family",
+      "title": "We'd love to hear from you",
+      "subtitle": "Whether you are new in town, have questions about our gatherings, or need personal prayer, we are here to walk with you.",
+      "primaryCta": "Plan Your Visit",
+      "secondaryCta": "Contact Us"
+    },
+    "gallery": {
+      "label": "Congregation gallery"
     }
   }
 }

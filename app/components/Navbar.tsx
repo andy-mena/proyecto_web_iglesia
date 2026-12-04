@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -12,7 +11,7 @@ interface NavbarProps {
 }
 
 const linkBaseClasses =
-  "rounded px-3 py-2 font-heading text-xs font-bold uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
+  "font-heading text-xs font-bold uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
 
 function MenuIcon() {
   return (
@@ -85,28 +84,11 @@ export default function Navbar({ lang, dict }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border-subtle bg-bg-canvas">
-      <div className="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 px-4 py-3 md:px-8 md:py-4">
-        <Link
-          href={`/${lang}`}
-          className="flex shrink-0 items-center gap-3 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
-        >
-          <Image
-            src="/logo.png"
-            alt={dict.nav.churchName}
-            width={44}
-            height={44}
-            className="h-10 w-auto md:h-11"
-            priority
-          />
-          <span className="hidden font-heading text-sm font-bold tracking-tight text-navy-deep sm:inline-block">
-            {dict.nav.churchName}
-          </span>
-        </Link>
-
+    <header className="absolute top-0 left-0 z-50 w-full bg-transparent">
+      <div className="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 px-4 py-4 md:px-8 md:py-5">
         <nav
           aria-label={dict.nav.mainNavLabel}
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-2 lg:flex"
         >
           {navLinks.map(({ href, label, exact }) => {
             const active = isActive(href, exact);
@@ -118,8 +100,8 @@ export default function Navbar({ lang, dict }: NavbarProps) {
                 aria-current={active ? "page" : undefined}
                 className={`${linkBaseClasses} ${
                   active
-                    ? "text-crimson-primary underline decoration-crimson-primary decoration-2 underline-offset-8"
-                    : "text-navy-deep hover:bg-bg-subtle hover:text-crimson-primary"
+                    ? "rounded-full bg-crimson-primary px-4 py-1.5 text-white hover:bg-crimson-hover"
+                    : "rounded px-3 py-1.5 text-white/90 hover:bg-white/10 hover:text-white"
                 }`}
               >
                 {label}
@@ -128,66 +110,60 @@ export default function Navbar({ lang, dict }: NavbarProps) {
           })}
         </nav>
 
-        <div className="flex items-center gap-2.5 sm:gap-3">
-          <div
-            role="group"
-            aria-label="Selector de idioma"
-            className="flex items-center rounded border border-border-subtle bg-bg-subtle font-heading text-xs font-bold"
-          >
-            <Link
-              href={getLocaleHref("es")}
-              aria-current={lang === "es" ? "true" : undefined}
-              aria-label={dict.nav.switchToEs}
-              className={`rounded-l px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
-                lang === "es"
-                  ? "bg-navy-deep text-white"
-                  : "text-navy-deep hover:text-crimson-primary"
-              }`}
-            >
-              ES
-            </Link>
-            <Link
-              href={getLocaleHref("en")}
-              aria-current={lang === "en" ? "true" : undefined}
-              aria-label={dict.nav.switchToEn}
-              className={`rounded-r px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
-                lang === "en"
-                  ? "bg-navy-deep text-white"
-                  : "text-navy-deep hover:text-crimson-primary"
-              }`}
-            >
-              EN
-            </Link>
-          </div>
+        <button
+          type="button"
+          onClick={() => setIsMenuOpen((open) => !open)}
+          aria-expanded={isMenuOpen}
+          aria-controls="mobile-menu"
+          aria-label={isMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}
+          className="rounded p-2 text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm lg:hidden"
+        >
+          {isMenuOpen ? <CloseIcon /> : <MenuIcon />}
+        </button>
 
+        <div
+          role="group"
+          aria-label={dict.nav.languageSelectorLabel}
+          className="flex items-center rounded border border-white/25 bg-white/10 font-heading text-xs font-bold text-white backdrop-blur-sm"
+        >
           <Link
-            href={`/${lang}/soy-nuevo`}
-            className="hidden rounded bg-crimson-primary px-4 py-2.5 font-heading text-xs font-bold uppercase tracking-[0.04em] text-white transition-colors hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm sm:inline-flex"
+            href={getLocaleHref("es")}
+            aria-current={lang === "es" ? "true" : undefined}
+            aria-label={dict.nav.switchToEs}
+            className={`rounded-l px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
+              lang === "es"
+                ? "bg-crimson-primary text-white"
+                : "text-white/80 hover:bg-white/10 hover:text-white"
+            }`}
           >
-            {dict.nav.planVisit}
+            ES
           </Link>
-
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen((open) => !open)}
-            aria-expanded={isMenuOpen}
-            aria-controls="mobile-menu"
-            aria-label={isMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}
-            className="rounded p-2 text-navy-deep transition-colors hover:bg-bg-subtle hover:text-crimson-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm lg:hidden"
+          <span aria-hidden="true" className="text-white/30">
+            |
+          </span>
+          <Link
+            href={getLocaleHref("en")}
+            aria-current={lang === "en" ? "true" : undefined}
+            aria-label={dict.nav.switchToEn}
+            className={`rounded-r px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
+              lang === "en"
+                ? "bg-crimson-primary text-white"
+                : "text-white/80 hover:bg-white/10 hover:text-white"
+            }`}
           >
-            {isMenuOpen ? <CloseIcon /> : <MenuIcon />}
-          </button>
+            EN
+          </Link>
         </div>
       </div>
 
       {isMenuOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-border-subtle bg-bg-canvas shadow-[0_4px_12px_rgba(0,0,0,0.06)] lg:hidden"
+          className="border-t border-white/10 bg-navy-deep shadow-lg lg:hidden"
         >
           <nav
             aria-label={dict.nav.mobileNavLabel}
-            className="mx-auto flex max-w-[1280px] flex-col gap-1 px-4 py-4 md:px-8"
+            className="mx-auto flex max-w-[1280px] flex-col gap-1.5 px-4 py-4 md:px-8"
           >
             {navLinks.map(({ href, label, exact }) => {
               const active = isActive(href, exact);
@@ -198,24 +174,16 @@ export default function Navbar({ lang, dict }: NavbarProps) {
                   href={href}
                   onClick={() => setIsMenuOpen(false)}
                   aria-current={active ? "page" : undefined}
-                  className={`${linkBaseClasses} py-3 ${
+                  className={`${linkBaseClasses} rounded px-4 py-3 ${
                     active
                       ? "bg-crimson-primary text-white"
-                      : "text-navy-deep hover:bg-bg-subtle hover:text-crimson-primary"
+                      : "text-white/90 hover:bg-white/10 hover:text-white"
                   }`}
                 >
                   {label}
                 </Link>
               );
             })}
-
-            <Link
-              href={`/${lang}/soy-nuevo`}
-              onClick={() => setIsMenuOpen(false)}
-              className="mt-2 rounded bg-crimson-primary px-4 py-3 text-center font-heading text-xs font-bold uppercase tracking-[0.04em] text-white transition-colors hover:bg-crimson-hover sm:hidden"
-            >
-              {dict.nav.planVisit}
-            </Link>
           </nav>
         </div>
       )}
