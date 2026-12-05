@@ -164,10 +164,18 @@
       "subtitle": "Espacios diseñados para servir, crecer y florecer en cada etapa de la vida.",
       "cta": "Ver todos los ministerios",
       "cards": [
-        { "title": "Ministerio Juvenil" },
-        { "title": "Ministerio de Adultos" },
-        { "title": "Grupos de Vida" },
-        { "title": "Ministerio de Oración" }
+        {
+          "title": "Ministerio Juvenil"
+        },
+        {
+          "title": "Ministerio de Adultos"
+        },
+        {
+          "title": "Grupos de Vida"
+        },
+        {
+          "title": "Ministerio de Oración"
+        }
       ]
     },
     "sermons": {
@@ -219,6 +227,143 @@
     },
     "gallery": {
       "label": "Galería de la congregación"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "Sobre Nosotros",
+      "subtitle": "Conoce nuestra historia, nuestra fe y el propósito que Dios ha puesto en nuestro corazón como familia espiritual.",
+      "photoAlt": "Congregación reunida en comunión y adoración"
+    },
+    "belief": {
+      "eyebrow": "Equipando a las personas para ser como Jesús",
+      "title": "Creemos que seguir a Jesús hace que la vida sea infinitamente mejor",
+      "intro": "No significa que todo será perfecto o libre de tormentas, pero la vida cobra verdadero sentido y dirección cuando caminas junto al Maestro. Ya sea que hayas crecido en la iglesia o sea la primera vez que te acercas a la fe, nuestro anhelo es ofrecerte un hogar seguro donde descubras todo lo que Dios diseñó para ti.",
+      "quoteBox": {
+        "label": "Un principio de gracia",
+        "quote": "“Creemos firmemente que Dios desea algo PARA TI, no demandar algo DE TI.”",
+        "description": "Nos enfocamos en nutrir tu espíritu, sanar tus heridas y guiar tus pasos a través de las Escrituras, libres de ataduras legalistas y llenos del poder del Espíritu Santo."
+      },
+      "cards": [
+        {
+          "title": "Nuestra Misión",
+          "description": "Formar discípulos maduros, apasionados por la Palabra de Dios y capacitados para servir a su prójimo."
+        },
+        {
+          "title": "Nuestra Visión",
+          "description": "Ser una comunidad multigeneracional faro de esperanza, restauración y reconciliación en la ciudad."
+        },
+        {
+          "title": "Nuestros Valores",
+          "description": "Acompañarte fielmente con gracia, apertura y verdad en cada temporada de tu peregrinaje espiritual."
+        }
+      ],
+      "photoAlt": "Familia de la iglesia compartiendo en comunión",
+      "verseOverlay": {
+        "reference": "Efesios 4:12",
+        "quote": "“A fin de perfeccionar a los santos para la obra del ministerio, para la edificación del cuerpo de Cristo.”"
+      }
+    },
+    "history": {
+      "eyebrow": "Un lugar para llamar hogar",
+      "title": "De un pequeño salón de oración a una familia viva y vibrante",
+      "paragraph1": "Sabemos lo abrumador que puede ser encontrar una congregación donde no te sientas juzgado, sino guiado con amor genuino hacia Cristo. La Iglesia Cristiana del Dios Vivo nació con una convicción clara: despojarnos de toda hipocresía religiosa y construir una comunidad real, compasiva y comprometida con el poder de la Palabra Viva.",
+      "paragraph2": "Vivir la fe sin el respaldo de una comunidad fraterna se torna solitario y frágil. Creemos que juntos construimos familias más firmes, matrimonios sanos, hijos con propósito y vidas fundamentadas en la roca eterna. Aquí no necesitas pretender ser perfecto: ven tal y como eres, y déjate abrazar por una familia que te ama.",
+      "badge": {
+        "code": "DV",
+        "title": "Corrientes de Agua Viva",
+        "subtitle": "Valores Cristianos · Sirviendo con fidelidad"
+      },
+      "photoAlt": "Celebración y adoración de la congregación",
+      "photoCaption": "Celebrando vidas redimidas y restauradas",
+      "promise": {
+        "eyebrow": "Nuestra promesa colectiva",
+        "title": "Autenticidad & Gracia",
+        "description": "Nunca seremos una cosa en el púlpito y otra diferente fuera de él. Seremos transparentes, enseñables y humildes en todo trato mutuo."
+      }
+    },
+    "values": {
+      "eyebrow": "Principios del Reino",
+      "title": "Nuestros Valores Fundamentales",
+      "subtitle": "Esto es por lo que deseamos ser conocidos. Los fundamentos bíblicos innegociables que guían cada decisión, sermón y ministerio.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Amor Incondicional",
+          "reference": "Juan 13:34-35",
+          "description": "Amamos como Cristo nos amó primero: con misericordia, paciencia y brazos abiertos hacia toda persona, sin distinción ni prejuicios."
+        },
+        {
+          "number": "02",
+          "title": "Generosidad Desinteresada",
+          "reference": "1 Juan 3:16-18",
+          "description": "Damos con alegría de nuestro tiempo, talentos y recursos para bendecir a nuestra comunidad y sostener la obra de Dios."
+        },
+        {
+          "number": "03",
+          "title": "Impulsados por la Intimidad con Dios",
+          "reference": "Juan 15:4",
+          "description": "Todo ministerio y servicio nace de permanecer en la presencia del Señor a través de la oración diaria y la adoración sincera."
+        },
+        {
+          "number": "04",
+          "title": "Humildes y Auténticos",
+          "reference": "Santiago 2:14",
+          "description": "Caminamos en transparencia, reconociendo nuestra necesidad continua de la gracia de Dios y sirviendo con un corazón sencillo."
+        },
+        {
+          "number": "05",
+          "title": "Obediencia Valiente",
+          "reference": "Juan 14:23",
+          "description": "Respondemos con fe y valentía al llamado de las Escrituras, confiando en la fidelidad de Dios aun cuando el camino exige sacrificio."
+        },
+        {
+          "number": "06",
+          "title": "Sembradores Fieles",
+          "reference": "Mateo 9:35-38",
+          "description": "Invertimos con constancia en la semilla del Evangelio, sembrando esperanza y compasión en cada hogar y vecindario."
+        },
+        {
+          "number": "07",
+          "title": "Formadores Intencionales",
+          "reference": "2 Timoteo 3:16",
+          "description": "Equipamos a cada creyente mediante la enseñanza bíblica sólida y el discipulado cercano para que cumpla su propósito en Cristo."
+        },
+        {
+          "number": "08",
+          "title": "Lealtad Suprema a la Gran Comisión",
+          "reference": "Mateo 28:19",
+          "description": "Vivimos enfocados en compartir las buenas nuevas de salvación, haciendo discípulos en nuestra ciudad y hasta lo último de la tierra."
+        }
+      ]
+    },
+    "leadership": {
+      "eyebrow": "Corazón pastoral · Servicio desinteresado",
+      "title": "Nuestro Equipo Pastoral y Liderazgo",
+      "subtitle": "Líderes consagrados a pastorear, equipar y servir a la congregación con dedicación e integridad de corazón.",
+      "contactLabel": "Contactar",
+      "members": [
+        {
+          "role": "Pastor Principal",
+          "name": "Pr. Samuel Morales",
+          "bio": "“Nuestra pasión es que experimentes el amor real de Dios y camines con propósito cada día.”"
+        },
+        {
+          "role": "Pastora Asociada",
+          "name": "Pra. Elena de Morales",
+          "bio": "“Construir familias sanas y orantes es el cimiento de una iglesia viva y reconciliada.”"
+        },
+        {
+          "role": "Alabanza y Adoración",
+          "name": "Pr. David Restrepo",
+          "bio": "“Adorar en espíritu y en verdad abre las puertas para la manifestación del poder de Dios.”"
+        },
+        {
+          "role": "Discipulado y Niños",
+          "name": "Dra. Claudia Varela",
+          "bio": "“Formar intencionalmente a la próxima generación es el mayor legado de amor.”"
+        }
+      ]
     }
   }
 }

@@ -164,10 +164,18 @@
       "subtitle": "Spaces designed to serve, grow, and flourish in every season of life.",
       "cta": "View all ministries",
       "cards": [
-        { "title": "Youth Ministry" },
-        { "title": "Adult Ministry" },
-        { "title": "Life Groups" },
-        { "title": "Prayer Ministry" }
+        {
+          "title": "Youth Ministry"
+        },
+        {
+          "title": "Adult Ministry"
+        },
+        {
+          "title": "Life Groups"
+        },
+        {
+          "title": "Prayer Ministry"
+        }
       ]
     },
     "sermons": {
@@ -219,6 +227,143 @@
     },
     "gallery": {
       "label": "Congregation gallery"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "About Us",
+      "subtitle": "Discover our story, our faith, and the purpose God has placed in our hearts as a spiritual family.",
+      "photoAlt": "Congregation gathered in fellowship and worship"
+    },
+    "belief": {
+      "eyebrow": "Equipping people to be like Jesus",
+      "title": "We believe following Jesus makes life infinitely better",
+      "intro": "It does not mean life will be free of storms, but life finds true meaning and direction when you walk with the Master. Whether you grew up in church or are exploring faith for the very first time, our sincere desire is to offer a safe home where you discover all God designed for you.",
+      "quoteBox": {
+        "label": "A principle of grace",
+        "quote": "“We firmly believe God wants something FOR YOU, not to demand something FROM YOU.”",
+        "description": "We focus on nourishing your spirit, healing wounds, and guiding your steps through Scripture—free from legalism and filled with the power of the Holy Spirit."
+      },
+      "cards": [
+        {
+          "title": "Our Mission",
+          "description": "To form mature disciples who are passionate about God's Word and equipped to serve their neighbors."
+        },
+        {
+          "title": "Our Vision",
+          "description": "To be a multigenerational community shining as a beacon of hope, restoration, and reconciliation in our city."
+        },
+        {
+          "title": "Our Values",
+          "description": "To walk faithfully alongside you with grace, openness, and truth in every season of your spiritual journey."
+        }
+      ],
+      "photoAlt": "Church family sharing in warm fellowship",
+      "verseOverlay": {
+        "reference": "Ephesians 4:12",
+        "quote": "“To equip the saints for the work of ministry, for building up the body of Christ.”"
+      }
+    },
+    "history": {
+      "eyebrow": "A place to call home",
+      "title": "From a small prayer room to a vibrant, living family",
+      "paragraph1": "We know how overwhelming it can be to find a congregation where you do not feel judged, but genuinely guided toward Christ in love. Iglesia Cristiana del Dios Vivo was born with a clear conviction: to lay aside religious hypocrisy and build a real, compassionate community anchored in the living Word.",
+      "paragraph2": "Living out faith without the support of a spiritual family becomes lonely and fragile. Together we build stronger families, healthy marriages, purposeful children, and lives founded on the eternal Rock. You do not have to pretend to be perfect here—come as you are and be embraced by a family that loves you.",
+      "badge": {
+        "code": "DV",
+        "title": "Streams of Living Water",
+        "subtitle": "Christian Values · Serving faithfully"
+      },
+      "photoAlt": "Congregation celebrating and worshipping together",
+      "photoCaption": "Celebrating redeemed and restored lives",
+      "promise": {
+        "eyebrow": "Our collective promise",
+        "title": "Authenticity & Grace",
+        "description": "We will never be one thing on the pulpit and another outside of it. We commit to being transparent, teachable, and humble in how we treat one another."
+      }
+    },
+    "values": {
+      "eyebrow": "Kingdom Principles",
+      "title": "Our Core Values",
+      "subtitle": "This is what we desire to be known for—the non-negotiable biblical foundations that guide every decision, sermon, and ministry.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Unconditional Love",
+          "reference": "John 13:34-35",
+          "description": "We love as Christ first loved us: with mercy, patience, and open arms toward every person, without distinction or prejudice."
+        },
+        {
+          "number": "02",
+          "title": "Selfless Generosity",
+          "reference": "1 John 3:16-18",
+          "description": "We give joyfully of our time, talents, and resources to bless our community and advance the work of God."
+        },
+        {
+          "number": "03",
+          "title": "Driven by Intimacy with God",
+          "reference": "John 15:4",
+          "description": "Every ministry and act of service flows from abiding in the Lord's presence through daily prayer and sincere worship."
+        },
+        {
+          "number": "04",
+          "title": "Humble and Authentic",
+          "reference": "James 2:14",
+          "description": "We walk in transparency, acknowledging our continual need for God's grace and serving with a humble heart."
+        },
+        {
+          "number": "05",
+          "title": "Courageous Obedience",
+          "reference": "John 14:23",
+          "description": "We respond with faith and courage to the call of Scripture, trusting God's faithfulness even when obedience requires sacrifice."
+        },
+        {
+          "number": "06",
+          "title": "Faithful Sowers",
+          "reference": "Matthew 9:35-38",
+          "description": "We invest steadily in sowing the seed of the Gospel, bringing hope and compassion to every home and neighborhood."
+        },
+        {
+          "number": "07",
+          "title": "Intentional Equippers",
+          "reference": "2 Timothy 3:16",
+          "description": "We equip every believer through sound biblical teaching and close discipleship so they can fulfill their purpose in Christ."
+        },
+        {
+          "number": "08",
+          "title": "Supreme Loyalty to the Great Commission",
+          "reference": "Matthew 28:19",
+          "description": "We live focused on sharing the good news of salvation, making disciples in our city and to the ends of the earth."
+        }
+      ]
+    },
+    "leadership": {
+      "eyebrow": "Pastoral heart · Selfless service",
+      "title": "Our Pastoral & Leadership Team",
+      "subtitle": "Leaders consecrated to shepherd, equip, and serve the congregation with dedication and integrity of heart.",
+      "contactLabel": "Connect",
+      "members": [
+        {
+          "role": "Lead Pastor",
+          "name": "Ps. Samuel Morales",
+          "bio": "“Our passion is that you experience God's real love and walk in purpose every single day.”"
+        },
+        {
+          "role": "Associate Pastor",
+          "name": "Ps. Elena de Morales",
+          "bio": "“Building healthy, praying families is the foundation of a living and reconciled church.”"
+        },
+        {
+          "role": "Worship & Arts",
+          "name": "Ps. David Restrepo",
+          "bio": "“Worshipping in spirit and in truth opens the doors for the manifestation of God's power.”"
+        },
+        {
+          "role": "Discipleship & Kids",
+          "name": "Dr. Claudia Varela",
+          "bio": "“Intentionally shaping the next generation is the greatest legacy of love.”"
+        }
+      ]
     }
   }
 }

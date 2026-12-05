@@ -69,6 +69,10 @@ export default function Navbar({ lang, dict }: NavbarProps) {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isMenuOpen]);
 
+  const isLightVariant = pathname
+    ? pathname.replace(/\/$/, "").startsWith(`/${lang}/sobre-nosotros`)
+    : false;
+
   const isActive = (href: string, exact: boolean) => {
     const normalized = pathname.replace(/\/$/, "") || "/";
     if (exact) return normalized === href;
@@ -84,8 +88,20 @@ export default function Navbar({ lang, dict }: NavbarProps) {
   };
 
   return (
-    <header className="absolute top-0 left-0 z-50 w-full bg-transparent">
-      <div className="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 px-4 py-4 md:px-8 md:py-5">
+    <header
+      className={
+        isLightVariant
+          ? "absolute top-0 left-0 z-50 w-full px-4 pt-4 sm:px-6 md:pt-6 lg:px-8"
+          : "absolute top-0 left-0 z-50 w-full bg-transparent"
+      }
+    >
+      <div
+        className={
+          isLightVariant
+            ? "mx-auto flex w-full max-w-6xl items-center justify-between gap-4 rounded-md bg-white px-6 py-3 shadow-lg"
+            : "mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 px-4 py-4 md:px-8 md:py-5"
+        }
+      >
         <nav
           aria-label={dict.nav.mainNavLabel}
           className="hidden items-center gap-2 lg:flex"
@@ -93,16 +109,20 @@ export default function Navbar({ lang, dict }: NavbarProps) {
           {navLinks.map(({ href, label, exact }) => {
             const active = isActive(href, exact);
 
+            const linkColorClass = isLightVariant
+              ? active
+                ? "rounded px-3 py-1.5 text-crimson-primary underline decoration-crimson-primary decoration-2 underline-offset-8"
+                : "rounded px-3 py-1.5 text-navy-deep hover:bg-bg-subtle hover:text-crimson-primary"
+              : active
+                ? "rounded-full bg-crimson-primary px-4 py-1.5 text-white hover:bg-crimson-hover"
+                : "rounded px-3 py-1.5 text-white/90 hover:bg-white/10 hover:text-white";
+
             return (
               <Link
                 key={href}
                 href={href}
                 aria-current={active ? "page" : undefined}
-                className={`${linkBaseClasses} ${
-                  active
-                    ? "rounded-full bg-crimson-primary px-4 py-1.5 text-white hover:bg-crimson-hover"
-                    : "rounded px-3 py-1.5 text-white/90 hover:bg-white/10 hover:text-white"
-                }`}
+                className={`${linkBaseClasses} ${linkColorClass}`}
               >
                 {label}
               </Link>
@@ -116,7 +136,11 @@ export default function Navbar({ lang, dict }: NavbarProps) {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-menu"
           aria-label={isMenuOpen ? dict.nav.closeMenu : dict.nav.openMenu}
-          className="rounded p-2 text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm lg:hidden"
+          className={`rounded p-2 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm lg:hidden ${
+            isLightVariant
+              ? "text-navy-deep hover:bg-bg-subtle"
+              : "text-white hover:bg-white/10"
+          }`}
         >
           {isMenuOpen ? <CloseIcon /> : <MenuIcon />}
         </button>
@@ -124,7 +148,11 @@ export default function Navbar({ lang, dict }: NavbarProps) {
         <div
           role="group"
           aria-label={dict.nav.languageSelectorLabel}
-          className="flex items-center rounded border border-white/25 bg-white/10 font-heading text-xs font-bold text-white backdrop-blur-sm"
+          className={`flex items-center rounded border font-heading text-xs font-bold ${
+            isLightVariant
+              ? "border-border-subtle bg-bg-subtle text-navy-deep"
+              : "border-white/25 bg-white/10 text-white backdrop-blur-sm"
+          }`}
         >
           <Link
             href={getLocaleHref("es")}
@@ -133,12 +161,17 @@ export default function Navbar({ lang, dict }: NavbarProps) {
             className={`rounded-l px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
               lang === "es"
                 ? "bg-crimson-primary text-white"
-                : "text-white/80 hover:bg-white/10 hover:text-white"
+                : isLightVariant
+                  ? "text-navy-deep/80 hover:bg-bg-canvas hover:text-crimson-primary"
+                  : "text-white/80 hover:bg-white/10 hover:text-white"
             }`}
           >
             ES
           </Link>
-          <span aria-hidden="true" className="text-white/30">
+          <span
+            aria-hidden="true"
+            className={isLightVariant ? "text-border-subtle" : "text-white/30"}
+          >
             |
           </span>
           <Link
@@ -148,7 +181,9 @@ export default function Navbar({ lang, dict }: NavbarProps) {
             className={`rounded-r px-2.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm ${
               lang === "en"
                 ? "bg-crimson-primary text-white"
-                : "text-white/80 hover:bg-white/10 hover:text-white"
+                : isLightVariant
+                  ? "text-navy-deep/80 hover:bg-bg-canvas hover:text-crimson-primary"
+                  : "text-white/80 hover:bg-white/10 hover:text-white"
             }`}
           >
             EN
