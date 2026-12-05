@@ -69,8 +69,8 @@ export default async function HomePage({
 
   return (
     <>
-      {/* 1. Hero Full-Bleed */}
-      <section className="relative flex min-h-[560px] items-center overflow-hidden bg-navy-deep pt-28 pb-20 text-white md:min-h-[640px] md:pt-36 md:pb-28">
+      {/* 1. Hero Full-Bleed alineado al contenedor principal */}
+      <section className="relative flex min-h-[460px] items-center overflow-hidden bg-navy-deep pt-28 pb-16 text-white md:min-h-[520px] md:pt-36 md:pb-20">
         {/* // TODO: Reemplazar con fotografía oficial del cliente */}
         <Image
           src={UNSPLASH_IMAGES.hero}
@@ -101,21 +101,21 @@ export default async function HomePage({
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
-                width={440}
-                height={180}
-                className="relative h-auto w-[320px] md:w-[440px]"
+                width={380}
+                height={155}
+                className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
                 priority
               />
             </div>
 
-            <p className="mt-6 font-heading text-xl italic leading-snug text-gold-warm md:text-2xl">
+            <p className="mt-5 font-heading text-xl italic leading-snug text-gold-warm md:text-2xl">
               {hero.motto}
             </p>
             <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 md:text-lg">
               {hero.description}
             </p>
 
-            <div className="mt-8">
+            <div className="mt-7">
               <Link href={`/${lang}/soy-nuevo`} className={primaryButtonClasses}>
                 {hero.cta}
               </Link>
@@ -201,7 +201,11 @@ export default async function HomePage({
               >
                 {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
-                  src={UNSPLASH_IMAGES.worship[index % UNSPLASH_IMAGES.worship.length]}
+                  src={
+                    UNSPLASH_IMAGES.worship[
+                    index % UNSPLASH_IMAGES.worship.length
+                    ]
+                  }
                   alt={`${card.title} — ${card.schedule}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -260,7 +264,11 @@ export default async function HomePage({
                   <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded bg-navy-deep sm:w-36">
                     {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                     <Image
-                      src={UNSPLASH_IMAGES.events[index % UNSPLASH_IMAGES.events.length]}
+                      src={
+                        UNSPLASH_IMAGES.events[
+                        index % UNSPLASH_IMAGES.events.length
+                        ]
+                      }
                       alt={eventItem.title}
                       fill
                       sizes="(max-width: 640px) 100vw, 144px"
@@ -319,7 +327,11 @@ export default async function HomePage({
               >
                 {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
-                  src={UNSPLASH_IMAGES.ministries[index % UNSPLASH_IMAGES.ministries.length]}
+                  src={
+                    UNSPLASH_IMAGES.ministries[
+                    index % UNSPLASH_IMAGES.ministries.length
+                    ]
+                  }
                   alt={ministry.title}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -374,7 +386,11 @@ export default async function HomePage({
                 >
                   {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                   <Image
-                    src={UNSPLASH_IMAGES.sermons[index % UNSPLASH_IMAGES.sermons.length]}
+                    src={
+                      UNSPLASH_IMAGES.sermons[
+                      index % UNSPLASH_IMAGES.sermons.length
+                      ]
+                    }
                     alt={sermon.title}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
