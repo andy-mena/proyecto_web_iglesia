@@ -54,7 +54,6 @@ export default function Navbar({ lang, dict }: NavbarProps) {
     { href: `/${lang}/soy-nuevo`, label: dict.nav.links.newHere, exact: false },
     { href: `/${lang}/sobre-nosotros`, label: dict.nav.links.about, exact: false },
     { href: `/${lang}/ministerios`, label: dict.nav.links.ministries, exact: false },
-    { href: `/${lang}/predicas`, label: dict.nav.links.sermons, exact: false },
     { href: `/${lang}/contacto`, label: dict.nav.links.contact, exact: false },
   ] as const;
 

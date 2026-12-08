@@ -16,22 +16,11 @@ const UNSPLASH_IMAGES = {
     "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
   ],
-  events: [
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=600&q=80",
-  ],
   ministries: [
     "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
-  ],
-  sermons: [
-    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=800&q=80",
   ],
   verseBanner:
     "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=1600&q=80",
@@ -59,9 +48,7 @@ export default async function HomePage({
     welcome,
     story,
     worship,
-    events,
     ministries,
-    sermons,
     verse,
     contactCta,
     gallery,
@@ -179,7 +166,7 @@ export default async function HomePage({
       </section>
 
       {/* 4. Únete a la Adoración + Barra Informativa */}
-      <section className="bg-bg-canvas pt-8 pb-16 md:pt-12 md:pb-20">
+      <section className="bg-bg-subtle pt-16 md:pt-20">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-crimson-primary">
@@ -228,7 +215,7 @@ export default async function HomePage({
           </div>
         </div>
 
-        <div className="mt-14 bg-navy-deep py-4 text-white">
+        <div className="mt-14 border-b border-white/10 bg-navy-deep py-4 text-white">
           <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-3 px-4 text-center text-xs font-semibold tracking-wide text-gray-200 sm:grid-cols-2 lg:grid-cols-4 md:px-8">
             {worship.ticker.map((item) => (
               <p key={item} className="truncate">
@@ -239,74 +226,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 5. Eventos y Encuentros */}
-      <section className="bg-bg-subtle py-16 md:py-24">
-        <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-crimson-primary">
-              {events.eyebrow}
-            </p>
-            <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-navy-deep md:text-[40px] md:leading-[48px]">
-              {events.title}
-            </h2>
-            <p className="mt-3 font-sans text-base text-gray-600">
-              {events.subtitle}
-            </p>
-          </div>
-
-          <div className="mx-auto mt-10 max-w-4xl space-y-4">
-            {events.items.map((eventItem, index) => (
-              <article
-                key={eventItem.title}
-                className="flex flex-col items-start justify-between gap-4 rounded-lg border border-border-subtle bg-bg-canvas p-4 transition-all hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)] md:flex-row md:items-center md:p-5"
-              >
-                <div className="flex w-full flex-col gap-4 sm:flex-row sm:items-center">
-                  <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded bg-navy-deep sm:w-36">
-                    {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-                    <Image
-                      src={
-                        UNSPLASH_IMAGES.events[
-                        index % UNSPLASH_IMAGES.events.length
-                        ]
-                      }
-                      alt={eventItem.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, 144px"
-                      className="object-cover"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="font-heading text-lg font-bold text-navy-deep">
-                      {eventItem.title}
-                    </h3>
-                    <p className="mt-1 font-sans text-sm text-gray-600">
-                      {eventItem.description}
-                    </p>
-                    <p className="mt-2 font-sans text-xs font-semibold text-gold-warm">
-                      {eventItem.date}
-                    </p>
-                  </div>
-                </div>
-
-                <Link
-                  href={`/${lang}/contacto`}
-                  className={`${primaryButtonClasses} w-full shrink-0 md:w-auto`}
-                >
-                  {events.detailsCta}
-                </Link>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-10 text-center">
-            <Link href={`/${lang}/contacto`} className={primaryButtonClasses}>
-              {events.allCta}
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. Nuestros Ministerios */}
+      {/* 5. Nuestros Ministerios */}
       <section className="bg-navy-deep py-16 text-white md:py-24">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
           <div className="mx-auto max-w-2xl text-center">
@@ -359,89 +279,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 7. Prédicas en Línea */}
-      <section className="bg-bg-canvas py-16 md:py-24">
-        <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-crimson-primary">
-              {sermons.eyebrow}
-            </p>
-            <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-navy-deep md:text-[40px] md:leading-[48px]">
-              {sermons.title}
-            </h2>
-            <p className="mt-3 font-sans text-base text-gray-600">
-              {sermons.subtitle}
-            </p>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {sermons.items.map((sermon, index) => (
-              <article
-                key={sermon.title}
-                className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)]"
-              >
-                <Link
-                  href={`/${lang}/predicas`}
-                  className="group relative flex aspect-video items-center justify-center overflow-hidden bg-navy-deep"
-                >
-                  {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-                  <Image
-                    src={
-                      UNSPLASH_IMAGES.sermons[
-                      index % UNSPLASH_IMAGES.sermons.length
-                      ]
-                    }
-                    alt={sermon.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-black/40"
-                  />
-                  <span className="relative flex h-11 w-11 items-center justify-center rounded-full bg-gold-warm text-white shadow transition-transform group-hover:scale-110">
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                      className="ml-0.5 h-5 w-5"
-                    >
-                      <path d="M8 5v14l11-7z" />
-                    </svg>
-                  </span>
-                </Link>
-
-                <div className="flex flex-1 flex-col p-5">
-                  <p className="font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-crimson-primary">
-                    {sermon.series}
-                  </p>
-                  <h3 className="mt-1.5 font-heading text-lg font-bold leading-snug text-navy-deep">
-                    {sermon.title}
-                  </h3>
-                  <p className="mt-2 flex-1 font-sans text-sm leading-relaxed text-gray-600">
-                    {sermon.description}
-                  </p>
-                  <div className="mt-4 flex items-center justify-between border-t border-border-subtle pt-3 text-xs text-gray-500">
-                    <span>{sermon.speaker}</span>
-                    <span className="font-semibold text-gold-warm">
-                      {sermon.date}
-                    </span>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-10 text-center">
-            <Link href={`/${lang}/predicas`} className={primaryButtonClasses}>
-              {sermons.cta}
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* 8. Banner Bíblico */}
+      {/* 6. Banner Bíblico */}
       <section className="relative overflow-hidden bg-navy-slate py-20 text-white md:py-28">
         {/* // TODO: Reemplazar con fotografía oficial del cliente */}
         <Image

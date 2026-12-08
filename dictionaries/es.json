@@ -10,7 +10,6 @@
       "newHere": "Soy Nuevo",
       "about": "Sobre Nosotros",
       "ministries": "Ministerios",
-      "sermons": "Prédicas",
       "contact": "Contacto"
     },
     "planVisit": "Planifica tu visita",
@@ -73,11 +72,6 @@
       "title": "Ministerios",
       "subtitle": "Espacios diseñados para crecer en la fe y servir juntos en cada etapa de la vida: niños, jóvenes y adultos."
     },
-    "predicas": {
-      "eyebrow": "Escucha y Crece",
-      "title": "Prédicas",
-      "subtitle": "Explora nuestras enseñanzas bíblicas recientes y revive cada mensaje para fortalecer tu caminar diario con Cristo."
-    },
     "contacto": {
       "eyebrow": "Estamos Contigo",
       "title": "Contacto y Oración",
@@ -135,30 +129,6 @@
         "Transmisión en Vivo Domingos"
       ]
     },
-    "events": {
-      "eyebrow": "Participa",
-      "title": "Eventos y Encuentros",
-      "subtitle": "Descubre las próximas actividades de nuestra iglesia.",
-      "detailsCta": "Ver detalles",
-      "allCta": "Ver todos los eventos",
-      "items": [
-        {
-          "title": "Noche de Alabanza Juvenil",
-          "description": "Un tiempo de adoración, unidad y comunión para jóvenes y estudiantes.",
-          "date": "12 de Septiembre · 6:00 PM - 8:30 PM"
-        },
-        {
-          "title": "Encuentro de Líderes y Grupos Bíblicos",
-          "description": "Fortalece tu espíritu con oración compartida y estudio de las Escrituras.",
-          "date": "18 de Septiembre · 7:00 PM - 9:00 PM"
-        },
-        {
-          "title": "Jornada de Servicio Comunitario",
-          "description": "Llevando esperanza, alimento y el evangelio a familias necesitadas.",
-          "date": "25 de Septiembre · 9:00 AM - 1:00 PM"
-        }
-      ]
-    },
     "ministries": {
       "title": "Nuestros Ministerios",
       "subtitle": "Espacios diseñados para servir, crecer y florecer en cada etapa de la vida.",
@@ -175,42 +145,6 @@
         },
         {
           "title": "Ministerio de Oración"
-        }
-      ]
-    },
-    "sermons": {
-      "eyebrow": "Alimento Espiritual",
-      "title": "Prédicas en Línea",
-      "subtitle": "Edifica tu vida y profundiza en la Palabra de Dios a través de nuestros mensajes y enseñanzas dominicales.",
-      "cta": "Ver todas las prédicas",
-      "items": [
-        {
-          "series": "Serie: Restauración",
-          "title": "La Paz en Medio de la Tormenta",
-          "description": "Aprende a descansar plenamente en las promesas de Cristo en tiempos de prueba.",
-          "speaker": "Pastor Principal",
-          "date": "10 Sep"
-        },
-        {
-          "series": "Vida de Fe",
-          "title": "El Poder de la Oración Ferviente",
-          "description": "Descubre la intimidad espiritual y la respuesta de Dios al clamor sincero.",
-          "speaker": "Pastor Asociado",
-          "date": "03 Sep"
-        },
-        {
-          "series": "Comunión Fraternal",
-          "title": "Caminando en Amor y Gracia",
-          "description": "Cómo edificar relaciones sólidas e inspiradas en la gracia del Evangelio.",
-          "speaker": "Liderazgo Pastoral",
-          "date": "27 Ago"
-        },
-        {
-          "series": "Doctrina y Vida",
-          "title": "El Propósito Eterno de Dios",
-          "description": "Comprende el plan redentor de salvación y su efecto en tu vida diaria.",
-          "speaker": "Pastor Principal",
-          "date": "20 Ago"
         }
       ]
     },

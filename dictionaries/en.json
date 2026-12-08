@@ -10,7 +10,6 @@
       "newHere": "I'm New",
       "about": "About Us",
       "ministries": "Ministries",
-      "sermons": "Sermons",
       "contact": "Contact"
     },
     "planVisit": "Plan Your Visit",
@@ -73,11 +72,6 @@
       "title": "Ministries",
       "subtitle": "Spaces designed to grow in faith and serve together at every stage of life: kids, youth, and adults."
     },
-    "predicas": {
-      "eyebrow": "Watch & Listen",
-      "title": "Sermons",
-      "subtitle": "Explore our recent biblical teachings and revisit each message to strengthen your daily walk with Christ."
-    },
     "contacto": {
       "eyebrow": "We Are With You",
       "title": "Contact & Prayer",
@@ -135,30 +129,6 @@
         "Sunday Livestream Available"
       ]
     },
-    "events": {
-      "eyebrow": "Get Involved",
-      "title": "Events & Gatherings",
-      "subtitle": "Discover the upcoming activities in our church community.",
-      "detailsCta": "View details",
-      "allCta": "View all events",
-      "items": [
-        {
-          "title": "Youth Worship Night",
-          "description": "A time of worship, unity, and fellowship for youth and students.",
-          "date": "September 12 · 6:00 PM - 8:30 PM"
-        },
-        {
-          "title": "Leaders & Bible Groups Gathering",
-          "description": "Strengthen your spirit through shared prayer and Scripture study.",
-          "date": "September 18 · 7:00 PM - 9:00 PM"
-        },
-        {
-          "title": "Community Outreach Day",
-          "description": "Bringing hope, food, and the Gospel to families in need.",
-          "date": "September 25 · 9:00 AM - 1:00 PM"
-        }
-      ]
-    },
     "ministries": {
       "title": "Our Ministries",
       "subtitle": "Spaces designed to serve, grow, and flourish in every season of life.",
@@ -175,42 +145,6 @@
         },
         {
           "title": "Prayer Ministry"
-        }
-      ]
-    },
-    "sermons": {
-      "eyebrow": "Spiritual Nourishment",
-      "title": "Sermons Online",
-      "subtitle": "Build your faith and go deeper in God's Word through our Sunday messages and teachings.",
-      "cta": "View all sermons",
-      "items": [
-        {
-          "series": "Series: Restoration",
-          "title": "Peace in the Midst of the Storm",
-          "description": "Learn to rest completely in Christ's promises during seasons of trial.",
-          "speaker": "Lead Pastor",
-          "date": "Sep 10"
-        },
-        {
-          "series": "Life of Faith",
-          "title": "The Power of Fervent Prayer",
-          "description": "Discover spiritual intimacy and God's response to a sincere cry.",
-          "speaker": "Associate Pastor",
-          "date": "Sep 03"
-        },
-        {
-          "series": "Brotherly Fellowship",
-          "title": "Walking in Love and Grace",
-          "description": "How to build strong relationships inspired by the grace of the Gospel.",
-          "speaker": "Pastoral Leadership",
-          "date": "Aug 27"
-        },
-        {
-          "series": "Doctrine & Life",
-          "title": "The Eternal Purpose of God",
-          "description": "Understand the redemptive plan of salvation and its impact on daily life.",
-          "speaker": "Lead Pastor",
-          "date": "Aug 20"
         }
       ]
     },

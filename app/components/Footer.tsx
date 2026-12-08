@@ -13,7 +13,6 @@ export default function Footer({ lang, dict }: FooterProps) {
     { href: `/${lang}/soy-nuevo`, label: dict.nav.links.newHere },
     { href: `/${lang}/sobre-nosotros`, label: dict.nav.links.about },
     { href: `/${lang}/ministerios`, label: dict.nav.links.ministries },
-    { href: `/${lang}/predicas`, label: dict.nav.links.sermons },
     { href: `/${lang}/contacto`, label: dict.nav.links.contact },
   ];
 
