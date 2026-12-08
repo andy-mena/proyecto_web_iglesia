@@ -367,5 +367,101 @@
       "reference": "Romanos 15:7",
       "cta": "Contáctanos"
     }
+  },
+  "contactPage": {
+    "hero": {
+      "title": "Contáctanos y Peticiones de Oración",
+      "subtitle": "Estamos aquí para escucharte, orar contigo y darte la bienvenida a nuestra familia en Cristo. Dios escucha cada clamor de tu corazón.",
+      "photoAlt": "Congregación reunida en oración y alabanza"
+    },
+    "infoCard": {
+      "eyebrow": "Atención Cercana",
+      "title": "Visítanos o Escríbenos",
+      "intro": "Siempre hay un lugar reservado para ti. Ya sea presencialmente o en línea, deseamos acompañarte en tu caminar espiritual.",
+      "address": {
+        "title": "Nuestra Sede Central",
+        "line1": "Av. Central 1204, Sector Norte",
+        "line2": "CP 45000, Ciudad",
+        "reference": "Ref: Frente a Plaza Los Olivos"
+      },
+      "schedules": {
+        "title": "Horarios de Celebración",
+        "items": [
+          { "label": "Culto Dominical:", "time": "10:00 AM" },
+          { "label": "Estudio Bíblico & Oración:", "time": "Mié 7:30 PM" },
+          { "label": "Reunión de Jóvenes:", "time": "Sáb 6:00 PM" }
+        ]
+      },
+      "pastoralContact": {
+        "title": "Contacto Pastoral Inmediato",
+        "phoneLabel": "Teléfono:",
+        "phoneValue": "(555) 123-4567",
+        "emailLabel": "Email:",
+        "emailValue": "oracion@diosvivo.org"
+      }
+    },
+    "openDoorsCard": {
+      "title": "Nuestras puertas están abiertas",
+      "subtitle": "Una congregación apasionada por Jesús lista para recibirte con amor y calidez cristiana."
+    },
+    "form": {
+      "eyebrow": "¿En qué podemos orar por ti?",
+      "title": "Déjanos tu Petición de Oración",
+      "subtitle": "Todo nuestro equipo ministerial y grupo de intercesión ora constantemente y de forma privada por cada intención presentada ante el altar del Señor.",
+      "fields": {
+        "fullNameLabel": "Nombre Completo *",
+        "fullNamePlaceholder": "Tu nombre y apellido",
+        "phoneLabel": "Teléfono o WhatsApp",
+        "phonePlaceholder": "Ej. +1 555 000 1234",
+        "emailLabel": "Correo Electrónico *",
+        "emailPlaceholder": "tucorreo@ejemplo.com",
+        "subjectLabel": "Tipo de Petición / Asunto *",
+        "subjectPlaceholder": "Selecciona el motivo principal...",
+        "subjects": [
+          "Petición de oración",
+          "Consulta pastoral",
+          "Planificar mi primera visita",
+          "Información sobre ministerios",
+          "Otro"
+        ],
+        "messageLabel": "Motivo de Oración o Mensaje *",
+        "messagePlaceholder": "Escribe con toda confianza tu motivo de oración, inquietud o consulta pastoral...",
+        "confidentialLabel": "Deseo mantener mi petición bajo estricta confidencialidad pastoral (solo el equipo de oración intercesora tendrá acceso)."
+      },
+      "submit": "Enviar Petición de Oración",
+      "submitting": "Enviando petición...",
+      "privacyNote": "Tu información está segura. Nunca compartiremos tus datos con terceros sin tu consentimiento.",
+      "validation": {
+        "required": "Por favor completa todos los campos obligatorios marcados con *.",
+        "invalidEmail": "Por favor ingresa un correo electrónico válido."
+      },
+      "success": {
+        "title": "¡Petición recibida con amor!",
+        "message": "Gracias por compartir tu corazón con nosotros. Nuestro equipo pastoral ya ha recibido tu mensaje y estará orando por ti y tu familia.",
+        "sendAnother": "Enviar otra petición"
+      },
+      "error": {
+        "title": "No pudimos enviar tu petición",
+        "message": "Ocurrió un inconveniente temporal al procesar tu mensaje. Por favor intenta nuevamente en unos momentos."
+      }
+    },
+    "map": {
+      "eyebrow": "Localización & Llegada",
+      "title": "¿Cómo Llegar a Nuestra Sede?",
+      "subtitle": "Contamos con estacionamiento gratuito para visitantes, accesibilidad para personas con movilidad reducida y equipo de bienvenida.",
+      "cardBadge": "IC",
+      "cardTitle": "Iglesia Cristiana del Dios Vivo",
+      "cardSubtitle": "Auditorio Principal & Parqueo",
+      "addressLabel": "Dirección:",
+      "addressValue": "Av. Central 1204",
+      "parkingLabel": "Estacionamiento:",
+      "parkingValue": "Acceso por lateral norte",
+      "openMaps": "Abrir en Google Maps",
+      "iframeTitle": "Mapa de ubicación de Iglesia Cristiana del Dios Vivo"
+    },
+    "verse": {
+      "quote": "«Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias.»",
+      "reference": "Filipenses 4:6 (RVR1960)"
+    }
   }
 }

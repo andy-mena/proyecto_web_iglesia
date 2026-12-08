@@ -367,5 +367,101 @@
       "reference": "Romans 15:7",
       "cta": "Contact Us"
     }
+  },
+  "contactPage": {
+    "hero": {
+      "title": "Contact Us & Prayer Requests",
+      "subtitle": "We are here to listen, pray with you, and welcome you into our family in Christ. God hears every cry of your heart.",
+      "photoAlt": "Congregation gathered in prayer and worship"
+    },
+    "infoCard": {
+      "eyebrow": "Caring Support",
+      "title": "Visit Us or Write to Us",
+      "intro": "There is always a place reserved for you. Whether in person or online, we want to walk alongside you in your spiritual journey.",
+      "address": {
+        "title": "Our Main Campus",
+        "line1": "1204 Central Ave, North District",
+        "line2": "ZIP 45000, City",
+        "reference": "Ref: Across from Los Olivos Plaza"
+      },
+      "schedules": {
+        "title": "Celebration Schedule",
+        "items": [
+          { "label": "Sunday Service:", "time": "10:00 AM" },
+          { "label": "Bible Study & Prayer:", "time": "Wed 7:30 PM" },
+          { "label": "Youth Gathering:", "time": "Sat 6:00 PM" }
+        ]
+      },
+      "pastoralContact": {
+        "title": "Direct Pastoral Contact",
+        "phoneLabel": "Phone:",
+        "phoneValue": "(555) 123-4567",
+        "emailLabel": "Email:",
+        "emailValue": "oracion@diosvivo.org"
+      }
+    },
+    "openDoorsCard": {
+      "title": "Our doors are open",
+      "subtitle": "A congregation passionate about Jesus, ready to welcome you with Christian love and warmth."
+    },
+    "form": {
+      "eyebrow": "How can we pray for you?",
+      "title": "Send Us Your Prayer Request",
+      "subtitle": "Our entire ministry team and intercessory prayer group pray faithfully and privately for every request brought before the Lord.",
+      "fields": {
+        "fullNameLabel": "Full Name *",
+        "fullNamePlaceholder": "Your full name",
+        "phoneLabel": "Phone or WhatsApp",
+        "phonePlaceholder": "e.g. +1 555 000 1234",
+        "emailLabel": "Email Address *",
+        "emailPlaceholder": "youremail@example.com",
+        "subjectLabel": "Request Type / Subject *",
+        "subjectPlaceholder": "Select your main reason...",
+        "subjects": [
+          "Prayer request",
+          "Pastoral inquiry",
+          "Plan my first visit",
+          "Ministries information",
+          "Other"
+        ],
+        "messageLabel": "Prayer Request or Message *",
+        "messagePlaceholder": "Share your prayer request, question, or pastoral inquiry with confidence...",
+        "confidentialLabel": "I would like to keep my request under strict pastoral confidentiality (only the intercessory prayer team will have access)."
+      },
+      "submit": "Send Prayer Request",
+      "submitting": "Sending request...",
+      "privacyNote": "Your information is safe. We will never share your details with third parties without your consent.",
+      "validation": {
+        "required": "Please complete all required fields marked with *.",
+        "invalidEmail": "Please enter a valid email address."
+      },
+      "success": {
+        "title": "Request received with love!",
+        "message": "Thank you for sharing your heart with us. Our pastoral team has received your message and will be praying for you and your family.",
+        "sendAnother": "Send another request"
+      },
+      "error": {
+        "title": "We couldn't send your request",
+        "message": "A temporary issue occurred while sending your message. Please try again in a few moments."
+      }
+    },
+    "map": {
+      "eyebrow": "Directions & Arrival",
+      "title": "How to Reach Our Campus?",
+      "subtitle": "We offer free visitor parking, accessible facilities for reduced mobility, and a friendly welcome team.",
+      "cardBadge": "IC",
+      "cardTitle": "Iglesia Cristiana del Dios Vivo",
+      "cardSubtitle": "Main Auditorium & Parking",
+      "addressLabel": "Address:",
+      "addressValue": "1204 Central Ave",
+      "parkingLabel": "Parking:",
+      "parkingValue": "North side entrance",
+      "openMaps": "Open in Google Maps",
+      "iframeTitle": "Location map of Iglesia Cristiana del Dios Vivo"
+    },
+    "verse": {
+      "quote": "“Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God.”",
+      "reference": "Philippians 4:6"
+    }
   }
 }
