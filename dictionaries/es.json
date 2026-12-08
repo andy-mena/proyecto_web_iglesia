@@ -299,5 +299,73 @@
         }
       ]
     }
+  },
+  "newHerePage": {
+    "hero": {
+      "title": "Soy Nuevo",
+      "subtitle": "Queremos que tu primera visita sea tranquila, cálida y reconfortante. En la Iglesia Cristiana del Dios Vivo hay un lugar preparado especialmente para ti y tu familia.",
+      "photoAlt": "Familia y congregación reunida en adoración"
+    },
+    "expect": {
+      "eyebrow": "Primera Visita",
+      "title": "¿Qué Esperar en Nuestro Culto?",
+      "photoAlt": "Bienvenida fraterna en la entrada de la iglesia",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Un Ambiente Familiar y Sin Presiones",
+          "description": "Ven tal como eres. No exigimos ningún código de vestimenta estricto; nuestro equipo te recibirá con una sonrisa y una cálida bienvenida."
+        },
+        {
+          "number": "2",
+          "title": "Alabanza y Mensaje Centrado en la Palabra",
+          "description": "Disfrutamos de un tiempo de adoración sincero seguido de una enseñanza bíblica práctica y comprensible para tu vida diaria."
+        },
+        {
+          "number": "3",
+          "title": "Cuidado y Clases para Niños",
+          "description": "Contamos con un ministerio infantil seguro y alegre donde los pequeños aprenden de Dios mientras tú disfrutas del servicio."
+        }
+      ]
+    },
+    "schedules": {
+      "eyebrow": "Puntos de Encuentro",
+      "title": "Horarios de Celebración",
+      "items": [
+        {
+          "title": "Culto Dominical",
+          "description": "Celebración general y alabanza en familia",
+          "time": "10:00 AM",
+          "highlight": true
+        },
+        {
+          "title": "Estudio Bíblico & Oración",
+          "description": "Miércoles de refrigerio espiritual",
+          "time": "7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Reunión de Jóvenes",
+          "description": "Sábados dinámicos y de comunión",
+          "time": "6:00 PM",
+          "highlight": false
+        }
+      ],
+      "addressLabel": "Sede Central:",
+      "addressText": "Av. Central 1204, Sector Norte. Estacionamiento gratuito disponible para todos los visitantes.",
+      "cta": "Planifica tu visita"
+    },
+    "location": {
+      "eyebrow": "Localización y Llegada",
+      "title": "¿Cómo Llegar a Nuestra Sede?",
+      "description": "Contamos con estacionamiento gratuito para visitantes, equipo de recepción en puerta y rampas de acceso.",
+      "mapsButton": "Abrir en Google Maps",
+      "mapTitle": "Ubicación de Iglesia Cristiana del Dios Vivo"
+    },
+    "verse": {
+      "quote": "«Por tanto, recibíos los unos a los otros, como también Cristo nos recibió, para gloria de Dios.»",
+      "reference": "Romanos 15:7",
+      "cta": "Contáctanos"
+    }
   }
 }

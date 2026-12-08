@@ -299,5 +299,73 @@
         }
       ]
     }
+  },
+  "newHerePage": {
+    "hero": {
+      "title": "I'm New",
+      "subtitle": "We want your first visit to feel peaceful, warm, and encouraging. At Iglesia Cristiana del Dios Vivo there is a place prepared especially for you and your family.",
+      "photoAlt": "Family and congregation gathered in worship"
+    },
+    "expect": {
+      "eyebrow": "First Visit",
+      "title": "What to Expect at Our Service?",
+      "photoAlt": "Warm welcome at the church entrance",
+      "steps": [
+        {
+          "number": "1",
+          "title": "A Family-Friendly, No-Pressure Atmosphere",
+          "description": "Come as you are. There is no strict dress code—our welcome team will greet you with a smile and help you feel at home."
+        },
+        {
+          "number": "2",
+          "title": "Worship and Word-Centered Teaching",
+          "description": "We share a sincere time of praise and worship followed by practical, clear biblical teaching for everyday life."
+        },
+        {
+          "number": "3",
+          "title": "Safe & Joyful Kids Ministry",
+          "description": "We offer a caring, age-appropriate children's ministry where kids learn about God while you enjoy the service."
+        }
+      ]
+    },
+    "schedules": {
+      "eyebrow": "Gathering Times",
+      "title": "Celebration Schedule",
+      "items": [
+        {
+          "title": "Sunday Service",
+          "description": "Main worship celebration for the whole family",
+          "time": "10:00 AM",
+          "highlight": true
+        },
+        {
+          "title": "Bible Study & Prayer",
+          "description": "Wednesday evening spiritual renewal",
+          "time": "7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Youth Gathering",
+          "description": "Dynamic Saturday fellowship for youth",
+          "time": "6:00 PM",
+          "highlight": false
+        }
+      ],
+      "addressLabel": "Main Campus:",
+      "addressText": "1204 Central Ave, North District. Free parking is available for all visitors.",
+      "cta": "Plan Your Visit"
+    },
+    "location": {
+      "eyebrow": "Directions & Arrival",
+      "title": "How to Reach Our Campus?",
+      "description": "We provide free visitor parking, a friendly welcome team at the doors, and accessible entry ramps.",
+      "mapsButton": "Open in Google Maps",
+      "mapTitle": "Location of Iglesia Cristiana del Dios Vivo"
+    },
+    "verse": {
+      "quote": "“Therefore welcome one another as Christ has welcomed you, for the glory of God.”",
+      "reference": "Romans 15:7",
+      "cta": "Contact Us"
+    }
   }
 }

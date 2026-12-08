@@ -68,9 +68,8 @@ export default function Navbar({ lang, dict }: NavbarProps) {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isMenuOpen]);
 
-  const isLightVariant = pathname
-    ? pathname.replace(/\/$/, "").startsWith(`/${lang}/sobre-nosotros`)
-    : false;
+  const normalizedPath = pathname ? pathname.replace(/\/$/, "") : "";
+  const isLightVariant = normalizedPath !== "" && normalizedPath !== `/${lang}`;
 
   const isActive = (href: string, exact: boolean) => {
     const normalized = pathname.replace(/\/$/, "") || "/";
@@ -97,7 +96,7 @@ export default function Navbar({ lang, dict }: NavbarProps) {
       <div
         className={
           isLightVariant
-            ? "mx-auto flex w-full max-w-6xl items-center justify-between gap-4 rounded-md bg-white px-6 py-3 shadow-lg"
+            ? "mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 rounded-md bg-white px-6 py-3 shadow-lg"
             : "mx-auto flex w-full max-w-[1280px] items-center justify-between gap-4 px-4 py-4 md:px-8 md:py-5"
         }
       >
