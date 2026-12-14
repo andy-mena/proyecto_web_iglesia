@@ -163,21 +163,26 @@
       ]
     },
     "ministries": {
-      "title": "Our Ministries",
-      "subtitle": "Spaces designed to serve, grow, and flourish in every season of life.",
-      "cta": "View all ministries",
+      "eyebrow": "OUR MINISTRIES",
+      "title": "Spaces to Grow & Serve",
+      "subtitle": "Explore our ministries and discover meaningful ways to serve, grow in faith, and build relationships.",
+      "cardCta": "Learn More",
+      "viewAll": "View All Ministries",
       "cards": [
         {
-          "title": "Youth Ministry"
+          "id": "ninos",
+          "title": "Children's Ministry",
+          "subtitle": "Building strong values with love and joy"
         },
         {
-          "title": "Adult Ministry"
+          "id": "jovenes",
+          "title": "Youth & Young Adults",
+          "subtitle": "A genuine faith for every season"
         },
         {
-          "title": "Life Groups"
-        },
-        {
-          "title": "Prayer Ministry"
+          "id": "misiones",
+          "title": "Department of Missions",
+          "subtitle": "Carrying the Gospel to the nations"
         }
       ]
     },

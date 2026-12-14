@@ -21,7 +21,6 @@ const UNSPLASH_IMAGES = {
     "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=80",
     "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
   ],
   verseBanner:
     "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=1600&q=80",
@@ -218,56 +217,66 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 5. Nuestros Ministerios */}
-      <section className="bg-navy-deep py-16 text-white md:py-24">
-        <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-heading text-3xl font-bold tracking-tight text-white md:text-[40px] md:leading-[48px]">
-              {ministries.title}
-            </h2>
-            <p className="mt-3 font-sans text-base text-gray-300">
-              {ministries.subtitle}
-            </p>
-          </div>
+      {/* 5. Nuestros Ministerios — Bloque 1: Fondo Blanco + 3 Tarjetas Cuadradas */}
+      <section className="bg-white py-20">
+        <div className="mx-auto mb-12 max-w-2xl px-6 text-center">
+          <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-amber-600">
+            {ministries.eyebrow}
+          </p>
+          <h2 className="mt-2 font-heading text-3xl font-bold text-[#0F1A2E] md:text-4xl">
+            {ministries.title}
+          </h2>
+          <p className="mt-3 font-sans text-base text-slate-600">
+            {ministries.subtitle}
+          </p>
+        </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {ministries.cards.map((ministry, index) => (
-              <Link
-                key={ministry.title}
-                href={`/${lang}/ministerios`}
-                className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-lg border border-white/10 bg-navy-slate p-6 transition-transform hover:-translate-y-1"
-              >
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-                <Image
-                  src={
-                    UNSPLASH_IMAGES.ministries[
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-6 md:grid-cols-3">
+          {ministries.cards.map((ministry, index) => (
+            <article
+              key={ministry.id}
+              className="group relative flex aspect-[4/4] flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center sm:aspect-square"
+            >
+              {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+              <Image
+                src={
+                  UNSPLASH_IMAGES.ministries[
                     index % UNSPLASH_IMAGES.ministries.length
-                    ]
-                  }
-                  alt={ministry.title}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-deep/95 via-navy-deep/35 to-transparent"
-                />
-                <h3 className="relative text-center font-heading text-lg font-bold text-white transition-colors group-hover:text-gold-warm">
+                  ]
+                }
+                alt={ministry.title}
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-[#0F1A2E]/55 transition-colors group-hover:bg-[#0F1A2E]/65"
+              />
+              <div className="relative z-10 flex flex-col items-center">
+                <h3 className="font-heading text-2xl font-bold text-white">
                   {ministry.title}
                 </h3>
-              </Link>
-            ))}
-          </div>
-
-          <div className="mt-10 text-center">
-            <Link
-              href={`/${lang}/ministerios`}
-              className={primaryButtonClasses}
-            >
-              {ministries.cta}
-            </Link>
-          </div>
+                <p className="mt-1.5 max-w-[240px] font-sans text-sm text-white/90">
+                  {ministry.subtitle}
+                </p>
+                <Link
+                  href={`/${lang}/ministerios`}
+                  className="mt-5 inline-flex items-center justify-center rounded bg-[#991B1B] px-6 py-2.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                >
+                  {ministries.cardCta}
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className="mt-10 text-center">
+          <Link
+            href={`/${lang}/ministerios`}
+            className="inline-flex items-center justify-center rounded bg-[#991B1B] px-8 py-3.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+          >
+            {ministries.viewAll}
+          </Link>
         </div>
       </section>
 

@@ -163,21 +163,26 @@
       ]
     },
     "ministries": {
-      "title": "Nuestros Ministerios",
-      "subtitle": "Espacios diseñados para servir, crecer y florecer en cada etapa de la vida.",
-      "cta": "Ver todos los ministerios",
+      "eyebrow": "NUESTROS MINISTERIOS",
+      "title": "Espacios para Crecer y Servir",
+      "subtitle": "Explora nuestros ministerios y descubre maneras significativas de servir, crecer en la fe y edificar relaciones en familia.",
+      "cardCta": "Conocer Más",
+      "viewAll": "Ver Todos los Ministerios",
       "cards": [
         {
-          "title": "Ministerio Juvenil"
+          "id": "ninos",
+          "title": "Ministerio de Niños",
+          "subtitle": "Formando valores firmes con amor y alegría"
         },
         {
-          "title": "Ministerio de Adultos"
+          "id": "jovenes",
+          "title": "Ministerio de Juveniles y Jóvenes",
+          "subtitle": "Una fe genuina para cada etapa"
         },
         {
-          "title": "Grupos de Vida"
-        },
-        {
-          "title": "Ministerio de Oración"
+          "id": "misiones",
+          "title": "Departamento de Misiones",
+          "subtitle": "Llevando el Evangelio a las naciones"
         }
       ]
     },
