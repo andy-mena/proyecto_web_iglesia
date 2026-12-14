@@ -31,6 +31,8 @@ const MINISTRY_IMAGES: Record<string, string> = {
     "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=900&q=80",
   caballeros:
     "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=900&q=80",
+  prisiones:
+    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
   ujieres:
     "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
 };
@@ -116,37 +118,25 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
                   >
                     {item.typeLabel}
                   </span>
-                  <span className="inline-block rounded bg-[#FEF9EE] px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] text-gold-hover">
-                    {item.categoryLabel}
-                  </span>
                 </div>
 
                 <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
                   {item.title}
                 </h3>
 
-                <p className="mt-2 flex-1 font-sans text-sm leading-relaxed text-gray-600">
-                  {item.description}
-                </p>
+                {item.subtitle && (
+                  <p className="mt-1.5 font-heading text-sm italic font-semibold leading-snug text-gold-hover">
+                    {item.subtitle}
+                  </p>
+                )}
 
-                <div className="mt-5 flex items-center gap-2 border-t border-border-subtle pt-4 text-xs font-semibold text-gray-500">
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="h-4 w-4 shrink-0 text-gold-warm"
-                  >
-                    <circle cx="12" cy="12" r="10" />
-                    <polyline points="12 6 12 12 16 14" />
-                  </svg>
-                  <span>{item.schedule}</span>
+                <div className="mt-3 flex-1 space-y-3 font-sans text-sm leading-relaxed text-gray-600">
+                  {item.description.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
                 </div>
 
-                <div className="mt-4">
+                <div className="mt-6 border-t border-border-subtle pt-4">
                   <Link
                     href={`/${lang}/contacto`}
                     className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"

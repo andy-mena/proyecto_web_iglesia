@@ -476,7 +476,6 @@
         { "id": "all", "label": "All" },
         { "id": "departments", "label": "Departments" },
         { "id": "family", "label": "Family & Ages" },
-        { "id": "worship", "label": "Worship & Arts" },
         { "id": "service", "label": "Service & Outreach" }
       ],
       "joinCta": "Get involved in this area",
@@ -486,110 +485,104 @@
           "entityType": "department",
           "typeLabel": "Department",
           "categoryId": "service",
-          "categoryLabel": "Service & Outreach",
           "title": "Department of Missions",
-          "description": "Advancing missionary outreach and ongoing support for churches and ministries established in Honduras, El Salvador, and Mexico, sharing the Gospel and practical care.",
-          "schedule": "Monthly gatherings · Per calendar",
-          "photoAlt": "Missionary outreach in Honduras, El Salvador, and Mexico"
-        },
-        {
-          "id": "educacion",
-          "entityType": "department",
-          "typeLabel": "Department",
-          "categoryId": "family",
-          "categoryLabel": "Family & Ages",
-          "title": "Department of Christian Education",
-          "description": "Equipping the congregation through structured Bible studies, discipleship, and sound doctrinal teaching for the entire family.",
-          "schedule": "Tuesdays · 7:30 PM",
-          "photoAlt": "Bible study and Christian Education formation"
-        },
-        {
-          "id": "evangelismo",
-          "entityType": "department",
-          "typeLabel": "Department",
-          "categoryId": "service",
-          "categoryLabel": "Service & Outreach",
-          "title": "Department of Evangelism",
-          "description": "Sharing the good news of salvation throughout Somerset and surrounding communities with compassion, faith, and living witness.",
-          "schedule": "Sundays · 10:30 AM",
-          "photoAlt": "Department of Evangelism team in community outreach"
-        },
-        {
-          "id": "alabanza",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
-          "categoryId": "worship",
-          "categoryLabel": "Worship & Arts",
-          "title": "Praise & Worship Ministry",
-          "description": "Leading the congregation to exalt God's name through music, excellence, and hearts surrendered in spirit and truth.",
-          "schedule": "Fridays · 7:30 PM · Sundays · 10:30 AM",
-          "photoAlt": "Worship team leading praise at church"
-        },
-        {
-          "id": "jovenes",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
-          "categoryId": "family",
-          "categoryLabel": "Family & Ages",
-          "title": "Youth Ministry",
-          "description": "A generation passionate about Christ gathering to study Scripture, build authentic friendships, and live on purpose.",
-          "schedule": "Fridays · 7:30 PM",
-          "photoAlt": "Christian youth group in fellowship and study"
-        },
-        {
-          "id": "ninos",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
-          "categoryId": "family",
-          "categoryLabel": "Family & Ages",
-          "title": "Sunday School / Kids Ministry",
-          "description": "A safe, creative, and joyful environment where children learn foundational biblical truths from an early age.",
-          "schedule": "Sundays · 10:30 AM",
-          "photoAlt": "Children learning Bible stories in Sunday School"
-        },
-        {
-          "id": "matrimonios",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
-          "categoryId": "family",
-          "categoryLabel": "Family & Ages",
-          "title": "Marriage & Family Ministry",
-          "description": "Strengthening homes upon the foundation of Christ through biblical counsel, workshops, and couples gatherings.",
-          "schedule": "Monthly gatherings · 7:30 PM",
-          "photoAlt": "Couples and families sharing in Christian community"
-        },
-        {
-          "id": "damas",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
-          "categoryId": "family",
-          "categoryLabel": "Family & Ages",
-          "title": "Women's Ministry",
-          "description": "Women of faith encouraging one another through prayer, Scripture study, and compassionate service to families.",
-          "schedule": "Monthly gatherings · Per calendar",
-          "photoAlt": "Women's group in prayer and Bible study"
+          "subtitle": "",
+          "description": [
+            "We believe the church is not a place we come to, but the Body of Christ going out to meet others. At Iglesia Cristiana del Dios Vivo, missions are the heartbeat of our church.",
+            "We have obeyed Jesus' call to share His powerful Gospel and His love, both in our neighborhood and among the nations. For this reason, we are grateful to God for allowing us to carry His Gospel and His love to other countries (such as Mexico, Honduras, and El Salvador), and we thank Him for the other nations to which He will allow us to bring His Gospel and His love."
+          ],
+          "photoAlt": "Missionary outreach in Mexico, Honduras, and El Salvador"
         },
         {
           "id": "caballeros",
           "entityType": "ministry",
           "typeLabel": "Ministry",
           "categoryId": "family",
-          "categoryLabel": "Family & Ages",
           "title": "Men's Ministry",
-          "description": "Equipping men of integrity to be servant leaders in their homes, church, and workplaces reflecting Christ's character.",
-          "schedule": "Monthly gatherings · Per calendar",
+          "subtitle": "Men Carrying the Grace of Christ",
+          "description": [
+            "In our church, we believe that when a man walks closely with God, his personal life, his family, his work, and his community are transformed by the powerful grace of God. Our Men's Ministry is a space to connect with other men who have been transformed by God's grace, speak honestly about life's challenges, and grow together in the Word of God.",
+            "It is not about pretending to be perfect, but about walking together: supporting one another, strengthening our character, and learning to lead with integrity and grace in every area of our lives."
+          ],
           "photoAlt": "Men gathered in fellowship and biblical reflection"
         },
         {
-          "id": "ujieres",
+          "id": "damas",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
+          "categoryId": "family",
+          "title": "Women's Ministry",
+          "subtitle": "Women Who Love Christ, Their Families, and Transform Their Surroundings",
+          "description": [
+            "Our Women's Ministry exists to equip and empower every woman to live fully in God's design for her life, her family, and her community. Through Bible studies, times of prayer, retreats, and service projects, we seek to grow together in the knowledge of Jesus and reflect His love in everything we do.",
+            "We invite you to be part of this family of women who pray for one another and for their respective families, celebrate each other's victories, and uphold one another with grace in every season of life."
+          ],
+          "photoAlt": "Women's group in prayer and Bible study"
+        },
+        {
+          "id": "educacion",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
+          "categoryId": "family",
+          "title": "Christian Education Ministry",
+          "subtitle": "Growing in Knowledge, Application, and Transformation Through the Word of God",
+          "description": [
+            "We believe that a strong faith is built over time through the diligent and faithful study of the Word of God. Our Christian Education Ministry exists to form disciples with solid biblical foundations, able to think, apply, and be transformed by the Word of God.",
+            "Through structured classes designed for all different ages and groups, and relevant Bible-based topics, we help every believer go deeper into Scripture and apply it so they may be transformed by it."
+          ],
+          "photoAlt": "Bible study and Christian Education formation"
+        },
+        {
+          "id": "evangelismo",
           "entityType": "ministry",
           "typeLabel": "Ministry",
           "categoryId": "service",
-          "categoryLabel": "Service & Outreach",
-          "title": "Ushers & Hospitality Ministry",
-          "description": "The welcoming smile at our doors, dedicated to greeting every guest warmly and assisting throughout our services.",
-          "schedule": "Tuesdays · 7:30 PM · Fridays · 7:30 PM · Sundays · 10:30 AM",
-          "photoAlt": "Hospitality team welcoming the congregation"
+          "title": "Evangelism Ministry",
+          "subtitle": "Freely Giving the Grace We Have Freely Received",
+          "description": [
+            "At Iglesia Cristiana del Dios Vivo, we believe the Gospel of Christ is the good news—the very best news our community and the world can hear. Our Evangelism Ministry exists to carry the message of salvation, grace, and restoration beyond the walls of our building, connecting with our neighbors in a genuine and compassionate way.",
+            "Through evangelism groups, community outreach days, prayer and preaching in the streets of our cities, hospital visits, and respectful conversations, we seek to be a bridge of hope for every person who needs to know the transforming love of Christ."
+          ],
+          "photoAlt": "Evangelism Ministry team in community outreach"
+        },
+        {
+          "id": "jovenes",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
+          "categoryId": "family",
+          "title": "Youth & Young Adults Ministry",
+          "subtitle": "A Real Place for Real Questions and Genuine Faith",
+          "description": [
+            "We, Iglesia Cristiana del Dios Vivo, believe that youth is filled with decisions, changes, and important questions about everyday life and the future ahead. That is why our Youth & Young Adults Ministry is a community where you don't have to pretend to have it all figured out. Here you will find genuine friends, pastors, and leaders who listen to your questions and struggles.",
+            "We foster relevant conversations grounded in the Word of God and Bible classes designed to empower the lives of our teens and young adults. We want to walk alongside you as you discover your purpose, strengthen your identity in Christ, and learn to live out your faith boldly at school, university, and work."
+          ],
+          "photoAlt": "Christian youth and young adults in fellowship and study"
+        },
+        {
+          "id": "prisiones",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
+          "categoryId": "service",
+          "title": "Prison Ministry",
+          "subtitle": "God's Grace That Crosses Walls and Restores Lives",
+          "description": [
+            "At Iglesia Cristiana del Dios Vivo, we believe no person is beyond the reach of God's love, forgiveness, and redemption. Our Prison Ministry has existed for more than a decade to bring the message of love, forgiveness, and redemption.",
+            "We proclaim spiritual freedom to those who are deprived of physical freedom, reminding them of their value and dignity before God. Through authorized visits, Bible studies, correspondence, and constant prayer, we seek to walk alongside genuine processes of spiritual transformation."
+          ],
+          "photoAlt": "Prison Ministry bringing hope and spiritual restoration"
+        },
+        {
+          "id": "ninos",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
+          "categoryId": "family",
+          "title": "Children's Ministry",
+          "subtitle": "",
+          "description": [
+            "We, Iglesia Cristiana del Dios Vivo, believe that children are not only the church of the future—they are a vital part of the church today. Our Children's Ministry is designed so your kids can come to know the love of Jesus in a creative, dynamic, and age-appropriate way.",
+            "On Tuesdays, while you enjoy Bible classes in the sanctuary, our teachers—who form a wonderful team of trained and vetted volunteers—care for and teach the Word of God to your little ones in a clean, safe, and joyful environment. We want to partner with you as a parent to help your children build a well-rounded life that honors and glorifies God."
+          ],
+          "photoAlt": "Children learning the Word of God in Children's Ministry"
         }
       ]
     },
