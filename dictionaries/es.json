@@ -31,18 +31,20 @@
     },
     "navigationTitle": "Navegación",
     "visitTitle": "Horarios y Sede",
-    "serviceTimesLabel": "Servicios Dominicales",
-    "serviceTimesValue": "10:00 AM",
-    "bibleStudyLabel": "Estudio Bíblico y Oración",
-    "bibleStudyValue": "Miércoles 7:30 PM",
-    "locationLabel": "Auditorio Principal",
-    "locationValue": "Av. Central 1204, Sector Norte",
+    "serviceTimesLabel": "Servicio Evangelístico",
+    "serviceTimesValue": "Domingos · 10:30 AM",
+    "bibleStudyLabel": "Estudios Bíblicos",
+    "bibleStudyValue": "Martes · 7:30 PM",
+    "worshipServiceLabel": "Servicio de Adoración",
+    "worshipServiceValue": "Viernes · 7:30 PM",
+    "locationLabel": "Sede Principal",
+    "locationValue": "870 Hamilton St., Somerset, NJ 08873",
     "prayer": {
       "title": "Peticiones de Oración",
       "description": "¿Necesitas acompañamiento en oración? Nuestro equipo pastoral y ministerial ora continuamente por ti y tu familia.",
       "cta": "Solicitar Oración",
       "pastoralLineLabel": "Línea Pastoral:",
-      "pastoralLineValue": "(800) 555-3467"
+      "pastoralLineValue": "(732) 745-5853"
     },
     "copyright": "Iglesia Cristiana del Dios Vivo. Todos los derechos reservados.",
     "bottomLinks": {
@@ -106,27 +108,23 @@
       "subtitle": "Te esperamos con los brazos abiertos en cada una de nuestras reuniones semanales.",
       "cards": [
         {
-          "title": "Servicio Dominical",
-          "schedule": "10:00 AM & 12:00 PM"
+          "title": "Estudios Bíblicos",
+          "schedule": "Martes · 7:30 PM"
         },
         {
-          "title": "Oración Matutina",
-          "schedule": "8:00 AM (Lunes - Sábado)"
+          "title": "Servicio de Adoración",
+          "schedule": "Viernes · 7:30 PM"
         },
         {
-          "title": "Reflexión y Estudio",
-          "schedule": "7:00 PM (Miércoles)"
-        },
-        {
-          "title": "Vigilia & Especiales",
-          "schedule": "Según calendario mensual"
+          "title": "Servicio Evangelístico",
+          "schedule": "Domingo · 10:30 AM"
         }
       ],
       "ticker": [
-        "Culto General: Domingos 10:00 AM",
-        "Sede Central · Te esperamos",
-        "Todos son bienvenidos a compartir en fraternidad",
-        "Transmisión en Vivo Domingos"
+        "Domingos · 10:30 AM — Servicio Evangelístico",
+        "Martes · 7:30 PM — Estudios Bíblicos",
+        "Viernes · 7:30 PM — Servicio de Adoración",
+        "870 Hamilton St., Somerset, NJ 08873"
       ]
     },
     "ministries": {
@@ -333,26 +331,26 @@
       "title": "Horarios de Celebración",
       "items": [
         {
-          "title": "Culto Dominical",
-          "description": "Celebración general y alabanza en familia",
-          "time": "10:00 AM",
+          "title": "Estudios Bíblicos",
+          "description": "Martes de crecimiento y enseñanza en la Palabra",
+          "time": "Martes · 7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Servicio de Adoración",
+          "description": "Viernes de alabanza y búsqueda de la presencia de Dios",
+          "time": "Viernes · 7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Servicio Evangelístico",
+          "description": "Celebración dominical y mensaje de salvación en familia",
+          "time": "Domingo · 10:30 AM",
           "highlight": true
-        },
-        {
-          "title": "Estudio Bíblico & Oración",
-          "description": "Miércoles de refrigerio espiritual",
-          "time": "7:30 PM",
-          "highlight": false
-        },
-        {
-          "title": "Reunión de Jóvenes",
-          "description": "Sábados dinámicos y de comunión",
-          "time": "6:00 PM",
-          "highlight": false
         }
       ],
-      "addressLabel": "Sede Central:",
-      "addressText": "Av. Central 1204, Sector Norte. Estacionamiento gratuito disponible para todos los visitantes.",
+      "addressLabel": "Sede Principal:",
+      "addressText": "870 Hamilton St., Somerset, NJ 08873. Estacionamiento disponible para visitantes.",
       "cta": "Planifica tu visita"
     },
     "location": {
@@ -379,23 +377,23 @@
       "title": "Visítanos o Escríbenos",
       "intro": "Siempre hay un lugar reservado para ti. Ya sea presencialmente o en línea, deseamos acompañarte en tu caminar espiritual.",
       "address": {
-        "title": "Nuestra Sede Central",
-        "line1": "Av. Central 1204, Sector Norte",
-        "line2": "CP 45000, Ciudad",
-        "reference": "Ref: Frente a Plaza Los Olivos"
+        "title": "Nuestra Sede Principal",
+        "line1": "870 Hamilton St.",
+        "line2": "Somerset, NJ 08873",
+        "reference": "Iglesia Cristiana del Dios Vivo · Sede Principal"
       },
       "schedules": {
         "title": "Horarios de Celebración",
         "items": [
-          { "label": "Culto Dominical:", "time": "10:00 AM" },
-          { "label": "Estudio Bíblico & Oración:", "time": "Mié 7:30 PM" },
-          { "label": "Reunión de Jóvenes:", "time": "Sáb 6:00 PM" }
+          { "label": "Estudios Bíblicos:", "time": "Martes · 7:30 PM" },
+          { "label": "Servicio de Adoración:", "time": "Viernes · 7:30 PM" },
+          { "label": "Servicio Evangelístico:", "time": "Domingo · 10:30 AM" }
         ]
       },
       "pastoralContact": {
         "title": "Contacto Pastoral Inmediato",
         "phoneLabel": "Teléfono:",
-        "phoneValue": "(555) 123-4567",
+        "phoneValue": "(732) 745-5853",
         "emailLabel": "Email:",
         "emailValue": "oracion@diosvivo.org"
       }
@@ -412,7 +410,7 @@
         "fullNameLabel": "Nombre Completo *",
         "fullNamePlaceholder": "Tu nombre y apellido",
         "phoneLabel": "Teléfono o WhatsApp",
-        "phonePlaceholder": "Ej. +1 555 000 1234",
+        "phonePlaceholder": "Ej. (732) 745-5853",
         "emailLabel": "Correo Electrónico *",
         "emailPlaceholder": "tucorreo@ejemplo.com",
         "subjectLabel": "Tipo de Petición / Asunto *",
@@ -451,11 +449,11 @@
       "subtitle": "Contamos con estacionamiento gratuito para visitantes, accesibilidad para personas con movilidad reducida y equipo de bienvenida.",
       "cardBadge": "IC",
       "cardTitle": "Iglesia Cristiana del Dios Vivo",
-      "cardSubtitle": "Auditorio Principal & Parqueo",
+      "cardSubtitle": "Sede Principal",
       "addressLabel": "Dirección:",
-      "addressValue": "Av. Central 1204",
+      "addressValue": "870 Hamilton St., Somerset, NJ 08873",
       "parkingLabel": "Estacionamiento:",
-      "parkingValue": "Acceso por lateral norte",
+      "parkingValue": "Disponible para visitantes",
       "openMaps": "Abrir en Google Maps",
       "iframeTitle": "Mapa de ubicación de Iglesia Cristiana del Dios Vivo"
     },
@@ -476,83 +474,122 @@
       "subtitle": "Explora nuestros ministerios según tu etapa de vida o llamado de servicio y conecta con un equipo apasionado por Jesús.",
       "categories": [
         { "id": "all", "label": "Todos" },
+        { "id": "departments", "label": "Departamentos" },
         { "id": "family", "label": "Familia y Edades" },
         { "id": "worship", "label": "Adoración y Artes" },
         { "id": "service", "label": "Servicio y Alcance" }
       ],
-      "joinCta": "Participar en este ministerio",
+      "joinCta": "Participar en este área",
       "items": [
         {
+          "id": "misiones",
+          "entityType": "department",
+          "typeLabel": "Departamento",
+          "categoryId": "service",
+          "categoryLabel": "Servicio y Alcance",
+          "title": "Departamento de Misiones",
+          "description": "Impulsamos la obra misionera y el respaldo continuo a las iglesias y obras levantadas en Honduras, El Salvador y México, llevando el Evangelio y apoyo integral.",
+          "schedule": "Reuniones mensuales · Según calendario",
+          "photoAlt": "Obra misionera en Honduras, El Salvador y México"
+        },
+        {
+          "id": "educacion",
+          "entityType": "department",
+          "typeLabel": "Departamento",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Departamento de Educación Cristiana",
+          "description": "Equipamos a la congregación mediante estudios bíblicos estructurados, discipulado y formación doctrinal sólida para toda la familia.",
+          "schedule": "Martes · 7:30 PM",
+          "photoAlt": "Estudio bíblico y formación en Educación Cristiana"
+        },
+        {
+          "id": "evangelismo",
+          "entityType": "department",
+          "typeLabel": "Departamento",
+          "categoryId": "service",
+          "categoryLabel": "Servicio y Alcance",
+          "title": "Departamento de Evangelismo",
+          "description": "Compartimos las buenas nuevas de salvación en nuestra comunidad de Somerset y sus alrededores con compasión, fe y testimonio vivo.",
+          "schedule": "Domingos · 10:30 AM",
+          "photoAlt": "Equipo del Departamento de Evangelismo en alcance comunitario"
+        },
+        {
           "id": "alabanza",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "worship",
           "categoryLabel": "Adoración y Artes",
-          "title": "Alabanza y Adoración",
+          "title": "Ministerio de Alabanza y Adoración",
           "description": "Guiamos a la congregación a exaltar el nombre de Dios con música, excelencia y un corazón rendido en espíritu y verdad.",
-          "schedule": "Ensayos: Jueves 7:00 PM · Domingos 10:00 AM",
+          "schedule": "Viernes · 7:30 PM · Domingos · 10:30 AM",
           "photoAlt": "Equipo de alabanza guiando la adoración en la iglesia"
         },
         {
           "id": "jovenes",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "family",
           "categoryLabel": "Familia y Edades",
-          "title": "Jóvenes",
+          "title": "Ministerio de Jóvenes",
           "description": "Una generación apasionada por Cristo que se reúne para estudiar la Biblia, compartir amistad genuina y vivir con propósito.",
-          "schedule": "Sábados · 6:00 PM",
+          "schedule": "Viernes · 7:30 PM",
           "photoAlt": "Grupo de jóvenes cristianos en comunión y estudio"
         },
         {
           "id": "ninos",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "family",
           "categoryLabel": "Familia y Edades",
-          "title": "Escuela Dominical / Niños",
+          "title": "Ministerio de Escuela Dominical / Niños",
           "description": "Un ambiente seguro, creativo y lleno de alegría donde los más pequeños conocen las verdades bíblicas desde temprana edad.",
-          "schedule": "Domingos · 10:00 AM",
+          "schedule": "Domingos · 10:30 AM",
           "photoAlt": "Niños aprendiendo historias bíblicas en la escuela dominical"
         },
         {
           "id": "matrimonios",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "family",
           "categoryLabel": "Familia y Edades",
-          "title": "Matrimonios y Familia",
+          "title": "Ministerio de Matrimonios y Familia",
           "description": "Fortalecemos los hogares sobre el fundamento de Cristo mediante consejería bíblica, talleres y encuentros de parejas.",
-          "schedule": "Primer viernes de mes · 7:30 PM",
+          "schedule": "Encuentros mensuales · 7:30 PM",
           "photoAlt": "Parejas y familias compartiendo en comunidad cristiana"
         },
         {
           "id": "damas",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "family",
           "categoryLabel": "Familia y Edades",
-          "title": "Damas",
+          "title": "Ministerio de Damas",
           "description": "Mujeres de fe que se animan mutuamente en oración, estudio de las Escrituras y servicio compasivo hacia otras familias.",
-          "schedule": "Segundo sábado de mes · 4:00 PM",
+          "schedule": "Reuniones mensuales · Según calendario",
           "photoAlt": "Reunión de mujeres en oración y estudio bíblico"
         },
         {
           "id": "caballeros",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "family",
           "categoryLabel": "Familia y Edades",
-          "title": "Caballeros",
+          "title": "Ministerio de Caballeros",
           "description": "Formando hombres íntegros, líderes servidores en sus hogares, iglesias y lugares de trabajo conforme al carácter de Cristo.",
-          "schedule": "Último sábado de mes · 8:00 AM",
+          "schedule": "Reuniones mensuales · Según calendario",
           "photoAlt": "Hombres reunidos en fraternidad y reflexión bíblica"
         },
         {
           "id": "ujieres",
+          "entityType": "ministry",
+          "typeLabel": "Ministerio",
           "categoryId": "service",
           "categoryLabel": "Servicio y Alcance",
-          "title": "Ujieres y Hospitalidad",
+          "title": "Ministerio de Ujieres y Hospitalidad",
           "description": "El rostro amable en nuestras puertas, encargados de recibir con calidez a cada visitante y asistir durante las celebraciones.",
-          "schedule": "Domingos · 9:15 AM · Miércoles 7:00 PM",
+          "schedule": "Martes · 7:30 PM · Viernes · 7:30 PM · Domingos · 10:30 AM",
           "photoAlt": "Equipo de bienvenida recibiendo a la congregación"
-        },
-        {
-          "id": "evangelismo",
-          "categoryId": "service",
-          "categoryLabel": "Servicio y Alcance",
-          "title": "Evangelismo y Misiones",
-          "description": "Llevamos el mensaje del Evangelio y ayuda solidaria a nuestra ciudad y campos misioneros con compasión y fe.",
-          "schedule": "Jornadas quincenales · Sábados 9:00 AM",
-          "photoAlt": "Voluntarios sirviendo en alcance comunitario y misiones"
         }
       ]
     },

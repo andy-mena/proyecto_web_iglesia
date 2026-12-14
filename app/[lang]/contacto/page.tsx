@@ -179,9 +179,12 @@ export default async function ContactoPage({
                     </h3>
                     <p className="mt-1 font-sans text-gray-600">
                       {infoCard.pastoralContact.phoneLabel}{" "}
-                      <span className="font-bold text-navy-deep">
+                      <a
+                        href="tel:+17327455853"
+                        className="font-bold text-navy-deep transition-colors hover:text-crimson-primary"
+                      >
                         {infoCard.pastoralContact.phoneValue}
-                      </span>
+                      </a>
                     </p>
                     <p className="mt-0.5 font-sans text-gray-600">
                       {infoCard.pastoralContact.emailLabel}{" "}
@@ -248,7 +251,7 @@ export default async function ContactoPage({
           <div className="relative mt-10 overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
             <iframe
               title={map.iframeTitle}
-              src="https://www.openstreetmap.org/export/embed.html?bbox=-99.18%2C19.40%2C-99.10%2C19.46&layer=mapnik"
+              src="https://www.google.com/maps?q=870+Hamilton+St.,+Somerset,+NJ+08873&output=embed"
               loading="lazy"
               className="h-[380px] w-full border-0 md:h-[440px]"
             />
@@ -287,7 +290,7 @@ export default async function ContactoPage({
             {/* Botón flotante inferior derecha */}
             <div className="border-t border-border-subtle bg-white p-3 text-right sm:absolute sm:right-4 sm:bottom-4 sm:border-0 sm:bg-transparent sm:p-0">
               <a
-                href="https://maps.google.com/?q=Iglesia+Cristiana+del+Dios+Vivo"
+                href="https://www.google.com/maps/search/?api=1&query=870+Hamilton+St.,+Somerset,+NJ+08873"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-md border border-border-subtle bg-white px-4 py-2.5 font-heading text-xs font-bold text-navy-deep shadow-md transition-colors hover:border-navy-deep hover:bg-bg-subtle focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"

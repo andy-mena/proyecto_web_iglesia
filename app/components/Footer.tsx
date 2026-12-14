@@ -142,6 +142,14 @@ export default function Footer({ lang, dict }: FooterProps) {
             </div>
             <div>
               <dt className="font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gray-400">
+                {dict.footer.worshipServiceLabel}
+              </dt>
+              <dd className="mt-0.5 font-sans text-sm font-bold text-white">
+                {dict.footer.worshipServiceValue}
+              </dd>
+            </div>
+            <div>
+              <dt className="font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gray-400">
                 {dict.footer.locationLabel}
               </dt>
               <dd className="mt-0.5 font-sans text-sm font-bold text-white">
@@ -180,9 +188,12 @@ export default function Footer({ lang, dict }: FooterProps) {
 
           <p className="mt-3 font-sans text-xs text-gray-400">
             {dict.footer.prayer.pastoralLineLabel}{" "}
-            <span className="font-semibold text-white">
+            <a
+              href="tel:+17327455853"
+              className="font-semibold text-white transition-colors hover:text-gold-warm"
+            >
               {dict.footer.prayer.pastoralLineValue}
-            </span>
+            </a>
           </p>
         </div>
       </div>

@@ -210,7 +210,7 @@ export default async function SoyNuevoPage({
               </div>
 
               <a
-                href="https://maps.google.com/?q=Iglesia+Cristiana+del+Dios+Vivo"
+                href="https://www.google.com/maps/search/?api=1&query=870+Hamilton+St.,+Somerset,+NJ+08873"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex shrink-0 items-center gap-2 rounded border border-border-subtle bg-bg-canvas px-4 py-2.5 font-heading text-xs font-bold uppercase tracking-[0.04em] text-navy-deep transition-colors hover:border-navy-deep hover:bg-bg-subtle focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
@@ -236,7 +236,7 @@ export default async function SoyNuevoPage({
             <div className="mt-6 overflow-hidden rounded-lg border border-border-subtle">
               <iframe
                 title={location.mapTitle}
-                src="https://www.openstreetmap.org/export/embed.html?bbox=-99.18%2C19.40%2C-99.10%2C19.46&layer=mapnik"
+                src="https://www.google.com/maps?q=870+Hamilton+St.,+Somerset,+NJ+08873&output=embed"
                 loading="lazy"
                 className="aspect-video w-full border-0"
               />

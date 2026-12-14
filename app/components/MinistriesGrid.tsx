@@ -13,6 +13,12 @@ interface MinistriesGridProps {
 }
 
 const MINISTRY_IMAGES: Record<string, string> = {
+  misiones:
+    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=900&q=80",
+  educacion:
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=900&q=80",
+  evangelismo:
+    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
   alabanza:
     "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=900&q=80",
   jovenes:
@@ -27,8 +33,6 @@ const MINISTRY_IMAGES: Record<string, string> = {
     "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=900&q=80",
   ujieres:
     "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
-  evangelismo:
-    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=900&q=80",
 };
 
 export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
@@ -37,7 +41,9 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
   const filteredItems =
     activeCategory === "all"
       ? dict.items
-      : dict.items.filter((item) => item.categoryId === activeCategory);
+      : activeCategory === "departments"
+        ? dict.items.filter((item) => item.entityType === "department")
+        : dict.items.filter((item) => item.categoryId === activeCategory);
 
   return (
     <section className="bg-bg-canvas py-16 md:py-24">
@@ -100,9 +106,20 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <span className="inline-block self-start rounded bg-[#FEF9EE] px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] text-gold-hover">
-                  {item.categoryLabel}
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span
+                    className={`inline-block rounded px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] ${
+                      item.entityType === "department"
+                        ? "bg-navy-deep text-gold-warm"
+                        : "bg-crimson-primary/10 text-crimson-primary"
+                    }`}
+                  >
+                    {item.typeLabel}
+                  </span>
+                  <span className="inline-block rounded bg-[#FEF9EE] px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] text-gold-hover">
+                    {item.categoryLabel}
+                  </span>
+                </div>
 
                 <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
                   {item.title}

@@ -31,18 +31,20 @@
     },
     "navigationTitle": "Navigation",
     "visitTitle": "Schedule & Location",
-    "serviceTimesLabel": "Sunday Services",
-    "serviceTimesValue": "10:00 AM",
-    "bibleStudyLabel": "Bible Study & Prayer",
-    "bibleStudyValue": "Wednesdays 7:30 PM",
-    "locationLabel": "Main Auditorium",
-    "locationValue": "1204 Central Ave, North District",
+    "serviceTimesLabel": "Evangelistic Service",
+    "serviceTimesValue": "Sundays · 10:30 AM",
+    "bibleStudyLabel": "Bible Studies",
+    "bibleStudyValue": "Tuesdays · 7:30 PM",
+    "worshipServiceLabel": "Worship Service",
+    "worshipServiceValue": "Fridays · 7:30 PM",
+    "locationLabel": "Main Campus",
+    "locationValue": "870 Hamilton St., Somerset, NJ 08873",
     "prayer": {
       "title": "Prayer Requests",
       "description": "Need prayer support? Our pastoral and ministry team prays continuously for you and your family.",
       "cta": "Request Prayer",
       "pastoralLineLabel": "Pastoral Line:",
-      "pastoralLineValue": "(800) 555-3467"
+      "pastoralLineValue": "(732) 745-5853"
     },
     "copyright": "Iglesia Cristiana del Dios Vivo. All rights reserved.",
     "bottomLinks": {
@@ -106,27 +108,23 @@
       "subtitle": "We welcome you with open arms at each of our weekly gatherings.",
       "cards": [
         {
-          "title": "Sunday Service",
-          "schedule": "10:00 AM & 12:00 PM"
+          "title": "Bible Studies",
+          "schedule": "Tuesdays · 7:30 PM"
         },
         {
-          "title": "Morning Prayer",
-          "schedule": "8:00 AM (Monday - Saturday)"
+          "title": "Worship Service",
+          "schedule": "Fridays · 7:30 PM"
         },
         {
-          "title": "Bible Study & Reflection",
-          "schedule": "7:00 PM (Wednesday)"
-        },
-        {
-          "title": "Vigils & Special Nights",
-          "schedule": "Per monthly calendar"
+          "title": "Evangelistic Service",
+          "schedule": "Sundays · 10:30 AM"
         }
       ],
       "ticker": [
-        "Main Service: Sundays 10:00 AM",
-        "Main Campus · Welcome Home",
-        "Everyone is welcome to share in fellowship",
-        "Sunday Livestream Available"
+        "Sundays · 10:30 AM — Evangelistic Service",
+        "Tuesdays · 7:30 PM — Bible Studies",
+        "Fridays · 7:30 PM — Worship Service",
+        "870 Hamilton St., Somerset, NJ 08873"
       ]
     },
     "ministries": {
@@ -333,26 +331,26 @@
       "title": "Celebration Schedule",
       "items": [
         {
-          "title": "Sunday Service",
-          "description": "Main worship celebration for the whole family",
-          "time": "10:00 AM",
+          "title": "Bible Studies",
+          "description": "Tuesday evening growth and teaching in God's Word",
+          "time": "Tuesdays · 7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Worship Service",
+          "description": "Friday night praise and seeking God's presence",
+          "time": "Fridays · 7:30 PM",
+          "highlight": false
+        },
+        {
+          "title": "Evangelistic Service",
+          "description": "Sunday celebration and Gospel message for the whole family",
+          "time": "Sundays · 10:30 AM",
           "highlight": true
-        },
-        {
-          "title": "Bible Study & Prayer",
-          "description": "Wednesday evening spiritual renewal",
-          "time": "7:30 PM",
-          "highlight": false
-        },
-        {
-          "title": "Youth Gathering",
-          "description": "Dynamic Saturday fellowship for youth",
-          "time": "6:00 PM",
-          "highlight": false
         }
       ],
       "addressLabel": "Main Campus:",
-      "addressText": "1204 Central Ave, North District. Free parking is available for all visitors.",
+      "addressText": "870 Hamilton St., Somerset, NJ 08873. Visitor parking is available.",
       "cta": "Plan Your Visit"
     },
     "location": {
@@ -380,22 +378,22 @@
       "intro": "There is always a place reserved for you. Whether in person or online, we want to walk alongside you in your spiritual journey.",
       "address": {
         "title": "Our Main Campus",
-        "line1": "1204 Central Ave, North District",
-        "line2": "ZIP 45000, City",
-        "reference": "Ref: Across from Los Olivos Plaza"
+        "line1": "870 Hamilton St.",
+        "line2": "Somerset, NJ 08873",
+        "reference": "Iglesia Cristiana del Dios Vivo · Main Campus"
       },
       "schedules": {
         "title": "Celebration Schedule",
         "items": [
-          { "label": "Sunday Service:", "time": "10:00 AM" },
-          { "label": "Bible Study & Prayer:", "time": "Wed 7:30 PM" },
-          { "label": "Youth Gathering:", "time": "Sat 6:00 PM" }
+          { "label": "Bible Studies:", "time": "Tue · 7:30 PM" },
+          { "label": "Worship Service:", "time": "Fri · 7:30 PM" },
+          { "label": "Evangelistic Service:", "time": "Sun · 10:30 AM" }
         ]
       },
       "pastoralContact": {
         "title": "Direct Pastoral Contact",
         "phoneLabel": "Phone:",
-        "phoneValue": "(555) 123-4567",
+        "phoneValue": "(732) 745-5853",
         "emailLabel": "Email:",
         "emailValue": "oracion@diosvivo.org"
       }
@@ -412,7 +410,7 @@
         "fullNameLabel": "Full Name *",
         "fullNamePlaceholder": "Your full name",
         "phoneLabel": "Phone or WhatsApp",
-        "phonePlaceholder": "e.g. +1 555 000 1234",
+        "phonePlaceholder": "e.g. (732) 745-5853",
         "emailLabel": "Email Address *",
         "emailPlaceholder": "youremail@example.com",
         "subjectLabel": "Request Type / Subject *",
@@ -451,11 +449,11 @@
       "subtitle": "We offer free visitor parking, accessible facilities for reduced mobility, and a friendly welcome team.",
       "cardBadge": "IC",
       "cardTitle": "Iglesia Cristiana del Dios Vivo",
-      "cardSubtitle": "Main Auditorium & Parking",
+      "cardSubtitle": "Main Campus",
       "addressLabel": "Address:",
-      "addressValue": "1204 Central Ave",
+      "addressValue": "870 Hamilton St., Somerset, NJ 08873",
       "parkingLabel": "Parking:",
-      "parkingValue": "North side entrance",
+      "parkingValue": "Available for visitors",
       "openMaps": "Open in Google Maps",
       "iframeTitle": "Location map of Iglesia Cristiana del Dios Vivo"
     },
@@ -476,83 +474,122 @@
       "subtitle": "Explore our ministries by life stage or calling to serve and connect with a team passionate about Jesus.",
       "categories": [
         { "id": "all", "label": "All" },
+        { "id": "departments", "label": "Departments" },
         { "id": "family", "label": "Family & Ages" },
         { "id": "worship", "label": "Worship & Arts" },
         { "id": "service", "label": "Service & Outreach" }
       ],
-      "joinCta": "Join this ministry",
+      "joinCta": "Get involved in this area",
       "items": [
         {
+          "id": "misiones",
+          "entityType": "department",
+          "typeLabel": "Department",
+          "categoryId": "service",
+          "categoryLabel": "Service & Outreach",
+          "title": "Department of Missions",
+          "description": "Advancing missionary outreach and ongoing support for churches and ministries established in Honduras, El Salvador, and Mexico, sharing the Gospel and practical care.",
+          "schedule": "Monthly gatherings · Per calendar",
+          "photoAlt": "Missionary outreach in Honduras, El Salvador, and Mexico"
+        },
+        {
+          "id": "educacion",
+          "entityType": "department",
+          "typeLabel": "Department",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Department of Christian Education",
+          "description": "Equipping the congregation through structured Bible studies, discipleship, and sound doctrinal teaching for the entire family.",
+          "schedule": "Tuesdays · 7:30 PM",
+          "photoAlt": "Bible study and Christian Education formation"
+        },
+        {
+          "id": "evangelismo",
+          "entityType": "department",
+          "typeLabel": "Department",
+          "categoryId": "service",
+          "categoryLabel": "Service & Outreach",
+          "title": "Department of Evangelism",
+          "description": "Sharing the good news of salvation throughout Somerset and surrounding communities with compassion, faith, and living witness.",
+          "schedule": "Sundays · 10:30 AM",
+          "photoAlt": "Department of Evangelism team in community outreach"
+        },
+        {
           "id": "alabanza",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "worship",
           "categoryLabel": "Worship & Arts",
-          "title": "Praise & Worship",
+          "title": "Praise & Worship Ministry",
           "description": "Leading the congregation to exalt God's name through music, excellence, and hearts surrendered in spirit and truth.",
-          "schedule": "Rehearsals: Thursdays 7:00 PM · Sundays 10:00 AM",
+          "schedule": "Fridays · 7:30 PM · Sundays · 10:30 AM",
           "photoAlt": "Worship team leading praise at church"
         },
         {
           "id": "jovenes",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "family",
           "categoryLabel": "Family & Ages",
           "title": "Youth Ministry",
           "description": "A generation passionate about Christ gathering to study Scripture, build authentic friendships, and live on purpose.",
-          "schedule": "Saturdays · 6:00 PM",
+          "schedule": "Fridays · 7:30 PM",
           "photoAlt": "Christian youth group in fellowship and study"
         },
         {
           "id": "ninos",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "family",
           "categoryLabel": "Family & Ages",
-          "title": "Sunday School / Kids",
+          "title": "Sunday School / Kids Ministry",
           "description": "A safe, creative, and joyful environment where children learn foundational biblical truths from an early age.",
-          "schedule": "Sundays · 10:00 AM",
+          "schedule": "Sundays · 10:30 AM",
           "photoAlt": "Children learning Bible stories in Sunday School"
         },
         {
           "id": "matrimonios",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "family",
           "categoryLabel": "Family & Ages",
-          "title": "Marriage & Family",
+          "title": "Marriage & Family Ministry",
           "description": "Strengthening homes upon the foundation of Christ through biblical counsel, workshops, and couples gatherings.",
-          "schedule": "First Friday of the month · 7:30 PM",
+          "schedule": "Monthly gatherings · 7:30 PM",
           "photoAlt": "Couples and families sharing in Christian community"
         },
         {
           "id": "damas",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "family",
           "categoryLabel": "Family & Ages",
           "title": "Women's Ministry",
           "description": "Women of faith encouraging one another through prayer, Scripture study, and compassionate service to families.",
-          "schedule": "Second Saturday of the month · 4:00 PM",
+          "schedule": "Monthly gatherings · Per calendar",
           "photoAlt": "Women's group in prayer and Bible study"
         },
         {
           "id": "caballeros",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "family",
           "categoryLabel": "Family & Ages",
           "title": "Men's Ministry",
           "description": "Equipping men of integrity to be servant leaders in their homes, church, and workplaces reflecting Christ's character.",
-          "schedule": "Last Saturday of the month · 8:00 AM",
+          "schedule": "Monthly gatherings · Per calendar",
           "photoAlt": "Men gathered in fellowship and biblical reflection"
         },
         {
           "id": "ujieres",
+          "entityType": "ministry",
+          "typeLabel": "Ministry",
           "categoryId": "service",
           "categoryLabel": "Service & Outreach",
-          "title": "Ushers & Hospitality",
+          "title": "Ushers & Hospitality Ministry",
           "description": "The welcoming smile at our doors, dedicated to greeting every guest warmly and assisting throughout our services.",
-          "schedule": "Sundays · 9:15 AM · Wednesdays 7:00 PM",
+          "schedule": "Tuesdays · 7:30 PM · Fridays · 7:30 PM · Sundays · 10:30 AM",
           "photoAlt": "Hospitality team welcoming the congregation"
-        },
-        {
-          "id": "evangelismo",
-          "categoryId": "service",
-          "categoryLabel": "Service & Outreach",
-          "title": "Evangelism & Missions",
-          "description": "Sharing the Gospel message and practical support across our city and mission fields with compassion and faith.",
-          "schedule": "Biweekly outreach · Saturdays 9:00 AM",
-          "photoAlt": "Volunteers serving in community outreach and missions"
         }
       ]
     },
