@@ -651,5 +651,12 @@
       "subtitle": "Nuestro equipo pastoral estará encantado de orientarte y ayudarte a dar tus primeros pasos en el ministerio.",
       "cta": "Quiero Servir"
     }
+  },
+  "notFound": {
+    "eyebrow": "PÁGINA NO ENCONTRADA",
+    "title": "Parece que esta página no está disponible",
+    "description": "El enlace que buscas pudo haber cambiado o ya no existe, pero nuestra casa siempre tiene las puertas abiertas para ti y tu familia.",
+    "homeCta": "Volver al Inicio",
+    "visitCta": "Planifica tu Visita"
   }
 }

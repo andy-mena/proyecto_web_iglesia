@@ -651,5 +651,12 @@
       "subtitle": "Our pastoral team will gladly guide you and help you take your first steps in ministry.",
       "cta": "I Want to Serve"
     }
+  },
+  "notFound": {
+    "eyebrow": "PAGE NOT FOUND",
+    "title": "It looks like this page isn't available",
+    "description": "The link you followed may have moved or no longer exists, but our doors are always open for you and your family.",
+    "homeCta": "Back to Home",
+    "visitCta": "Plan Your Visit"
   }
 }
