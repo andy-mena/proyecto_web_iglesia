@@ -106,7 +106,7 @@ export default async function SobreNosotrosPage({
               </p>
             </div>
 
-            {/* 3 mini-tarjetas: Nuestra Misión, Nuestra Visión, Nuestros Valores */}
+            {/* 3 tarjetas: Nuestra Visión, Nuestra Misión, Nuestros Valores */}
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
               {belief.cards.map((card, index) => (
                 <div
@@ -127,7 +127,7 @@ export default async function SobreNosotrosPage({
                   <h3 className="mt-3 font-heading text-base font-bold text-navy-deep">
                     {card.title}
                   </h3>
-                  <p className="mt-2 font-sans text-xs leading-relaxed text-gray-600">
+                  <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600">
                     {card.description}
                   </p>
                 </div>
@@ -161,46 +161,57 @@ export default async function SobreNosotrosPage({
         </div>
       </section>
 
-      {/* Sección 2: De un pequeño salón de oración a una familia viva y vibrante */}
+      {/* Sección 2: Nuestra Historia — Nuestros Humildes Comienzos (Timeline) */}
       <section className="bg-bg-subtle py-16 md:py-24">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="grid grid-cols-1 items-center gap-10 rounded-2xl border border-border-subtle bg-bg-canvas p-6 shadow-[0_4px_12px_rgba(0,0,0,0.04)] md:grid-cols-12 md:p-12">
-            <div className="md:col-span-7">
-              <span className="inline-block rounded bg-crimson-primary/10 px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-crimson-primary">
-                {history.eyebrow}
-              </span>
-              <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-navy-deep md:text-[36px] md:leading-[44px]">
-                {history.title}
-              </h2>
+          <div className="max-w-3xl">
+            <span className="inline-block rounded bg-crimson-primary/10 px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-crimson-primary">
+              {history.eyebrow}
+            </span>
+            <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy-deep md:text-[40px] md:leading-[48px]">
+              {history.title}
+            </h2>
+            <div className="mt-4 h-0.5 w-12 bg-crimson-primary" />
+            <p className="mt-5 font-sans text-base leading-relaxed text-gray-600 md:text-lg">
+              {history.intro}
+            </p>
+          </div>
 
-              <div className="mt-5 space-y-4 font-sans text-base leading-relaxed text-gray-600">
-                <p>{history.paragraph1}</p>
-                <p>{history.paragraph2}</p>
-              </div>
-
-              <div className="mt-8 flex items-center gap-4 border-t border-border-subtle pt-6">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gold-warm font-heading text-base font-bold text-white">
-                  {history.badge.code}
-                </div>
-                <div>
-                  <p className="font-heading text-base font-bold text-navy-deep">
-                    {history.badge.title}
-                  </p>
-                  <p className="font-sans text-xs text-gray-500">
-                    {history.badge.subtitle}
-                  </p>
-                </div>
-              </div>
+          <div className="mt-12 grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+            {/* Línea de tiempo cronológica */}
+            <div className="lg:col-span-7">
+              <ol className="relative space-y-6 border-l-2 border-gold-warm/45 pl-6 sm:pl-8">
+                {history.milestones.map((milestone) => (
+                  <li key={`${milestone.period}-${milestone.title}`} className="relative">
+                    <span
+                      aria-hidden="true"
+                      className="absolute -left-[33px] top-6 h-4 w-4 rounded bg-crimson-primary ring-4 ring-bg-subtle sm:-left-[41px]"
+                    />
+                    <article className="rounded-lg border border-border-subtle bg-bg-canvas p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
+                      <span className="inline-block rounded border border-gold-warm/30 bg-[#FEF9EE] px-2.5 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gold-hover">
+                        {milestone.period}
+                      </span>
+                      <h3 className="mt-3 font-heading text-lg font-bold text-navy-deep sm:text-xl">
+                        {milestone.title}
+                      </h3>
+                      <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600 sm:text-base">
+                        {milestone.description}
+                      </p>
+                    </article>
+                  </li>
+                ))}
+              </ol>
             </div>
 
-            <div className="space-y-4 md:col-span-5">
-              <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border-subtle">
+            {/* Columna lateral con fotografía actual y cierre oficial */}
+            <div className="space-y-6 lg:sticky lg:top-28 lg:col-span-5">
+              <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
                 {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
                   src={UNSPLASH_ABOUT.historyPhoto}
                   alt={history.photoAlt}
                   fill
-                  sizes="(max-width: 768px) 100vw, 40vw"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"
                 />
                 <div
@@ -212,15 +223,12 @@ export default async function SobreNosotrosPage({
                 </p>
               </div>
 
-              <div className="rounded-xl bg-navy-deep p-6 text-white">
-                <p className="font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-gold-warm">
-                  {history.promise.eyebrow}
+              <div className="rounded-xl bg-navy-deep p-6 text-white shadow-[0_4px_12px_rgba(0,0,0,0.08)] sm:p-8">
+                <p className="font-heading text-[11px] font-bold uppercase tracking-[0.12em] text-gold-warm">
+                  {history.closingLabel}
                 </p>
-                <h3 className="mt-1.5 font-heading text-xl font-bold text-white">
-                  {history.promise.title}
-                </h3>
-                <p className="mt-2 font-sans text-sm leading-relaxed text-gray-300">
-                  {history.promise.description}
+                <p className="mt-3 font-heading text-lg leading-relaxed font-semibold text-white">
+                  {history.closing}
                 </p>
               </div>
             </div>

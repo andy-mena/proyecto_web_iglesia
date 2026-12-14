@@ -91,8 +91,43 @@
       "placeholderTag": "Official sanctuary photography pending"
     },
     "welcome": {
-      "statement": "At Iglesia Cristiana del Dios Vivo, faith and fellowship unite in worship, prayer, and brotherhood. We invite you to join and become part of our spiritual family.",
-      "subtitle": "A place of prayer and shared life."
+      "eyebrow": "Welcome Home",
+      "title": "Welcome to the House of the Lord, Iglesia Cristiana del Dios Vivo!",
+      "intro": "We, the family of the Living God, know how important it is to protect, build up, and see your family flourish in these challenging times. That is why, more than a website or a building, here you will find a true spiritual home: a safe place for you and every member of your household, where everyone from the youngest children to grandparents can grow in faith, find healing for their hearts, and discover the purpose God designed for their lives. In a world full of hurry and uncertainty, God offers a firm refuge, a community of faith, and a family ready to walk beside you in every stage of your journey.",
+      "listTitle": "Here you will find:",
+      "highlights": [
+        {
+          "id": "singles",
+          "title": "If You Are Single",
+          "description": "You will find a family that will support you so that God may bless you with a spouse and you can build a beautiful family according to God's design."
+        },
+        {
+          "id": "children",
+          "title": "A Place for Your Children",
+          "description": "Ministries designed with love to instill strong values, Christian character, and healthy friendships from early childhood."
+        },
+        {
+          "id": "marriages",
+          "title": "A Space of Renewal for Marriages",
+          "description": "Pastoral counseling, events, and practical biblical teachings to strengthen love, communication, and peace in your home. We dedicate an entire month to the family to strengthen the most important institution in our society: “the family.”"
+        },
+        {
+          "id": "community",
+          "title": "A Community That Embraces You",
+          "description": "You are not alone; here we form a family that enjoys connection and cooperation, committed to supporting one another so we may enjoy the blessings of our God together."
+        },
+        {
+          "id": "hope",
+          "title": "Messages of Hope and Faith",
+          "description": "Dynamic and transparent services tailored to different age groups, and most importantly, centered on the Word of God to renew your strength week after week."
+        }
+      ],
+      "closingInvitation": "No matter what you are facing today, and no matter the state of your faith: there is hope and victory in Jesus for you and your loved ones. We invite you with open arms to join us this Sunday at our sanctuary at 870 Hamilton St., Somerset, NJ.",
+      "verse": {
+        "quote": "“Believe in the Lord Jesus, and you will be saved, you and your household.”",
+        "reference": "Acts 16:31"
+      },
+      "farewell": "Get ready, prepare your family, and come experience a life-transforming encounter with the sweet presence of the Holy Spirit! We look forward to welcoming you with joy. Christ loves you, and so do we!"
     },
     "story": {
       "eyebrow": "About Us",
@@ -178,12 +213,12 @@
       },
       "cards": [
         {
-          "title": "Our Mission",
-          "description": "To form mature disciples who are passionate about God's Word and equipped to serve their neighbors."
+          "title": "Our Vision",
+          "description": "Our vision is to reach souls through the preaching of the Gospel, starting from Somerset, New Jersey."
         },
         {
-          "title": "Our Vision",
-          "description": "To be a multigenerational community shining as a beacon of hope, restoration, and reconciliation in our city."
+          "title": "Our Mission",
+          "description": "To raise up a powerful church in every sphere God allows us; all to give glory to the Triune God and for the benefit of humanity."
         },
         {
           "title": "Our Values",
@@ -197,22 +232,40 @@
       }
     },
     "history": {
-      "eyebrow": "A place to call home",
-      "title": "From a small prayer room to a vibrant, living family",
-      "paragraph1": "We know how overwhelming it can be to find a congregation where you do not feel judged, but genuinely guided toward Christ in love. Iglesia Cristiana del Dios Vivo was born with a clear conviction: to lay aside religious hypocrisy and build a real, compassionate community anchored in the living Word.",
-      "paragraph2": "Living out faith without the support of a spiritual family becomes lonely and fragile. Together we build stronger families, healthy marriages, purposeful children, and lives founded on the eternal Rock. You do not have to pretend to be perfect here—come as you are and be embraced by a family that loves you.",
-      "badge": {
-        "code": "DV",
-        "title": "Streams of Living Water",
-        "subtitle": "Christian Values · Serving faithfully"
-      },
+      "eyebrow": "Our History",
+      "title": "Our Humble Beginnings",
+      "intro": "Iglesia Cristiana del Dios Vivo is a living testimony of God's love, mercy, faithfulness, and provision.",
+      "milestones": [
+        {
+          "period": "Summer 2004",
+          "title": "Our Humble Beginnings",
+          "description": "It began when a small yet passionate group of 8 brothers and sisters gathered in the backyard of a home, moved by an ardent desire to seek the presence of the Lord and start a congregation. When the harsh winter arrived, God protected and guided the congregation to gather in homes."
+        },
+        {
+          "period": "First Sanctuary",
+          "title": "21 Victor St., Somerset, NJ",
+          "description": "As the congregation grew in both numbers and harmony, God used Pastor Mayers to open the doors of his church at 21 Victor St. in Somerset, NJ. We will forever be grateful to Pastor Mayers and his congregation for their hospitality."
+        },
+        {
+          "period": "2010",
+          "title": "100 College Ave., New Brunswick, NJ",
+          "description": "Seeing the need to expand our facilities to welcome more souls, God's grace provided the sanctuary of the Second Reformed Church at 100 College Ave., New Brunswick, NJ. We will forever be grateful to Pastor Douglas and his congregation for their hospitality."
+        },
+        {
+          "period": "2017",
+          "title": "Acquiring & Permitting Our Own Sanctuary",
+          "description": "The Lord poured out wisdom upon our leadership to steward financial resources with vision and transparency, blessing us with the purchase of our own building. After an arduous legal process to obtain land-use permits and transform the commercial property into a sanctuary, God granted us favor and we received city approval."
+        },
+        {
+          "period": "2018 – Present",
+          "title": "870 Hamilton St., Somerset, NJ",
+          "description": "God opened the heavens and provided the finances to remodel the building; in 2018 we completed construction and opened the doors of our very own sanctuary at 870 Hamilton St., Somerset, NJ. From this place He has allowed us to be a beacon of light and blessing to the local community and the nations."
+        }
+      ],
       "photoAlt": "Congregation celebrating and worshipping together",
       "photoCaption": "Celebrating redeemed and restored lives",
-      "promise": {
-        "eyebrow": "Our collective promise",
-        "title": "Authenticity & Grace",
-        "description": "We will never be one thing on the pulpit and another outside of it. We commit to being transparent, teachable, and humble in how we treat one another."
-      }
+      "closingLabel": "To God Be the Glory",
+      "closing": "We humbly acknowledge that every step has been guided by His hand. God has been infinitely good, and to Him be all the glory, honor, and praise forever!"
     },
     "values": {
       "eyebrow": "Kingdom Principles",

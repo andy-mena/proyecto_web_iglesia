@@ -91,8 +91,43 @@
       "placeholderTag": "Fotografía oficial del templo pendiente"
     },
     "welcome": {
-      "statement": "En la Iglesia Cristiana del Dios Vivo, la fe y la comunión se unen en adoración, oración y fraternidad. Te invitamos a unirte y ser parte de nuestra familia espiritual.",
-      "subtitle": "Un lugar de oración y vida compartida."
+      "eyebrow": "Bienvenidos a Casa",
+      "title": "¡Bienvenidos a la casa del Señor, la Iglesia Cristiana del Dios Vivo!",
+      "intro": "Nosotros, la familia del Dios Vivo, sabemos lo importante que es proteger, edificar y ver florecer a tu familia en estos tiempos tan difíciles. Por eso, más que un sitio web o un edificio, aquí encontrarás un verdadero hogar espiritual: un lugar seguro para ti y cada miembro de tu hogar, donde desde los más pequeños hasta los abuelos pueden crecer en la fe, sanar su corazón y descubrir el propósito que Dios diseñó para su vida. En un mundo lleno de prisa e incertidumbre, Dios ofrece un refugio firme, una comunidad de fe y una familia lista para caminar a tu lado en cada etapa de tu trayectoria.",
+      "listTitle": "Aquí encontrarás:",
+      "highlights": [
+        {
+          "id": "singles",
+          "title": "Si eres soltero/a",
+          "description": "Encontrarás una familia que te apoyará para que Dios te bendiga con un/a esposo/a y puedas procrear una linda familia de acuerdo al diseño de Dios."
+        },
+        {
+          "id": "children",
+          "title": "Un lugar para tus hijos",
+          "description": "Ministerios diseñados con amor para formar valores firmes, carácter cristiano y amistades sanas desde la infancia."
+        },
+        {
+          "id": "marriages",
+          "title": "Espacio de renovación para matrimonios",
+          "description": "Consejería pastoral, eventos y enseñanzas bíblicas prácticas para fortalecer el amor, la comunicación y la paz en tu hogar. Dedicamos un mes completo a la familia para fortalecer la institución más importante de nuestra sociedad: «la familia»."
+        },
+        {
+          "id": "community",
+          "title": "Una comunidad que abraza",
+          "description": "No estás solo; aquí formamos una familia que disfruta de la conexión y cooperación, comprometidos a apoyarnos unos a otros para disfrutar juntos las bendiciones de nuestro Dios."
+        },
+        {
+          "id": "hope",
+          "title": "Mensajes de esperanza y fe",
+          "description": "Cultos dinámicos y transparentes direccionados hacia las diferentes edades, pero lo más importante, centrados en la Palabra de Dios para renovar tus fuerzas semana a semana."
+        }
+      ],
+      "closingInvitation": "No importa lo que estés enfrentando hoy, no importa el estado de tu fe: hay esperanza y victoria en Jesús para ti y los tuyos. Te invitamos con los brazos abiertos a acompañarnos este domingo en nuestro templo en el 870 Hamilton St., Somerset, NJ.",
+      "verse": {
+        "quote": "«Creed en el Señor Jesucristo, y serás salvo, tú y tu casa.»",
+        "reference": "Hechos 16:31"
+      },
+      "farewell": "¡Prepárate, prepara a tu familia y ven a vivir una experiencia transformadora con la dulce persona del Espíritu Santo! Te esperamos con gozo. ¡Cristo te ama y nosotros también!"
     },
     "story": {
       "eyebrow": "Sobre Nosotros",
@@ -178,12 +213,12 @@
       },
       "cards": [
         {
-          "title": "Nuestra Misión",
-          "description": "Formar discípulos maduros, apasionados por la Palabra de Dios y capacitados para servir a su prójimo."
+          "title": "Nuestra Visión",
+          "description": "Nuestra visión es alcanzar las almas a través de la predicación del Evangelio, comenzando desde Somerset, Nueva Jersey."
         },
         {
-          "title": "Nuestra Visión",
-          "description": "Ser una comunidad multigeneracional faro de esperanza, restauración y reconciliación en la ciudad."
+          "title": "Nuestra Misión",
+          "description": "Levantar una iglesia poderosa en las esferas que Dios nos permita; todo ello para rendir gloria al Trino Dios y para el beneficio de la humanidad."
         },
         {
           "title": "Nuestros Valores",
@@ -197,22 +232,40 @@
       }
     },
     "history": {
-      "eyebrow": "Un lugar para llamar hogar",
-      "title": "De un pequeño salón de oración a una familia viva y vibrante",
-      "paragraph1": "Sabemos lo abrumador que puede ser encontrar una congregación donde no te sientas juzgado, sino guiado con amor genuino hacia Cristo. La Iglesia Cristiana del Dios Vivo nació con una convicción clara: despojarnos de toda hipocresía religiosa y construir una comunidad real, compasiva y comprometida con el poder de la Palabra Viva.",
-      "paragraph2": "Vivir la fe sin el respaldo de una comunidad fraterna se torna solitario y frágil. Creemos que juntos construimos familias más firmes, matrimonios sanos, hijos con propósito y vidas fundamentadas en la roca eterna. Aquí no necesitas pretender ser perfecto: ven tal y como eres, y déjate abrazar por una familia que te ama.",
-      "badge": {
-        "code": "DV",
-        "title": "Corrientes de Agua Viva",
-        "subtitle": "Valores Cristianos · Sirviendo con fidelidad"
-      },
+      "eyebrow": "Nuestra Historia",
+      "title": "Nuestros Humildes Comienzos",
+      "intro": "La Iglesia Cristiana del Dios Vivo es un testimonio vivo del amor, la misericordia, la fidelidad y la provisión de Dios.",
+      "milestones": [
+        {
+          "period": "Verano 2004",
+          "title": "Nuestros Humildes Comienzos",
+          "description": "Comenzó cuando un pequeño pero apasionado grupo de 8 hermanos y hermanas se unieron en el patio de un hogar, movidos por el deseo ardiente de buscar la presencia del Señor y comenzar una congregación. Ante las inclemencias del invierno, Dios guardó y guió a la congregación a reunirse en hogares."
+        },
+        {
+          "period": "Primer Templo",
+          "title": "21 Victor St., Somerset, NJ",
+          "description": "Con el crecimiento numérico y armónico, Dios usó al Pastor Mayers para abrirnos las puertas de su templo en el 21 Victor St. en Somerset, NJ. Por siempre estaremos agradecidos con el Pastor Mayers y su congregación por su hospitalidad."
+        },
+        {
+          "period": "2010",
+          "title": "100 College Ave., New Brunswick, NJ",
+          "description": "Al ver la necesidad de expandir nuestras instalaciones para recibir a más almas, la gracia de Dios nos proveyó el templo de la Segunda Iglesia Reformada en el 100 College Ave., New Brunswick, NJ. Por siempre estaremos agradecidos con el Pastor Douglas y su congregación por su hospitalidad."
+        },
+        {
+          "period": "2017",
+          "title": "Adquisición y Permisos del Templo Propio",
+          "description": "El Señor derramó sabiduría sobre el liderazgo para administrar los recursos financieros con visión y transparencia, bendiciéndonos con la adquisición de un edificio propio. Tras un arduo proceso legal para obtener los permisos de uso y transformar la propiedad comercial en un santuario, Dios nos dio gracia y logramos la aprobación de la ciudad."
+        },
+        {
+          "period": "2018 – Presente",
+          "title": "870 Hamilton St., Somerset, NJ",
+          "description": "Dios abrió los cielos y proveyó las finanzas para la remodelación del edificio; en el año 2018 culminamos la obra de construcción y abrimos las puertas de nuestro propio templo en el 870 Hamilton St., Somerset, NJ. Desde este lugar nos ha permitido ser un faro de luz y bendición para la comunidad local y las naciones."
+        }
+      ],
       "photoAlt": "Celebración y adoración de la congregación",
       "photoCaption": "Celebrando vidas redimidas y restauradas",
-      "promise": {
-        "eyebrow": "Nuestra promesa colectiva",
-        "title": "Autenticidad & Gracia",
-        "description": "Nunca seremos una cosa en el púlpito y otra diferente fuera de él. Seremos transparentes, enseñables y humildes en todo trato mutuo."
-      }
+      "closingLabel": "A Dios sea la gloria",
+      "closing": "Reconocemos con humildad que cada paso ha sido guiado por Su mano. ¡Dios ha sido infinitamente bueno y a Él sea toda la gloria, el honor y la alabanza por siempre!"
     },
     "values": {
       "eyebrow": "Principios del Reino",

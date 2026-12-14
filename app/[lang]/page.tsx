@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import WelcomeSection from "@/app/components/WelcomeSection";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const primaryButtonClasses =
@@ -111,17 +112,8 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 2. Banda de Bienvenida */}
-      <section className="bg-bg-subtle py-16 md:py-24">
-        <div className="mx-auto max-w-[1280px] px-4 text-center md:px-8">
-          <h2 className="mx-auto max-w-4xl font-heading text-2xl leading-snug font-semibold text-navy-deep md:text-4xl md:leading-tight">
-            {welcome.statement}
-          </h2>
-          <p className="mt-5 font-heading text-sm italic text-gold-warm md:text-base">
-            {welcome.subtitle}
-          </p>
-        </div>
-      </section>
+      {/* 2. Sección de Bienvenida Oficial */}
+      <WelcomeSection welcome={welcome} />
 
       {/* 3. Nuestra Historia y Misión */}
       <section className="bg-bg-canvas py-16 md:py-24">
