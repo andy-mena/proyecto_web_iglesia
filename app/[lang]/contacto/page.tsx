@@ -1,12 +1,36 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import ContactForm from "@/app/components/ContactForm";
+import LazyMapEmbed from "@/app/components/LazyMapEmbed";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_CONTACT = {
-  hero: "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=1600&q=80",
+  hero: "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=1400&q=75",
 } as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const locale = isValidLocale(lang) ? lang : "es";
+  const dict = getDictionary(locale);
+
+  return {
+    title: dict.pages.contacto.title,
+    description: dict.pages.contacto.subtitle,
+    alternates: {
+      canonical: `/${locale}/contacto`,
+      languages: {
+        es: "/es/contacto",
+        en: "/en/contacto",
+      },
+    },
+  };
+}
 
 export default async function ContactoPage({
   params,
@@ -30,7 +54,8 @@ export default async function ContactoPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority
+          priority={true}
+          fetchPriority="high"
         />
         <div
           aria-hidden="true"
@@ -54,7 +79,8 @@ export default async function ContactoPage({
                 width={380}
                 height={155}
                 className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
-                priority
+                priority={true}
+                fetchPriority="high"
               />
             </div>
 
@@ -251,11 +277,21 @@ export default async function ContactoPage({
 
           <ScrollReveal delay={100}>
             <div className="relative mt-10 overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
-            <iframe
+            <LazyMapEmbed
               title={map.iframeTitle}
               src="https://www.google.com/maps?q=870+Hamilton+St.,+Somerset,+NJ+08873&output=embed"
-              loading="lazy"
-              className="h-[380px] w-full border-0 md:h-[440px]"
+              address={map.addressValue}
+              loadLabel={
+                lang === "es"
+                  ? "Cargar mapa interactivo"
+                  : "Load interactive map"
+              }
+              hintLabel={
+                lang === "es"
+                  ? "Haz clic para cargar el mapa de Google Maps sin afectar la velocidad inicial."
+                  : "Click to load the Google Maps embed without impacting initial load speed."
+              }
+              className="aspect-video min-h-[380px] w-full md:min-h-[440px]"
             />
 
             {/* Tarjeta flotante superior izquierda */}

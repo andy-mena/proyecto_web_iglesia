@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Lora, Source_Sans_3 } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const lora = Lora({
@@ -17,6 +18,7 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Iglesia Cristiana del Dios Vivo",
   description:
     "Sitio web oficial de la Iglesia Cristiana del Dios Vivo. Conoce nuestros eventos, ministerios y prédicas.",

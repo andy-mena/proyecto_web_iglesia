@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,7 +6,29 @@ import MinistriesGrid from "@/app/components/MinistriesGrid";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_MINISTRIES_HERO =
-  "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1600&q=80";
+  "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1400&q=75";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const locale = isValidLocale(lang) ? lang : "es";
+  const dict = getDictionary(locale);
+
+  return {
+    title: dict.pages.ministerios.title,
+    description: dict.pages.ministerios.subtitle,
+    alternates: {
+      canonical: `/${locale}/ministerios`,
+      languages: {
+        es: "/es/ministerios",
+        en: "/en/ministerios",
+      },
+    },
+  };
+}
 
 export default async function MinisteriosPage({
   params,
@@ -29,7 +52,8 @@ export default async function MinisteriosPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority
+          priority={true}
+          fetchPriority="high"
         />
         <div
           aria-hidden="true"
@@ -53,7 +77,8 @@ export default async function MinisteriosPage({
                 width={380}
                 height={155}
                 className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
-                priority
+                priority={true}
+                fetchPriority="high"
               />
             </div>
 

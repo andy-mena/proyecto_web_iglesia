@@ -1,14 +1,38 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import LazyMapEmbed from "@/app/components/LazyMapEmbed";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_NEW_HERE = {
-  hero: "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=1600&q=80",
+  hero: "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=1400&q=75",
   welcomePhoto:
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1000&q=80",
+    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=800&q=75",
 } as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const locale = isValidLocale(lang) ? lang : "es";
+  const dict = getDictionary(locale);
+
+  return {
+    title: dict.pages.soyNuevo.title,
+    description: dict.pages.soyNuevo.subtitle,
+    alternates: {
+      canonical: `/${locale}/soy-nuevo`,
+      languages: {
+        es: "/es/soy-nuevo",
+        en: "/en/soy-nuevo",
+      },
+    },
+  };
+}
 
 export default async function SoyNuevoPage({
   params,
@@ -32,7 +56,8 @@ export default async function SoyNuevoPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority
+          priority={true}
+          fetchPriority="high"
         />
         <div
           aria-hidden="true"
@@ -56,7 +81,8 @@ export default async function SoyNuevoPage({
                 width={380}
                 height={155}
                 className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
-                priority
+                priority={true}
+                fetchPriority="high"
               />
             </div>
 
@@ -117,7 +143,9 @@ export default async function SoyNuevoPage({
                 src={UNSPLASH_NEW_HERE.welcomePhoto}
                 alt={expect.photoAlt}
                 fill
-                sizes="(max-width: 1024px) 100vw, 45vw"
+                loading="lazy"
+                decoding="async"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 45vw"
                 className="object-cover"
               />
             </div>
@@ -238,11 +266,21 @@ export default async function SoyNuevoPage({
             </div>
 
             <div className="mt-6 overflow-hidden rounded-lg border border-border-subtle">
-              <iframe
+              <LazyMapEmbed
                 title={location.mapTitle}
                 src="https://www.google.com/maps?q=870+Hamilton+St.,+Somerset,+NJ+08873&output=embed"
-                loading="lazy"
-                className="aspect-video w-full border-0"
+                address="870 Hamilton St., Somerset, NJ 08873"
+                loadLabel={
+                  lang === "es"
+                    ? "Cargar mapa interactivo"
+                    : "Load interactive map"
+                }
+                hintLabel={
+                  lang === "es"
+                    ? "Haz clic para cargar el mapa de Google Maps sin afectar la velocidad inicial."
+                    : "Click to load the Google Maps embed without impacting initial load speed."
+                }
+                className="aspect-video w-full"
               />
             </div>
             </div>

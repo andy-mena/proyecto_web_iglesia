@@ -33,6 +33,9 @@ export default function Footer({ lang, dict }: FooterProps) {
               alt={dict.footer.churchName}
               width={220}
               height={90}
+              loading="lazy"
+              decoding="async"
+              sizes="220px"
               className="h-auto w-[220px]"
             />
           </Link>

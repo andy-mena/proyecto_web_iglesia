@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,18 +7,40 @@ import ValuesAccordion from "@/app/components/ValuesAccordion";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_ABOUT = {
-  hero: "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1600&q=80",
+  hero: "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1400&q=75",
   beliefPhoto:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1000&q=80",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=75",
   historyPhoto:
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=1000&q=80",
+    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=75",
   leaders: [
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
   ],
 } as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const locale = isValidLocale(lang) ? lang : "es";
+  const dict = getDictionary(locale);
+
+  return {
+    title: dict.pages.sobreNosotros.title,
+    description: dict.pages.sobreNosotros.subtitle,
+    alternates: {
+      canonical: `/${locale}/sobre-nosotros`,
+      languages: {
+        es: "/es/sobre-nosotros",
+        en: "/en/sobre-nosotros",
+      },
+    },
+  };
+}
 
 export default async function SobreNosotrosPage({
   params,
@@ -41,7 +64,8 @@ export default async function SobreNosotrosPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority
+          priority={true}
+          fetchPriority="high"
         />
         <div
           aria-hidden="true"
@@ -52,7 +76,7 @@ export default async function SobreNosotrosPage({
           className="pointer-events-none absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/60 to-navy-deep/30"
         />
 
-        <div className="relative mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
           <div className="flex max-w-2xl flex-col items-start text-left">
             <div className="relative mb-6">
               <div
@@ -65,7 +89,8 @@ export default async function SobreNosotrosPage({
                 width={380}
                 height={155}
                 className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
-                priority
+                priority={true}
+                fetchPriority="high"
               />
             </div>
 
@@ -143,7 +168,9 @@ export default async function SobreNosotrosPage({
                   src={UNSPLASH_ABOUT.beliefPhoto}
                   alt={belief.photoAlt}
                   fill
-                  sizes="(max-width: 768px) 100vw, 42vw"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 42vw"
                   className="object-cover"
                 />
               </div>
@@ -213,7 +240,9 @@ export default async function SobreNosotrosPage({
                   src={UNSPLASH_ABOUT.historyPhoto}
                   alt={history.photoAlt}
                   fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
                   className="object-cover"
                 />
                 <div
@@ -288,7 +317,9 @@ export default async function SobreNosotrosPage({
                     }
                     alt={member.name}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                     className="object-cover"
                   />
                   <div

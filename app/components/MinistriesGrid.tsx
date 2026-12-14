@@ -15,27 +15,27 @@ interface MinistriesGridProps {
 
 const MINISTRY_IMAGES: Record<string, string> = {
   misiones:
-    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=640&q=75",
   educacion:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
   evangelismo:
-    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=640&q=75",
   alabanza:
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=640&q=75",
   jovenes:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
   ninos:
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=640&q=75",
   matrimonios:
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
   damas:
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
   caballeros:
-    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=640&q=75",
   prisiones:
-    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=640&q=75",
   ujieres:
-    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=640&q=75",
 };
 
 export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
@@ -105,7 +105,9 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
                     src={MINISTRY_IMAGES[item.id] ?? MINISTRY_IMAGES.alabanza}
                     alt={item.photoAlt}
                     fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>

@@ -9,29 +9,29 @@ const primaryButtonClasses =
   "inline-flex items-center justify-center rounded bg-crimson-primary px-6 py-3 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
 
 const UNSPLASH_IMAGES = {
-  hero: "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=1600&q=80",
+  hero: "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=1400&q=75",
   story:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1000&q=80",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=75",
   worship: [
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
   ],
   ministries: [
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=640&q=75",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
   ],
   verseBanner:
-    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=1600&q=80",
+    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=1400&q=75",
   gallery: [
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=600&q=80",
-    "https://images.unsplash.com/photo-1736651229574-e366c2fe10f8?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=400&q=75",
+    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=400&q=75",
+    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=400&q=75",
+    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=400&q=75",
+    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=400&q=75",
+    "https://images.unsplash.com/photo-1736651229574-e366c2fe10f8?auto=format&fit=crop&w=400&q=75",
   ],
 } as const;
 
@@ -66,7 +66,8 @@ export default async function HomePage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority
+          priority={true}
+          fetchPriority="high"
         />
         <div
           aria-hidden="true"
@@ -92,7 +93,8 @@ export default async function HomePage({
                 width={380}
                 height={155}
                 className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
-                priority
+                priority={true}
+                fetchPriority="high"
               />
             </div>
 
@@ -149,7 +151,9 @@ export default async function HomePage({
                 src={UNSPLASH_IMAGES.story}
                 alt={story.placeholderLabel}
                 fill
-                sizes="(max-width: 768px) 100vw, 50vw"
+                loading="lazy"
+                decoding="async"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -185,7 +189,9 @@ export default async function HomePage({
                     }
                     alt={`${card.title} — ${card.schedule}`}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                   <div
@@ -244,7 +250,9 @@ export default async function HomePage({
                   }
                   alt={ministry.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div
@@ -286,6 +294,8 @@ export default async function HomePage({
           src={UNSPLASH_IMAGES.verseBanner}
           alt={verse.reference}
           fill
+          loading="lazy"
+          decoding="async"
           sizes="100vw"
           className="object-cover object-center"
         />
@@ -347,6 +357,8 @@ export default async function HomePage({
               src={src}
               alt={`${gallery.label} ${slot + 1}`}
               fill
+              loading="lazy"
+              decoding="async"
               sizes="(max-width: 768px) 33vw, 17vw"
               className="object-cover"
             />

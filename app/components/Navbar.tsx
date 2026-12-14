@@ -87,7 +87,7 @@ export default function Navbar({ lang, dict }: NavbarProps) {
   const isLightVariant = normalizedPath !== "" && normalizedPath !== `/${lang}`;
 
   const isActive = (href: string, exact: boolean) => {
-    const normalized = pathname.replace(/\/$/, "") || "/";
+    const normalized = (pathname ?? "").replace(/\/$/, "") || "/";
     if (exact) return normalized === href;
     return normalized === href || normalized.startsWith(`${href}/`);
   };
@@ -227,6 +227,9 @@ export default function Navbar({ lang, dict }: NavbarProps) {
               alt={dict.nav.churchName}
               width={380}
               height={155}
+              loading="lazy"
+              decoding="async"
+              sizes="100px"
               className="h-10 w-auto object-contain"
             />
           </Link>

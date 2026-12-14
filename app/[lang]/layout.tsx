@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Footer from "@/app/components/Footer";
 import Navbar from "@/app/components/Navbar";
 import { getDictionary, isValidLocale, SUPPORTED_LOCALES } from "@/lib/i18n";
+import { SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
   return SUPPORTED_LOCALES.map((lang) => ({ lang }));
@@ -18,8 +19,47 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
 
   return {
-    title: dict.metadata.title,
+    metadataBase: new URL(SITE_URL),
+    title: {
+      default: dict.metadata.title,
+      template: `%s | ${dict.metadata.title}`,
+    },
     description: dict.metadata.description,
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        es: "/es",
+        en: "/en",
+        "x-default": "/es",
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: locale === "es" ? "es_US" : "en_US",
+      alternateLocale: locale === "es" ? ["en_US"] : ["es_US"],
+      url: `${SITE_URL}/${locale}`,
+      siteName: dict.metadata.title,
+      title: dict.metadata.title,
+      description: dict.metadata.description,
+      images: [
+        {
+          url: "/logo.png",
+          width: 380,
+          height: 155,
+          alt: dict.metadata.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.metadata.title,
+      description: dict.metadata.description,
+      images: ["/logo.png"],
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 
