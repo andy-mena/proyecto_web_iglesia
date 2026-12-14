@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import ContactForm from "@/app/components/ContactForm";
+import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_CONTACT = {
@@ -72,8 +73,8 @@ export default async function ContactoPage({
       <section className="bg-bg-canvas py-16 md:py-24">
         <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-start gap-8 px-4 md:px-8 lg:grid-cols-12">
           {/* Columna Izquierda: Tarjeta de Información + Tarjeta de Bienvenida */}
-          <div className="lg:col-span-5">
-            <div className="rounded-xl border border-border-subtle bg-white p-6 shadow-sm md:p-8">
+          <ScrollReveal className="lg:col-span-5">
+            <div className="rounded-xl border border-border-subtle bg-white p-6 shadow-sm transition-all duration-300 hover:shadow-md md:p-8">
               <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
                 {infoCard.eyebrow}
               </p>
@@ -201,7 +202,7 @@ export default async function ContactoPage({
             </div>
 
             {/* Tarjeta Azul Marino */}
-            <div className="mt-6 rounded-xl bg-navy-deep p-6 text-center text-white shadow-sm">
+            <div className="mt-6 rounded-xl bg-navy-deep p-6 text-center text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
               <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-gold-warm">
                 <svg
                   aria-hidden="true"
@@ -224,12 +225,12 @@ export default async function ContactoPage({
                 {openDoorsCard.subtitle}
               </p>
             </div>
-          </div>
+          </ScrollReveal>
 
           {/* Columna Derecha: Formulario Interactivo */}
-          <div className="lg:col-span-7">
+          <ScrollReveal delay={120} className="lg:col-span-7">
             <ContactForm dict={form} />
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -248,7 +249,8 @@ export default async function ContactoPage({
             </p>
           </div>
 
-          <div className="relative mt-10 overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
+          <ScrollReveal delay={100}>
+            <div className="relative mt-10 overflow-hidden rounded-2xl border border-border-subtle bg-white shadow-sm">
             <iframe
               title={map.iframeTitle}
               src="https://www.google.com/maps?q=870+Hamilton+St.,+Somerset,+NJ+08873&output=embed"
@@ -311,7 +313,8 @@ export default async function ContactoPage({
                 <span>{map.openMaps}</span>
               </a>
             </div>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 

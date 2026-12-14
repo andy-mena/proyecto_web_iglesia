@@ -1,3 +1,4 @@
+import ScrollReveal from "@/app/components/ScrollReveal";
 import type { Dictionary } from "@/lib/i18n";
 
 type WelcomeData = Dictionary["homePage"]["welcome"];
@@ -76,7 +77,7 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
     <section className="bg-bg-subtle py-16 md:py-24">
       <div className="mx-auto max-w-[1280px] px-4 md:px-8">
         {/* Encabezado Editorial */}
-        <div className="mx-auto max-w-4xl text-center">
+        <ScrollReveal className="mx-auto max-w-4xl text-center">
           <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-crimson-primary">
             {welcome.eyebrow}
           </p>
@@ -87,13 +88,15 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
           <p className="mx-auto mt-6 max-w-3xl font-sans text-base leading-relaxed text-gray-600 md:text-lg">
             {welcome.intro}
           </p>
-        </div>
+        </ScrollReveal>
 
         {/* Lista de 5 Puntos Destacados */}
         <div className="mt-12 md:mt-14">
-          <h3 className="text-center font-heading text-xl font-bold text-navy-deep md:text-2xl">
-            {welcome.listTitle}
-          </h3>
+          <ScrollReveal delay={80}>
+            <h3 className="text-center font-heading text-xl font-bold text-navy-deep md:text-2xl">
+              {welcome.listTitle}
+            </h3>
+          </ScrollReveal>
 
           <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-6">
             {welcome.highlights.map((item, index) => {
@@ -105,24 +108,27 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
                     : "md:col-span-2 lg:col-span-3";
 
               return (
-                <article
+                <ScrollReveal
                   key={item.id}
-                  className={`flex flex-col rounded-lg border border-border-subtle bg-bg-canvas p-6 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)] ${spanClass}`}
+                  delay={index * 100}
+                  className={`flex ${spanClass}`}
                 >
-                  <div className="flex items-start gap-4">
-                    <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded bg-crimson-primary/10 text-crimson-primary">
-                      <HighlightIcon id={item.id} />
+                  <article className="flex w-full flex-col rounded-lg border border-border-subtle bg-bg-canvas p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]">
+                    <div className="flex items-start gap-4">
+                      <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded bg-crimson-primary/10 text-crimson-primary">
+                        <HighlightIcon id={item.id} />
+                      </div>
+                      <div>
+                        <h4 className="font-heading text-lg font-bold text-navy-deep">
+                          {item.title}
+                        </h4>
+                        <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600 md:text-[15px]">
+                          {item.description}
+                        </p>
+                      </div>
                     </div>
-                    <div>
-                      <h4 className="font-heading text-lg font-bold text-navy-deep">
-                        {item.title}
-                      </h4>
-                      <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600 md:text-[15px]">
-                        {item.description}
-                      </p>
-                    </div>
-                  </div>
-                </article>
+                  </article>
+                </ScrollReveal>
               );
             })}
           </div>
@@ -130,22 +136,28 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
 
         {/* Cierre, Versículo Destacado y Despedida */}
         <div className="mx-auto mt-12 max-w-3xl text-center md:mt-14">
-          <p className="font-sans text-base leading-relaxed text-gray-700 md:text-lg">
-            {welcome.closingInvitation}
-          </p>
-
-          <blockquote className="mt-8 rounded-lg border border-gold-warm/30 border-l-4 border-l-crimson-primary bg-[#FEF9EE] px-6 py-6 text-left shadow-[0_2px_8px_rgba(0,0,0,0.03)] sm:px-8 sm:py-7">
-            <p className="font-heading text-xl italic leading-snug font-semibold text-navy-deep md:text-2xl">
-              {welcome.verse.quote}
+          <ScrollReveal>
+            <p className="font-sans text-base leading-relaxed text-gray-700 md:text-lg">
+              {welcome.closingInvitation}
             </p>
-            <footer className="mt-3 font-heading text-xs font-bold uppercase tracking-[0.12em] text-crimson-primary">
-              — {welcome.verse.reference}
-            </footer>
-          </blockquote>
+          </ScrollReveal>
 
-          <p className="mt-8 font-heading text-lg leading-relaxed font-semibold text-navy-deep md:text-xl">
-            {welcome.farewell}
-          </p>
+          <ScrollReveal delay={120}>
+            <blockquote className="mt-8 rounded-lg border border-gold-warm/30 border-l-4 border-l-crimson-primary bg-[#FEF9EE] px-6 py-6 text-left shadow-[0_2px_8px_rgba(0,0,0,0.03)] sm:px-8 sm:py-7">
+              <p className="font-heading text-xl italic leading-snug font-semibold text-navy-deep md:text-2xl">
+                {welcome.verse.quote}
+              </p>
+              <footer className="mt-3 font-heading text-xs font-bold uppercase tracking-[0.12em] text-crimson-primary">
+                — {welcome.verse.reference}
+              </footer>
+            </blockquote>
+          </ScrollReveal>
+
+          <ScrollReveal delay={200}>
+            <p className="mt-8 font-heading text-lg leading-relaxed font-semibold text-navy-deep md:text-xl">
+              {welcome.farewell}
+            </p>
+          </ScrollReveal>
         </div>
       </div>
     </section>

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import ScrollReveal from "@/app/components/ScrollReveal";
 import type { Dictionary, Locale } from "@/lib/i18n";
 
 type MinistriesCatalogDict = Dictionary["ministriesPage"]["catalog"];
@@ -91,62 +92,65 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
 
         {/* Cuadrícula de Ministerios */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
-          {filteredItems.map((item) => (
-            <article
+          {filteredItems.map((item, index) => (
+            <ScrollReveal
               key={item.id}
-              className="group flex flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
+              delay={(index % 3) * 100}
+              className="flex"
             >
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-navy-deep">
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-                <Image
-                  src={MINISTRY_IMAGES[item.id] ?? MINISTRY_IMAGES.alabanza}
-                  alt={item.photoAlt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-              </div>
-
-              <div className="flex flex-1 flex-col p-6">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span
-                    className={`inline-block rounded px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] ${
-                      item.entityType === "department"
-                        ? "bg-navy-deep text-gold-warm"
-                        : "bg-crimson-primary/10 text-crimson-primary"
-                    }`}
-                  >
-                    {item.typeLabel}
-                  </span>
+              <article className="group flex w-full flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-navy-deep">
+                  {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+                  <Image
+                    src={MINISTRY_IMAGES[item.id] ?? MINISTRY_IMAGES.alabanza}
+                    alt={item.photoAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
                 </div>
 
-                <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
-                  {item.title}
-                </h3>
+                <div className="flex flex-1 flex-col p-6">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className={`inline-block rounded px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] ${
+                        item.entityType === "department"
+                          ? "bg-navy-deep text-gold-warm"
+                          : "bg-crimson-primary/10 text-crimson-primary"
+                      }`}
+                    >
+                      {item.typeLabel}
+                    </span>
+                  </div>
 
-                {item.subtitle && (
-                  <p className="mt-1.5 font-heading text-sm italic font-semibold leading-snug text-gold-hover">
-                    {item.subtitle}
-                  </p>
-                )}
+                  <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
+                    {item.title}
+                  </h3>
 
-                <div className="mt-3 flex-1 space-y-3 font-sans text-sm leading-relaxed text-gray-600">
-                  {item.description.map((paragraph, index) => (
-                    <p key={index}>{paragraph}</p>
-                  ))}
+                  {item.subtitle && (
+                    <p className="mt-1.5 font-heading text-sm italic font-semibold leading-snug text-gold-hover">
+                      {item.subtitle}
+                    </p>
+                  )}
+
+                  <div className="mt-3 flex-1 space-y-3 font-sans text-sm leading-relaxed text-gray-600">
+                    {item.description.map((paragraph, pIndex) => (
+                      <p key={pIndex}>{paragraph}</p>
+                    ))}
+                  </div>
+
+                  <div className="mt-6 border-t border-border-subtle pt-4">
+                    <Link
+                      href={`/${lang}/contacto`}
+                      className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors duration-300 hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                    >
+                      <span>{dict.joinCta}</span>
+                      <span aria-hidden="true">→</span>
+                    </Link>
+                  </div>
                 </div>
-
-                <div className="mt-6 border-t border-border-subtle pt-4">
-                  <Link
-                    href={`/${lang}/contacto`}
-                    className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
-                  >
-                    <span>{dict.joinCta}</span>
-                    <span aria-hidden="true">→</span>
-                  </Link>
-                </div>
-              </div>
-            </article>
+              </article>
+            </ScrollReveal>
           ))}
         </div>
       </div>

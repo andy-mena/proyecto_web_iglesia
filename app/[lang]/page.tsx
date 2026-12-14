@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ScrollReveal from "@/app/components/ScrollReveal";
 import WelcomeSection from "@/app/components/WelcomeSection";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const primaryButtonClasses =
-  "inline-flex items-center justify-center rounded bg-crimson-primary px-6 py-3 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-colors hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
+  "inline-flex items-center justify-center rounded bg-crimson-primary px-6 py-3 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
 
 const UNSPLASH_IMAGES = {
   hero: "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=1600&q=80",
@@ -173,35 +174,34 @@ export default async function HomePage({
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
             {worship.cards.map((card, index) => (
-              <div
-                key={card.title}
-                className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-lg border border-border-subtle bg-navy-deep p-6 text-white"
-              >
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-                <Image
-                  src={
-                    UNSPLASH_IMAGES.worship[
-                    index % UNSPLASH_IMAGES.worship.length
-                    ]
-                  }
-                  alt={`${card.title} — ${card.schedule}`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-deep/95 via-navy-deep/45 to-transparent"
-                />
-                <div className="relative">
-                  <h3 className="font-heading text-xl font-bold text-white">
-                    {card.title}
-                  </h3>
-                  <p className="mt-1 font-sans text-xs font-semibold uppercase tracking-[0.06em] text-gold-warm">
-                    {card.schedule}
-                  </p>
+              <ScrollReveal key={card.title} delay={index * 100}>
+                <div className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-lg border border-border-subtle bg-navy-deep p-6 text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                  {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+                  <Image
+                    src={
+                      UNSPLASH_IMAGES.worship[
+                        index % UNSPLASH_IMAGES.worship.length
+                      ]
+                    }
+                    alt={`${card.title} — ${card.schedule}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-deep/95 via-navy-deep/45 to-transparent"
+                  />
+                  <div className="relative">
+                    <h3 className="font-heading text-xl font-bold text-white">
+                      {card.title}
+                    </h3>
+                    <p className="mt-1 font-sans text-xs font-semibold uppercase tracking-[0.06em] text-gold-warm">
+                      {card.schedule}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -233,51 +233,50 @@ export default async function HomePage({
 
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-6 md:grid-cols-3">
           {ministries.cards.map((ministry, index) => (
-            <article
-              key={ministry.id}
-              className="group relative flex aspect-[4/4] flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center sm:aspect-square"
-            >
-              {/* // TODO: Reemplazar con fotografía oficial del cliente */}
-              <Image
-                src={
-                  UNSPLASH_IMAGES.ministries[
-                    index % UNSPLASH_IMAGES.ministries.length
-                  ]
-                }
-                alt={ministry.title}
-                fill
-                sizes="(max-width: 768px) 100vw, 33vw"
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-[#0F1A2E]/55 transition-colors group-hover:bg-[#0F1A2E]/65"
-              />
-              <div className="relative z-10 flex flex-col items-center">
-                <h3 className="font-heading text-2xl font-bold text-white">
-                  {ministry.title}
-                </h3>
-                <p className="mt-1.5 max-w-[240px] font-sans text-sm text-white/90">
-                  {ministry.subtitle}
-                </p>
-                <Link
-                  href={`/${lang}/ministerios`}
-                  className="mt-5 inline-flex items-center justify-center rounded bg-[#991B1B] px-6 py-2.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
-                >
-                  {ministries.cardCta}
-                </Link>
-              </div>
-            </article>
+            <ScrollReveal key={ministry.id} delay={index * 100}>
+              <article className="group relative flex aspect-[4/4] flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:aspect-square">
+                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+                <Image
+                  src={
+                    UNSPLASH_IMAGES.ministries[
+                      index % UNSPLASH_IMAGES.ministries.length
+                    ]
+                  }
+                  alt={ministry.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-[#0F1A2E]/55 transition-colors duration-300 group-hover:bg-[#0F1A2E]/65"
+                />
+                <div className="relative z-10 flex flex-col items-center">
+                  <h3 className="font-heading text-2xl font-bold text-white">
+                    {ministry.title}
+                  </h3>
+                  <p className="mt-1.5 max-w-[240px] font-sans text-sm text-white/90">
+                    {ministry.subtitle}
+                  </p>
+                  <Link
+                    href={`/${lang}/ministerios`}
+                    className="mt-5 inline-flex items-center justify-center rounded bg-[#991B1B] px-6 py-2.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                  >
+                    {ministries.cardCta}
+                  </Link>
+                </div>
+              </article>
+            </ScrollReveal>
           ))}
         </div>
-        <div className="mt-10 text-center">
+        <ScrollReveal delay={200} className="mt-10 text-center">
           <Link
             href={`/${lang}/ministerios`}
-            className="inline-flex items-center justify-center rounded bg-[#991B1B] px-8 py-3.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+            className="inline-flex items-center justify-center rounded bg-[#991B1B] px-8 py-3.5 font-heading text-xs font-semibold uppercase tracking-wider text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
           >
             {ministries.viewAll}
           </Link>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* 6. Banner Bíblico */}

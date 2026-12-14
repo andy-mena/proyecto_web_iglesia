@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -48,6 +49,14 @@ function CloseIcon() {
 export default function Navbar({ lang, dict }: NavbarProps) {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [prevPathname, setPrevPathname] = useState(pathname);
+
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
+    if (isMenuOpen) {
+      setIsMenuOpen(false);
+    }
+  }
 
   const navLinks = [
     { href: `/${lang}`, label: dict.nav.links.home, exact: true },
@@ -60,12 +69,18 @@ export default function Navbar({ lang, dict }: NavbarProps) {
   useEffect(() => {
     if (!isMenuOpen) return;
 
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") setIsMenuOpen(false);
     };
 
     window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
   }, [isMenuOpen]);
 
   const normalizedPath = pathname ? pathname.replace(/\/$/, "") : "";
@@ -189,37 +204,133 @@ export default function Navbar({ lang, dict }: NavbarProps) {
         </div>
       </div>
 
-      {isMenuOpen && (
-        <div
-          id="mobile-menu"
-          className="border-t border-white/10 bg-navy-deep shadow-lg lg:hidden"
-        >
-          <nav
-            aria-label={dict.nav.mobileNavLabel}
-            className="mx-auto flex max-w-[1280px] flex-col gap-1.5 px-4 py-4 md:px-8"
+      {/* Menú móvil a pantalla completa (100dvh) — Blanco puro, carmesí y dorado */}
+      <div
+        id="mobile-menu"
+        aria-hidden={!isMenuOpen}
+        className={`fixed inset-0 z-50 flex h-[100dvh] w-full flex-col justify-between bg-white transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden ${
+          isMenuOpen
+            ? "pointer-events-auto visible translate-y-0 opacity-100"
+            : "pointer-events-none invisible -translate-y-4 opacity-0"
+        }`}
+      >
+        {/* Cabecera superior del menú móvil */}
+        <div className="flex items-center justify-between border-b border-stone-200/80 px-6 py-4">
+          <Link
+            href={`/${lang}`}
+            onClick={() => setIsMenuOpen(false)}
+            tabIndex={isMenuOpen ? 0 : -1}
+            className="flex items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
           >
-            {navLinks.map(({ href, label, exact }) => {
-              const active = isActive(href, exact);
+            <Image
+              src="/logo.png"
+              alt={dict.nav.churchName}
+              width={380}
+              height={155}
+              className="h-10 w-auto object-contain"
+            />
+          </Link>
 
-              return (
-                <Link
-                  key={href}
-                  href={href}
-                  onClick={() => setIsMenuOpen(false)}
-                  aria-current={active ? "page" : undefined}
-                  className={`${linkBaseClasses} rounded px-4 py-3 ${
-                    active
-                      ? "bg-crimson-primary text-white"
-                      : "text-white/90 hover:bg-white/10 hover:text-white"
-                  }`}
-                >
-                  {label}
-                </Link>
-              );
-            })}
-          </nav>
+          <button
+            type="button"
+            onClick={() => setIsMenuOpen(false)}
+            tabIndex={isMenuOpen ? 0 : -1}
+            aria-label={dict.nav.closeMenu}
+            className="rounded p-2 text-stone-600 transition-colors hover:text-[#991B1B] active:text-[#991B1B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+          >
+            <CloseIcon />
+          </button>
         </div>
-      )}
+
+        {/* Lista de enlaces centrales */}
+        <nav
+          aria-label={dict.nav.mobileNavLabel}
+          className="flex flex-1 flex-col justify-center space-y-2 overflow-y-auto px-8"
+        >
+          {navLinks.map(({ href, label, exact }) => {
+            const active = isActive(href, exact);
+
+            return (
+              <Link
+                key={href}
+                href={href}
+                onClick={() => setIsMenuOpen(false)}
+                tabIndex={isMenuOpen ? 0 : -1}
+                aria-current={active ? "page" : undefined}
+                className={`relative flex items-center border-b border-stone-100 py-3.5 font-heading text-2xl font-semibold tracking-tight transition-colors last:border-b-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 ${
+                  active
+                    ? "pl-4 text-[#991B1B]"
+                    : "text-stone-800 hover:text-[#991B1B]"
+                }`}
+              >
+                {active && (
+                  <span
+                    aria-hidden="true"
+                    className="absolute top-1/2 left-0 h-6 w-[3px] -translate-y-1/2 rounded-full bg-amber-600"
+                  />
+                )}
+                {label}
+              </Link>
+            );
+          })}
+        </nav>
+
+        {/* Pie del menú móvil */}
+        <div className="border-t border-stone-200/80 bg-stone-50/60 px-8 pt-4 pb-8">
+          <div className="flex items-center justify-between">
+            <span className="font-heading text-[11px] font-bold uppercase tracking-[0.12em] text-stone-500">
+              {dict.nav.languageSelectorLabel}
+            </span>
+            <div
+              role="group"
+              aria-label={dict.nav.languageSelectorLabel}
+              className="inline-flex items-center gap-1 rounded-md border border-stone-200 bg-white p-1 font-heading text-xs font-bold"
+            >
+              <Link
+                href={getLocaleHref("es")}
+                onClick={() => setIsMenuOpen(false)}
+                tabIndex={isMenuOpen ? 0 : -1}
+                aria-current={lang === "es" ? "true" : undefined}
+                aria-label={dict.nav.switchToEs}
+                className={`rounded px-3 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 ${
+                  lang === "es"
+                    ? "bg-[#991B1B] text-white ring-1 ring-amber-500/70"
+                    : "text-stone-600 hover:text-[#991B1B]"
+                }`}
+              >
+                ES
+              </Link>
+              <Link
+                href={getLocaleHref("en")}
+                onClick={() => setIsMenuOpen(false)}
+                tabIndex={isMenuOpen ? 0 : -1}
+                aria-current={lang === "en" ? "true" : undefined}
+                aria-label={dict.nav.switchToEn}
+                className={`rounded px-3 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 ${
+                  lang === "en"
+                    ? "bg-[#991B1B] text-white ring-1 ring-amber-500/70"
+                    : "text-stone-600 hover:text-[#991B1B]"
+                }`}
+              >
+                EN
+              </Link>
+            </div>
+          </div>
+
+          <Link
+            href={`/${lang}/soy-nuevo`}
+            onClick={() => setIsMenuOpen(false)}
+            tabIndex={isMenuOpen ? 0 : -1}
+            className="mt-4 block w-full rounded-lg bg-[#991B1B] py-3.5 text-center font-heading text-xs font-semibold uppercase tracking-wider text-white shadow-sm transition-colors hover:bg-[#7F1D1D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+          >
+            {dict.nav.planVisit}
+          </Link>
+
+          <p className="mt-4 text-center font-sans text-xs tracking-wide text-stone-500">
+            870 Hamilton St., Somerset, NJ
+          </p>
+        </div>
+      </div>
     </header>
   );
 }

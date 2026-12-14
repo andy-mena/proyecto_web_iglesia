@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_NEW_HERE = {
@@ -84,27 +85,29 @@ export default async function SoyNuevoPage({
 
             <div className="mt-8 space-y-6">
               {expect.steps.map((step, index) => (
-                <div key={step.number} className="flex items-start gap-4">
-                  <span
-                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded font-heading text-sm font-bold ${
-                      index === 0
-                        ? "bg-crimson-primary/10 text-crimson-primary"
-                        : index === 1
-                          ? "bg-gold-warm/15 text-gold-hover"
-                          : "bg-bg-subtle text-navy-deep border border-border-subtle"
-                    }`}
-                  >
-                    {step.number}
-                  </span>
-                  <div>
-                    <h3 className="font-heading text-base font-bold text-navy-deep md:text-lg">
-                      {step.title}
-                    </h3>
-                    <p className="mt-1 font-sans text-sm leading-relaxed text-gray-600">
-                      {step.description}
-                    </p>
+                <ScrollReveal key={step.number} delay={index * 100}>
+                  <div className="flex items-start gap-4">
+                    <span
+                      className={`flex h-9 w-9 shrink-0 items-center justify-center rounded font-heading text-sm font-bold ${
+                        index === 0
+                          ? "bg-crimson-primary/10 text-crimson-primary"
+                          : index === 1
+                            ? "bg-gold-warm/15 text-gold-hover"
+                            : "bg-bg-subtle text-navy-deep border border-border-subtle"
+                      }`}
+                    >
+                      {step.number}
+                    </span>
+                    <div>
+                      <h3 className="font-heading text-base font-bold text-navy-deep md:text-lg">
+                        {step.title}
+                      </h3>
+                      <p className="mt-1 font-sans text-sm leading-relaxed text-gray-600">
+                        {step.description}
+                      </p>
+                    </div>
                   </div>
-                </div>
+                </ScrollReveal>
               ))}
             </div>
 
@@ -183,7 +186,7 @@ export default async function SoyNuevoPage({
 
               <Link
                 href={`/${lang}/contacto`}
-                className="inline-flex w-full items-center justify-center rounded bg-crimson-primary px-6 py-3.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-colors hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                className="inline-flex w-full items-center justify-center rounded bg-crimson-primary px-6 py-3.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
               >
                 {schedules.cta}
               </Link>
@@ -195,7 +198,8 @@ export default async function SoyNuevoPage({
       {/* Sección 2: ¿Cómo Llegar a Nuestra Sede? */}
       <section className="bg-bg-canvas py-16 md:py-20">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="rounded-xl border border-border-subtle bg-bg-canvas p-6 shadow-[0_4px_12px_rgba(0,0,0,0.04)] md:p-8">
+          <ScrollReveal>
+            <div className="rounded-xl border border-border-subtle bg-bg-canvas p-6 shadow-[0_4px_12px_rgba(0,0,0,0.04)] md:p-8">
             <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
               <div className="max-w-2xl">
                 <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
@@ -241,7 +245,8 @@ export default async function SoyNuevoPage({
                 className="aspect-video w-full border-0"
               />
             </div>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 

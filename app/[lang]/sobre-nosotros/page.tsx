@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ScrollReveal from "@/app/components/ScrollReveal";
 import ValuesAccordion from "@/app/components/ValuesAccordion";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
@@ -109,28 +110,27 @@ export default async function SobreNosotrosPage({
             {/* 3 tarjetas: Nuestra Visión, Nuestra Misión, Nuestros Valores */}
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
               {belief.cards.map((card, index) => (
-                <div
-                  key={card.title}
-                  className="rounded-lg border border-border-subtle bg-bg-subtle p-5"
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`inline-flex h-7 w-7 items-center justify-center rounded font-heading text-xs font-bold ${index === 0
-                        ? "bg-crimson-primary/10 text-crimson-primary"
-                        : index === 1
-                          ? "bg-gold-warm/20 text-gold-hover"
-                          : "bg-navy-deep text-white"
-                      }`}
-                  >
-                    0{index + 1}
-                  </span>
-                  <h3 className="mt-3 font-heading text-base font-bold text-navy-deep">
-                    {card.title}
-                  </h3>
-                  <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600">
-                    {card.description}
-                  </p>
-                </div>
+                <ScrollReveal key={card.title} delay={index * 100} className="flex">
+                  <div className="w-full rounded-lg border border-border-subtle bg-bg-subtle p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_16px_rgba(0,0,0,0.06)]">
+                    <span
+                      aria-hidden="true"
+                      className={`inline-flex h-7 w-7 items-center justify-center rounded font-heading text-xs font-bold ${index === 0
+                          ? "bg-crimson-primary/10 text-crimson-primary"
+                          : index === 1
+                            ? "bg-gold-warm/20 text-gold-hover"
+                            : "bg-navy-deep text-white"
+                        }`}
+                    >
+                      0{index + 1}
+                    </span>
+                    <h3 className="mt-3 font-heading text-base font-bold text-navy-deep">
+                      {card.title}
+                    </h3>
+                    <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600">
+                      {card.description}
+                    </p>
+                  </div>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -181,23 +181,25 @@ export default async function SobreNosotrosPage({
             {/* Línea de tiempo cronológica */}
             <div className="lg:col-span-7">
               <ol className="relative space-y-6 border-l-2 border-gold-warm/45 pl-6 sm:pl-8">
-                {history.milestones.map((milestone) => (
+                {history.milestones.map((milestone, index) => (
                   <li key={`${milestone.period}-${milestone.title}`} className="relative">
                     <span
                       aria-hidden="true"
                       className="absolute -left-[33px] top-6 h-4 w-4 rounded bg-crimson-primary ring-4 ring-bg-subtle sm:-left-[41px]"
                     />
-                    <article className="rounded-lg border border-border-subtle bg-bg-canvas p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
-                      <span className="inline-block rounded border border-gold-warm/30 bg-[#FEF9EE] px-2.5 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gold-hover">
-                        {milestone.period}
-                      </span>
-                      <h3 className="mt-3 font-heading text-lg font-bold text-navy-deep sm:text-xl">
-                        {milestone.title}
-                      </h3>
-                      <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600 sm:text-base">
-                        {milestone.description}
-                      </p>
-                    </article>
+                    <ScrollReveal delay={index * 100}>
+                      <article className="rounded-lg border border-border-subtle bg-bg-canvas p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]">
+                        <span className="inline-block rounded border border-gold-warm/30 bg-[#FEF9EE] px-2.5 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gold-hover">
+                          {milestone.period}
+                        </span>
+                        <h3 className="mt-3 font-heading text-lg font-bold text-navy-deep sm:text-xl">
+                          {milestone.title}
+                        </h3>
+                        <p className="mt-2 font-sans text-sm leading-relaxed text-gray-600 sm:text-base">
+                          {milestone.description}
+                        </p>
+                      </article>
+                    </ScrollReveal>
                   </li>
                 ))}
               </ol>
@@ -274,7 +276,7 @@ export default async function SobreNosotrosPage({
             {leadership.members.map((member, index) => (
               <article
                 key={member.name}
-                className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(0,0,0,0.06)]"
+                className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]"
               >
                 <div className="relative aspect-[3/4] w-full overflow-hidden bg-navy-deep">
                   {/* // TODO: Reemplazar con fotografía oficial del cliente */}

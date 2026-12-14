@@ -14,3 +14,11 @@
   --color-bg-subtle: #F8F9FA;
   --color-border-subtle: #E5E7EB;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
