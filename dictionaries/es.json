@@ -463,5 +463,105 @@
       "quote": "«Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias.»",
       "reference": "Filipenses 4:6 (RVR1960)"
     }
+  },
+  "ministriesPage": {
+    "hero": {
+      "title": "Nuestros Ministerios",
+      "subtitle": "Cada miembro del cuerpo de Cristo tiene un propósito y un don especial. Descubre los espacios diseñados para crecer en la Palabra, servir con amor y edificar a nuestra comunidad.",
+      "photoAlt": "Congregación sirviendo y adorando en comunidad"
+    },
+    "catalog": {
+      "eyebrow": "Áreas de Servicio",
+      "title": "Un Lugar para Servir y Crecer",
+      "subtitle": "Explora nuestros ministerios según tu etapa de vida o llamado de servicio y conecta con un equipo apasionado por Jesús.",
+      "categories": [
+        { "id": "all", "label": "Todos" },
+        { "id": "family", "label": "Familia y Edades" },
+        { "id": "worship", "label": "Adoración y Artes" },
+        { "id": "service", "label": "Servicio y Alcance" }
+      ],
+      "joinCta": "Participar en este ministerio",
+      "items": [
+        {
+          "id": "alabanza",
+          "categoryId": "worship",
+          "categoryLabel": "Adoración y Artes",
+          "title": "Alabanza y Adoración",
+          "description": "Guiamos a la congregación a exaltar el nombre de Dios con música, excelencia y un corazón rendido en espíritu y verdad.",
+          "schedule": "Ensayos: Jueves 7:00 PM · Domingos 10:00 AM",
+          "photoAlt": "Equipo de alabanza guiando la adoración en la iglesia"
+        },
+        {
+          "id": "jovenes",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Jóvenes",
+          "description": "Una generación apasionada por Cristo que se reúne para estudiar la Biblia, compartir amistad genuina y vivir con propósito.",
+          "schedule": "Sábados · 6:00 PM",
+          "photoAlt": "Grupo de jóvenes cristianos en comunión y estudio"
+        },
+        {
+          "id": "ninos",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Escuela Dominical / Niños",
+          "description": "Un ambiente seguro, creativo y lleno de alegría donde los más pequeños conocen las verdades bíblicas desde temprana edad.",
+          "schedule": "Domingos · 10:00 AM",
+          "photoAlt": "Niños aprendiendo historias bíblicas en la escuela dominical"
+        },
+        {
+          "id": "matrimonios",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Matrimonios y Familia",
+          "description": "Fortalecemos los hogares sobre el fundamento de Cristo mediante consejería bíblica, talleres y encuentros de parejas.",
+          "schedule": "Primer viernes de mes · 7:30 PM",
+          "photoAlt": "Parejas y familias compartiendo en comunidad cristiana"
+        },
+        {
+          "id": "damas",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Damas",
+          "description": "Mujeres de fe que se animan mutuamente en oración, estudio de las Escrituras y servicio compasivo hacia otras familias.",
+          "schedule": "Segundo sábado de mes · 4:00 PM",
+          "photoAlt": "Reunión de mujeres en oración y estudio bíblico"
+        },
+        {
+          "id": "caballeros",
+          "categoryId": "family",
+          "categoryLabel": "Familia y Edades",
+          "title": "Caballeros",
+          "description": "Formando hombres íntegros, líderes servidores en sus hogares, iglesias y lugares de trabajo conforme al carácter de Cristo.",
+          "schedule": "Último sábado de mes · 8:00 AM",
+          "photoAlt": "Hombres reunidos en fraternidad y reflexión bíblica"
+        },
+        {
+          "id": "ujieres",
+          "categoryId": "service",
+          "categoryLabel": "Servicio y Alcance",
+          "title": "Ujieres y Hospitalidad",
+          "description": "El rostro amable en nuestras puertas, encargados de recibir con calidez a cada visitante y asistir durante las celebraciones.",
+          "schedule": "Domingos · 9:15 AM · Miércoles 7:00 PM",
+          "photoAlt": "Equipo de bienvenida recibiendo a la congregación"
+        },
+        {
+          "id": "evangelismo",
+          "categoryId": "service",
+          "categoryLabel": "Servicio y Alcance",
+          "title": "Evangelismo y Misiones",
+          "description": "Llevamos el mensaje del Evangelio y ayuda solidaria a nuestra ciudad y campos misioneros con compasión y fe.",
+          "schedule": "Jornadas quincenales · Sábados 9:00 AM",
+          "photoAlt": "Voluntarios sirviendo en alcance comunitario y misiones"
+        }
+      ]
+    },
+    "banner": {
+      "quote": "«Cada uno según el don que ha recibido, minístrelo a los otros, como buenos administradores de la multiforme gracia de Dios.»",
+      "reference": "1 Pedro 4:10 (RVR1960)",
+      "title": "¿Listo para descubrir dónde servir?",
+      "subtitle": "Nuestro equipo pastoral estará encantado de orientarte y ayudarte a dar tus primeros pasos en el ministerio.",
+      "cta": "Quiero Servir"
+    }
   }
 }

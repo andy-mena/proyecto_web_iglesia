@@ -463,5 +463,105 @@
       "quote": "“Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God.”",
       "reference": "Philippians 4:6"
     }
+  },
+  "ministriesPage": {
+    "hero": {
+      "title": "Our Ministries",
+      "subtitle": "Every member of the body of Christ has a purpose and a spiritual gift. Discover spaces designed to grow in the Word, serve with love, and strengthen our community.",
+      "photoAlt": "Congregation serving and worshipping in community"
+    },
+    "catalog": {
+      "eyebrow": "Areas of Service",
+      "title": "A Place to Serve and Grow",
+      "subtitle": "Explore our ministries by life stage or calling to serve and connect with a team passionate about Jesus.",
+      "categories": [
+        { "id": "all", "label": "All" },
+        { "id": "family", "label": "Family & Ages" },
+        { "id": "worship", "label": "Worship & Arts" },
+        { "id": "service", "label": "Service & Outreach" }
+      ],
+      "joinCta": "Join this ministry",
+      "items": [
+        {
+          "id": "alabanza",
+          "categoryId": "worship",
+          "categoryLabel": "Worship & Arts",
+          "title": "Praise & Worship",
+          "description": "Leading the congregation to exalt God's name through music, excellence, and hearts surrendered in spirit and truth.",
+          "schedule": "Rehearsals: Thursdays 7:00 PM · Sundays 10:00 AM",
+          "photoAlt": "Worship team leading praise at church"
+        },
+        {
+          "id": "jovenes",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Youth Ministry",
+          "description": "A generation passionate about Christ gathering to study Scripture, build authentic friendships, and live on purpose.",
+          "schedule": "Saturdays · 6:00 PM",
+          "photoAlt": "Christian youth group in fellowship and study"
+        },
+        {
+          "id": "ninos",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Sunday School / Kids",
+          "description": "A safe, creative, and joyful environment where children learn foundational biblical truths from an early age.",
+          "schedule": "Sundays · 10:00 AM",
+          "photoAlt": "Children learning Bible stories in Sunday School"
+        },
+        {
+          "id": "matrimonios",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Marriage & Family",
+          "description": "Strengthening homes upon the foundation of Christ through biblical counsel, workshops, and couples gatherings.",
+          "schedule": "First Friday of the month · 7:30 PM",
+          "photoAlt": "Couples and families sharing in Christian community"
+        },
+        {
+          "id": "damas",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Women's Ministry",
+          "description": "Women of faith encouraging one another through prayer, Scripture study, and compassionate service to families.",
+          "schedule": "Second Saturday of the month · 4:00 PM",
+          "photoAlt": "Women's group in prayer and Bible study"
+        },
+        {
+          "id": "caballeros",
+          "categoryId": "family",
+          "categoryLabel": "Family & Ages",
+          "title": "Men's Ministry",
+          "description": "Equipping men of integrity to be servant leaders in their homes, church, and workplaces reflecting Christ's character.",
+          "schedule": "Last Saturday of the month · 8:00 AM",
+          "photoAlt": "Men gathered in fellowship and biblical reflection"
+        },
+        {
+          "id": "ujieres",
+          "categoryId": "service",
+          "categoryLabel": "Service & Outreach",
+          "title": "Ushers & Hospitality",
+          "description": "The welcoming smile at our doors, dedicated to greeting every guest warmly and assisting throughout our services.",
+          "schedule": "Sundays · 9:15 AM · Wednesdays 7:00 PM",
+          "photoAlt": "Hospitality team welcoming the congregation"
+        },
+        {
+          "id": "evangelismo",
+          "categoryId": "service",
+          "categoryLabel": "Service & Outreach",
+          "title": "Evangelism & Missions",
+          "description": "Sharing the Gospel message and practical support across our city and mission fields with compassion and faith.",
+          "schedule": "Biweekly outreach · Saturdays 9:00 AM",
+          "photoAlt": "Volunteers serving in community outreach and missions"
+        }
+      ]
+    },
+    "banner": {
+      "quote": "“As each has received a gift, use it to serve one another, as good stewards of God's varied grace.”",
+      "reference": "1 Peter 4:10",
+      "title": "Ready to discover where to serve?",
+      "subtitle": "Our pastoral team will gladly guide you and help you take your first steps in ministry.",
+      "cta": "I Want to Serve"
+    }
   }
 }
