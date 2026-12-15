@@ -6,10 +6,9 @@ import LazyMapEmbed from "@/app/components/LazyMapEmbed";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
-const UNSPLASH_NEW_HERE = {
-  hero: "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=1400&q=75",
-  welcomePhoto:
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=800&q=75",
+const NEW_HERE_IMAGES = {
+  hero: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80",
+  welcomePhoto: "/images/footer_2.webp",
 } as const;
 
 export async function generateMetadata({
@@ -47,11 +46,10 @@ export default async function SoyNuevoPage({
 
   return (
     <>
-      {/* Hero idéntico al de Sobre Nosotros */}
+      {/* Hero con el mismo tono oscuro uniforme que Home */}
       <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[500px] md:pt-40 md:pb-24">
-        {/* // TODO: Reemplazar con fotografía oficial del cliente */}
         <Image
-          src={UNSPLASH_NEW_HERE.hero}
+          src={NEW_HERE_IMAGES.hero}
           alt={hero.photoAlt}
           fill
           sizes="100vw"
@@ -61,20 +59,12 @@ export default async function SoyNuevoPage({
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/60"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/60 to-navy-deep/30"
+          className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
         <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
           <div className="flex max-w-2xl flex-col items-start text-left">
             <div className="relative mb-6">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -inset-x-10 -inset-y-6 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,244,224,0.25)_0%,rgba(193,154,45,0.16)_45%,transparent_72%)] blur-xl"
-              />
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
@@ -137,16 +127,15 @@ export default async function SoyNuevoPage({
               ))}
             </div>
 
-            <div className="relative mt-8 aspect-video w-full overflow-hidden rounded-lg border border-border-subtle">
-              {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+            <div className="relative mt-8 aspect-video w-full overflow-hidden rounded-xl border border-border-subtle">
               <Image
-                src={UNSPLASH_NEW_HERE.welcomePhoto}
+                src={NEW_HERE_IMAGES.welcomePhoto}
                 alt={expect.photoAlt}
                 fill
                 loading="lazy"
                 decoding="async"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 45vw"
-                className="object-cover"
+                className="h-full w-full object-cover object-center"
               />
             </div>
           </div>
