@@ -8,10 +8,8 @@ import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_ABOUT = {
   hero: "/images/footer_1.webp",
-  beliefPhoto:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=75",
-  historyPhoto:
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=800&q=75",
+  beliefPhoto: "/images/footer_2.webp",
+  historyPhoto: "/images/contact.webp",
   leaders: [
     "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
     "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
@@ -154,7 +152,6 @@ export default async function SobreNosotrosPage({
           <div className="md:col-span-5">
             <div className="relative pb-10 md:pb-12">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
                   src={UNSPLASH_ABOUT.beliefPhoto}
                   alt={belief.photoAlt}
@@ -162,7 +159,7 @@ export default async function SobreNosotrosPage({
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 42vw"
-                  className="object-cover"
+                  className="object-cover object-center w-full h-full"
                 />
               </div>
 
@@ -226,7 +223,6 @@ export default async function SobreNosotrosPage({
             {/* Columna lateral con fotografía actual y cierre oficial */}
             <div className="space-y-6 lg:sticky lg:top-28 lg:col-span-5">
               <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
                   src={UNSPLASH_ABOUT.historyPhoto}
                   alt={history.photoAlt}
@@ -234,7 +230,7 @@ export default async function SobreNosotrosPage({
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
-                  className="object-cover"
+                  className="object-cover object-center w-full h-full"
                 />
                 <div
                   aria-hidden="true"
