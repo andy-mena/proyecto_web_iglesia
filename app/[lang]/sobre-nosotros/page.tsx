@@ -7,7 +7,7 @@ import ValuesAccordion from "@/app/components/ValuesAccordion";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const UNSPLASH_ABOUT = {
-  hero: "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=1400&q=75",
+  hero: "/images/footer_1.webp",
   beliefPhoto:
     "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=75",
   historyPhoto:
@@ -55,9 +55,8 @@ export default async function SobreNosotrosPage({
 
   return (
     <>
-      {/* Hero estilo Home con protagonismo del logo */}
+      {/* Hero con el mismo tono oscuro uniforme que Home y Soy Nuevo */}
       <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[500px] md:pt-40 md:pb-24">
-        {/* // TODO: Reemplazar con fotografía oficial del cliente */}
         <Image
           src={UNSPLASH_ABOUT.hero}
           alt={hero.photoAlt}
@@ -69,26 +68,18 @@ export default async function SobreNosotrosPage({
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/60"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/60 to-navy-deep/30"
+          className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
-        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="flex max-w-2xl flex-col items-start text-left">
-            <div className="relative mb-6">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -inset-x-10 -inset-y-6 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,244,224,0.25)_0%,rgba(193,154,45,0.16)_45%,transparent_72%)] blur-xl"
-              />
+        <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
+          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
+            <div className="relative mx-auto mb-6 md:mx-0">
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
                 width={380}
                 height={155}
-                className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
+                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
                 priority={true}
                 fetchPriority="high"
               />

@@ -71,17 +71,17 @@ export default async function HomePage({
           className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
-        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="max-w-2xl">
+        <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
+          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
             <h1 className="sr-only">{dict.nav.churchName}</h1>
 
-            <div className="relative inline-block">
+            <div className="relative mx-auto inline-block md:mx-0">
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
                 width={380}
                 height={155}
-                className="relative h-auto w-[260px] sm:w-[320px] md:w-[380px]"
+                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
                 priority={true}
                 fetchPriority="high"
               />
@@ -94,8 +94,11 @@ export default async function HomePage({
               {hero.description}
             </p>
 
-            <div className="mt-7">
-              <Link href={`/${lang}/soy-nuevo`} className={primaryButtonClasses}>
+            <div className="mt-7 flex w-full justify-center md:w-auto md:justify-start">
+              <Link
+                href={`/${lang}/soy-nuevo`}
+                className={`${primaryButtonClasses} mx-auto md:mx-0`}
+              >
                 {hero.cta}
               </Link>
             </div>

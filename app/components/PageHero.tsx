@@ -11,7 +11,7 @@ export default function PageHero({ eyebrow, title, subtitle }: PageHeroProps) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-gradient-to-br from-navy-slate/80 via-navy-deep to-navy-deep"
       />
-      <div className="relative mx-auto max-w-[1280px] px-4 md:px-8">
+      <div className="relative mx-auto my-auto flex max-w-[1280px] flex-col items-center justify-center px-4 text-center md:items-start md:px-8 md:text-left">
         <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
           {eyebrow}
         </p>
