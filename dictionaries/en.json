@@ -564,7 +564,7 @@
             "We believe the church is not a place we come to, but the Body of Christ going out to meet others. At Iglesia Cristiana del Dios Vivo, missions are the heartbeat of our church.",
             "We have obeyed Jesus' call to share His powerful Gospel and His love, both in our neighborhood and among the nations. For this reason, we are grateful to God for allowing us to carry His Gospel and His love to other countries (such as Mexico, Honduras, and El Salvador), and we thank Him for the other nations to which He will allow us to bring His Gospel and His love."
           ],
-          "photoAlt": "Missionary outreach in Mexico, Honduras, and El Salvador"
+          "photoAlt": "Department of Missions gathered in fellowship and unity in front of the prayer altar"
         },
         {
           "id": "caballeros",
@@ -577,7 +577,7 @@
             "In our church, we believe that when a man walks closely with God, his personal life, his family, his work, and his community are transformed by the powerful grace of God. Our Men's Ministry is a space to connect with other men who have been transformed by God's grace, speak honestly about life's challenges, and grow together in the Word of God.",
             "It is not about pretending to be perfect, but about walking together: supporting one another, strengthening our character, and learning to lead with integrity and grace in every area of our lives."
           ],
-          "photoAlt": "Men gathered in fellowship and biblical reflection"
+          "photoAlt": "Men's Ministry members gathered in fellowship and biblical reflection"
         },
         {
           "id": "damas",
@@ -590,33 +590,33 @@
             "Our Women's Ministry exists to equip and empower every woman to live fully in God's design for her life, her family, and her community. Through Bible studies, times of prayer, retreats, and service projects, we seek to grow together in the knowledge of Jesus and reflect His love in everything we do.",
             "We invite you to be part of this family of women who pray for one another and for their respective families, celebrate each other's victories, and uphold one another with grace in every season of life."
           ],
-          "photoAlt": "Women's group in prayer and Bible study"
+          "photoAlt": "Women's Ministry members gathered in prayer, fellowship, and Bible study"
         },
         {
           "id": "educacion",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
+          "entityType": "department",
+          "typeLabel": "Department",
           "categoryId": "family",
-          "title": "Christian Education Ministry",
+          "title": "Department of Christian Education",
           "subtitle": "Growing in Knowledge, Application, and Transformation Through the Word of God",
           "description": [
-            "We believe that a strong faith is built over time through the diligent and faithful study of the Word of God. Our Christian Education Ministry exists to form disciples with solid biblical foundations, able to think, apply, and be transformed by the Word of God.",
+            "We believe that a strong faith is built over time through the diligent and faithful study of the Word of God. Our Department of Christian Education exists to form disciples with solid biblical foundations, able to think, apply, and be transformed by the Word of God.",
             "Through structured classes designed for all different ages and groups, and relevant Bible-based topics, we help every believer go deeper into Scripture and apply it so they may be transformed by it."
           ],
-          "photoAlt": "Bible study and Christian Education formation"
+          "photoAlt": "Bible study class and discipleship training in the Department of Christian Education"
         },
         {
           "id": "evangelismo",
-          "entityType": "ministry",
-          "typeLabel": "Ministry",
+          "entityType": "department",
+          "typeLabel": "Department",
           "categoryId": "service",
-          "title": "Evangelism Ministry",
+          "title": "Department of Evangelism",
           "subtitle": "Freely Giving the Grace We Have Freely Received",
           "description": [
-            "At Iglesia Cristiana del Dios Vivo, we believe the Gospel of Christ is the good news—the very best news our community and the world can hear. Our Evangelism Ministry exists to carry the message of salvation, grace, and restoration beyond the walls of our building, connecting with our neighbors in a genuine and compassionate way.",
+            "At Iglesia Cristiana del Dios Vivo, we believe the Gospel of Christ is the good news—the very best news our community and the world can hear. Our Department of Evangelism exists to carry the message of salvation, grace, and restoration beyond the walls of our building, connecting with our neighbors in a genuine and compassionate way.",
             "Through evangelism groups, community outreach days, prayer and preaching in the streets of our cities, hospital visits, and respectful conversations, we seek to be a bridge of hope for every person who needs to know the transforming love of Christ."
           ],
-          "photoAlt": "Evangelism Ministry team in community outreach"
+          "photoAlt": "Department of Evangelism volunteers sharing the message of hope in the community"
         },
         {
           "id": "jovenes",
@@ -629,7 +629,7 @@
             "We, Iglesia Cristiana del Dios Vivo, believe that youth is filled with decisions, changes, and important questions about everyday life and the future ahead. That is why our Youth & Young Adults Ministry is a community where you don't have to pretend to have it all figured out. Here you will find genuine friends, pastors, and leaders who listen to your questions and struggles.",
             "We foster relevant conversations grounded in the Word of God and Bible classes designed to empower the lives of our teens and young adults. We want to walk alongside you as you discover your purpose, strengthen your identity in Christ, and learn to live out your faith boldly at school, university, and work."
           ],
-          "photoAlt": "Christian youth and young adults in fellowship and study"
+          "photoAlt": "Youth and young adults gathered in worship, fellowship, and Bible study in the sanctuary"
         },
         {
           "id": "prisiones",
@@ -642,7 +642,7 @@
             "At Iglesia Cristiana del Dios Vivo, we believe no person is beyond the reach of God's love, forgiveness, and redemption. Our Prison Ministry has existed for more than a decade to bring the message of love, forgiveness, and redemption.",
             "We proclaim spiritual freedom to those who are deprived of physical freedom, reminding them of their value and dignity before God. Through authorized visits, Bible studies, correspondence, and constant prayer, we seek to walk alongside genuine processes of spiritual transformation."
           ],
-          "photoAlt": "Prison Ministry bringing hope and spiritual restoration"
+          "photoAlt": "Prison Ministry team bringing hope, prayer, and spiritual restoration"
         },
         {
           "id": "ninos",
@@ -655,7 +655,7 @@
             "We, Iglesia Cristiana del Dios Vivo, believe that children are not only the church of the future—they are a vital part of the church today. Our Children's Ministry is designed so your kids can come to know the love of Jesus in a creative, dynamic, and age-appropriate way.",
             "On Tuesdays, while you enjoy Bible classes in the sanctuary, our teachers—who form a wonderful team of trained and vetted volunteers—care for and teach the Word of God to your little ones in a clean, safe, and joyful environment. We want to partner with you as a parent to help your children build a well-rounded life that honors and glorifies God."
           ],
-          "photoAlt": "Children learning the Word of God in Children's Ministry"
+          "photoAlt": "Children joyfully participating and learning the Word of God in Children's Ministry"
         }
       ]
     },

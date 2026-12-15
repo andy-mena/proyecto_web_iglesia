@@ -564,7 +564,7 @@
             "Nosotros creemos que la iglesia no es un lugar al que venimos, sino el Cuerpo de Cristo que sale al encuentro de los demás. En La Iglesia Cristiana del Dios Vivo, las misiones son el latido de nuestro corazón.",
             "Hemos obedecido el llamado de Jesús de compartir su poderoso Evangelio y su amor, tanto en nuestro vecindario como en las naciones. Por ello, estamos agradecidos con Dios por habernos permitido llevar su Evangelio y su amor a otros países (como México, Honduras y El Salvador) y le damos gracias por los otros países a los que nos permitirá llevar su Evangelio y su amor."
           ],
-          "photoAlt": "Obra misionera en México, Honduras y El Salvador"
+          "photoAlt": "Departamento de Misiones reunido en comunión y fraternidad frente al altar de oración"
         },
         {
           "id": "caballeros",
@@ -577,7 +577,7 @@
             "En nuestra iglesia, creemos que cuando un hombre camina cerca de Dios, su vida personal, su familia, su trabajo y su comunidad son transformados por la poderosa gracia de Dios. Nuestro Ministerio de Caballeros es un espacio para conectar con otros hombres que han sido transformados por la gracia de Dios, hablar con honestidad sobre los retos de la vida y crecer juntos en la Palabra de Dios.",
             "No se trata de aparentar perfección, sino de caminar juntos: apoyarnos mutuamente, fortalecer nuestro carácter y aprender a liderar con integridad y gracia en cada área de nuestra vida."
           ],
-          "photoAlt": "Hombres reunidos en fraternidad y reflexión bíblica"
+          "photoAlt": "Miembros del Ministerio de Caballeros reunidos en fraternidad y reflexión bíblica"
         },
         {
           "id": "damas",
@@ -590,33 +590,33 @@
             "Nuestro Ministerio de Damas existe para equipar y empoderar a cada mujer a vivir plenamente el diseño que Dios tiene para su vida, su familia y su comunidad. A través de estudios bíblicos, tiempos de oración, retiros y proyectos de servicio, buscamos crecer juntas en el conocimiento de Jesús y reflejar su amor en todo lo que hacemos.",
             "Te invitamos a ser parte de esta familia de mujeres que oran unas por otras, por sus respectivas familias, celebran sus victorias y se sostienen con gracia en cada etapa de sus vidas."
           ],
-          "photoAlt": "Reunión de mujeres en oración y estudio bíblico"
+          "photoAlt": "Integrantes del Ministerio de Damas reunidas en oración, comunión y estudio bíblico"
         },
         {
           "id": "educacion",
-          "entityType": "ministry",
-          "typeLabel": "Ministerio",
+          "entityType": "department",
+          "typeLabel": "Departamento",
           "categoryId": "family",
-          "title": "Ministerio de Educación Cristiana",
+          "title": "Departamento de Educación Cristiana",
           "subtitle": "Creciendo en el conocimiento, la aplicación y la transformación por la Palabra de Dios",
           "description": [
-            "Creemos que una fe fuerte se construye con el tiempo a través del diligente y fiel estudio de la Palabra de Dios. Nuestro Ministerio de Educación Cristiana existe para formar discípulos con fundamentos bíblicos sólidos, capaces de pensar, aplicar y ser transformados por la Palabra de Dios.",
+            "Creemos que una fe fuerte se construye con el tiempo a través del diligente y fiel estudio de la Palabra de Dios. Nuestro Departamento de Educación Cristiana existe para formar discípulos con fundamentos bíblicos sólidos, capaces de pensar, aplicar y ser transformados por la Palabra de Dios.",
             "A través de clases estructuradas, diseñadas para todas las diferentes edades y grupos, y temas relevantes basados en la Biblia, ayudamos a cada creyente a profundizar y aplicar la Escritura para ser transformado por ella."
           ],
-          "photoAlt": "Estudio bíblico y formación en Educación Cristiana"
+          "photoAlt": "Clase de estudio bíblico y formación discipular del Departamento de Educación Cristiana"
         },
         {
           "id": "evangelismo",
-          "entityType": "ministry",
-          "typeLabel": "Ministerio",
+          "entityType": "department",
+          "typeLabel": "Departamento",
           "categoryId": "service",
-          "title": "Ministerio de Evangelismo",
+          "title": "Departamento de Evangelismo",
           "subtitle": "Dando por Gracia lo que por Gracia hemos recibido",
           "description": [
-            "En la Iglesia Cristiana del Dios Vivo, creemos que el evangelio de Cristo son las buenas nuevas, las mejores noticias que nuestro entorno y el mundo pueden escuchar. Nuestro Ministerio de Evangelismo existe para llevar el mensaje de salvación, gracia y restauración más allá de las paredes de nuestro edificio, conectando con nuestros vecinos de manera genuina y compasiva.",
+            "En la Iglesia Cristiana del Dios Vivo, creemos que el evangelio de Cristo son las buenas nuevas, las mejores noticias que nuestro entorno y el mundo pueden escuchar. Nuestro Departamento de Evangelismo existe para llevar el mensaje de salvación, gracia y restauración más allá de las paredes de nuestro edificio, conectando con nuestros vecinos de manera genuina y compasiva.",
             "A través de grupos de evangelismo, jornadas comunitarias de evangelización, oración y predicación en las calles de nuestras ciudades, visitas a hospitales y conversaciones llenas de respeto, buscamos ser un puente de esperanza para cada persona que necesita conocer el amor transformador de Cristo."
           ],
-          "photoAlt": "Equipo del Ministerio de Evangelismo en alcance comunitario"
+          "photoAlt": "Voluntarios del Departamento de Evangelismo compartiendo el mensaje de esperanza en la comunidad"
         },
         {
           "id": "jovenes",
@@ -629,7 +629,7 @@
             "Nosotros, la Iglesia Cristiana del Dios Vivo, creemos que la juventud está llena de decisiones, cambios y preguntas importantes sobre la vida cotidiana y el futuro que se avecina. Por ello, nuestro Ministerio de Juveniles y Jóvenes es una comunidad donde no tienes que fingir tenerlo todo resuelto. Aquí encontrarás amigos genuinos, pastores y líderes que escuchan tus curiosidades y desaciertos.",
             "Fomentamos conversaciones relevantes basadas en la Palabra de Dios y clases bíblicas diseñadas para empoderar la vida de nuestros juveniles y jóvenes. Queremos caminar contigo mientras descubres tu propósito, fortaleces tu identidad en Cristo y aprendes a vivir tu fe con valentía en la escuela, la universidad y el trabajo."
           ],
-          "photoAlt": "Grupo de juveniles y jóvenes cristianos en comunión y estudio"
+          "photoAlt": "Juveniles y jóvenes reunidos en adoración, comunión y estudio bíblico en el santuario"
         },
         {
           "id": "prisiones",
@@ -642,7 +642,7 @@
             "En la Iglesia Cristiana del Dios Vivo, creemos que ninguna persona está fuera del alcance del amor, el perdón y la redención de Dios. Nuestro Ministerio de Prisiones existe por más de una década para llevar el mensaje de amor, perdón y redención.",
             "Proclamamos la libertad espiritual a quienes se encuentran privados de libertad física, recordándoles su valor y dignidad ante Dios. A través de visitas autorizadas, estudios bíblicos, correspondencia y oración constante, buscamos acompañar procesos reales de transformación espiritual."
           ],
-          "photoAlt": "Ministerio de Prisiones llevando esperanza y restauración espiritual"
+          "photoAlt": "Equipo del Ministerio de Prisiones llevando esperanza, oración y restauración espiritual"
         },
         {
           "id": "ninos",
@@ -655,7 +655,7 @@
             "Nosotros, la Iglesia Cristiana del Dios Vivo, creemos que los niños no son solo la iglesia del futuro, son una parte vital de la iglesia actual. Nuestro Ministerio de Niños está diseñado para que tus hijos conozcan el amor de Jesús de una manera creativa, dinámica y adaptada a su edad.",
             "Los martes, mientras tú disfrutas de clases bíblicas en el santuario, nuestras maestras —que forman un gran equipo de voluntarias capacitadas y verificadas— cuidan e imparten la Palabra de Dios a tus pequeños en un ambiente limpio, seguro y lleno de alegría. Queremos asociarnos contigo como padre o madre para ayudar a tus hijos a construir una vida integral que honra y glorifica a Dios."
           ],
-          "photoAlt": "Niños aprendiendo la Palabra de Dios en el Ministerio de Niños"
+          "photoAlt": "Niños participando con alegría y aprendiendo la Palabra de Dios en el Ministerio de Niños"
         }
       ]
     },
