@@ -8,30 +8,28 @@ import { getDictionary, isValidLocale } from "@/lib/i18n";
 const primaryButtonClasses =
   "inline-flex items-center justify-center rounded bg-crimson-primary px-6 py-3 font-heading text-xs font-bold uppercase tracking-[0.06em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm";
 
-const UNSPLASH_IMAGES = {
-  hero: "https://images.unsplash.com/photo-1511080838562-d66da34152b5?auto=format&fit=crop&w=1400&q=75",
-  story:
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=75",
+const HOME_IMAGES = {
+  hero: "/images/home.webp",
+  story: "/images/footer_4.webp",
   worship: [
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
+    "/images/footer_1.webp",
+    "/images/footer_2.webp",
+    "/images/footer_3.webp",
   ],
   ministries: [
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
+    "/images/ministro_kids.webp",
+    "/images/ministro_jovenes.webp",
+    "/images/minstro_evangelismo.webp",
   ],
   verseBanner:
-    "https://images.unsplash.com/photo-1502584171873-8bb3ebbdfbce?auto=format&fit=crop&w=1400&q=75",
+    "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1920&q=80",
   gallery: [
-    "https://images.unsplash.com/photo-1508248467877-aec1b08de376?auto=format&fit=crop&w=400&q=75",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=400&q=75",
-    "https://images.unsplash.com/photo-1760367121593-97b9a02bbd65?auto=format&fit=crop&w=400&q=75",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=400&q=75",
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=400&q=75",
-    "https://images.unsplash.com/photo-1736651229574-e366c2fe10f8?auto=format&fit=crop&w=400&q=75",
+    "/images/footer_1.webp",
+    "/images/footer_2.webp",
+    "/images/footer_3.webp",
+    "/images/footer_4.webp",
+    "/images/footer_5.webp",
+    "/images/footer_6.webp",
   ],
 } as const;
 
@@ -59,10 +57,9 @@ export default async function HomePage({
     <>
       {/* 1. Hero Full-Bleed alineado al contenedor principal */}
       <section className="relative flex min-h-[460px] items-center overflow-hidden bg-navy-deep pt-28 pb-16 text-white md:min-h-[520px] md:pt-36 md:pb-20">
-        {/* // TODO: Reemplazar con fotografía oficial del cliente */}
         <Image
-          src={UNSPLASH_IMAGES.hero}
-          alt={hero.placeholderTag}
+          src={HOME_IMAGES.hero}
+          alt={hero.photoAlt}
           fill
           sizes="100vw"
           className="object-cover object-center"
@@ -71,11 +68,7 @@ export default async function HomePage({
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/60"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/60 to-transparent"
+          className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
         <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
@@ -83,10 +76,6 @@ export default async function HomePage({
             <h1 className="sr-only">{dict.nav.churchName}</h1>
 
             <div className="relative inline-block">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -inset-x-10 -inset-y-6 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,244,224,0.22)_0%,rgba(193,154,45,0.14)_45%,transparent_72%)] blur-xl"
-              />
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
@@ -146,15 +135,14 @@ export default async function HomePage({
 
           <div className="md:col-span-6">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
-              {/* // TODO: Reemplazar con fotografía oficial del cliente */}
               <Image
-                src={UNSPLASH_IMAGES.story}
-                alt={story.placeholderLabel}
+                src={HOME_IMAGES.story}
+                alt={story.photoAlt}
                 fill
                 loading="lazy"
                 decoding="async"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw"
-                className="object-cover"
+                className="object-cover object-center"
               />
             </div>
           </div>
@@ -180,19 +168,16 @@ export default async function HomePage({
             {worship.cards.map((card, index) => (
               <ScrollReveal key={card.title} delay={index * 100}>
                 <div className="group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-lg border border-border-subtle bg-navy-deep p-6 text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-                  {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                   <Image
                     src={
-                      UNSPLASH_IMAGES.worship[
-                        index % UNSPLASH_IMAGES.worship.length
-                      ]
+                      HOME_IMAGES.worship[index % HOME_IMAGES.worship.length]
                     }
-                    alt={`${card.title} — ${card.schedule}`}
+                    alt={card.photoAlt}
                     fill
                     loading="lazy"
                     decoding="async"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />
                   <div
                     aria-hidden="true"
@@ -223,8 +208,8 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 5. Nuestros Ministerios — Bloque 1: Fondo Blanco + 3 Tarjetas Cuadradas */}
-      <section className="bg-white py-20">
+      {/* 5. Nuestros Ministerios — Bloque 1: Fondo Suave + 3 Tarjetas Cuadradas */}
+      <section className="bg-bg-subtle py-20">
         <div className="mx-auto mb-12 max-w-2xl px-6 text-center">
           <p className="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-amber-600">
             {ministries.eyebrow}
@@ -241,29 +226,28 @@ export default async function HomePage({
           {ministries.cards.map((ministry, index) => (
             <ScrollReveal key={ministry.id} delay={index * 100}>
               <article className="group relative flex aspect-[4/4] flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:aspect-square">
-                {/* // TODO: Reemplazar con fotografía oficial del cliente */}
                 <Image
                   src={
-                    UNSPLASH_IMAGES.ministries[
-                      index % UNSPLASH_IMAGES.ministries.length
+                    HOME_IMAGES.ministries[
+                    index % HOME_IMAGES.ministries.length
                     ]
                   }
-                  alt={ministry.title}
+                  alt={ministry.photoAlt}
                   fill
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-[#0F1A2E]/55 transition-colors duration-300 group-hover:bg-[#0F1A2E]/65"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/50 to-black/35 transition-opacity duration-300 group-hover:opacity-95"
                 />
                 <div className="relative z-10 flex flex-col items-center">
-                  <h3 className="font-heading text-2xl font-bold text-white">
+                  <h3 className="font-heading text-2xl font-bold text-[#E5B85C] drop-shadow-[0_2px_4px_rgba(0,0,0,0.85)]">
                     {ministry.title}
                   </h3>
-                  <p className="mt-1.5 max-w-[240px] font-sans text-sm text-white/90">
+                  <p className="mt-1.5 max-w-[240px] font-sans text-sm text-white/95">
                     {ministry.subtitle}
                   </p>
                   <Link
@@ -288,27 +272,26 @@ export default async function HomePage({
       </section>
 
       {/* 6. Banner Bíblico */}
-      <section className="relative overflow-hidden bg-navy-slate py-20 text-white md:py-28">
-        {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+      <section className="relative flex min-h-[360px] items-center overflow-hidden bg-navy-slate py-24 text-white lg:min-h-[420px]">
         <Image
-          src={UNSPLASH_IMAGES.verseBanner}
-          alt={verse.reference}
+          src={HOME_IMAGES.verseBanner}
+          alt={verse.photoAlt}
           fill
           loading="lazy"
           decoding="async"
           sizes="100vw"
-          className="object-cover object-center"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/65"
+          className="pointer-events-none absolute inset-0 bg-neutral-950/70"
         />
-        <div className="relative mx-auto max-w-[1280px] px-4 md:px-8">
-          <blockquote className="mx-auto max-w-3xl text-center md:ml-auto md:mr-0 md:text-left">
-            <p className="font-heading text-2xl leading-snug font-bold text-white md:text-4xl md:leading-tight">
+        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
+          <blockquote>
+            <p className="mx-auto max-w-4xl text-center font-serif text-2xl font-medium italic leading-relaxed text-white md:text-3xl lg:text-4xl">
               {verse.quote}
             </p>
-            <footer className="mt-4 font-heading text-xs font-bold uppercase tracking-[0.12em] text-gold-warm">
+            <footer className="mt-4 block text-center text-xs font-semibold uppercase tracking-widest text-amber-400 md:text-sm">
               — {verse.reference}
             </footer>
           </blockquote>
@@ -347,20 +330,19 @@ export default async function HomePage({
         aria-label={gallery.label}
         className="grid grid-cols-3 md:grid-cols-6"
       >
-        {UNSPLASH_IMAGES.gallery.map((src, slot) => (
+        {HOME_IMAGES.gallery.map((src, slot) => (
           <div
-            key={slot}
+            key={src}
             className="relative aspect-square overflow-hidden border-r border-white/10 bg-navy-deep last:border-r-0 md:aspect-[4/3]"
           >
-            {/* // TODO: Reemplazar con fotografía oficial del cliente */}
             <Image
               src={src}
-              alt={`${gallery.label} ${slot + 1}`}
+              alt={gallery.items[slot] ?? `${gallery.label} ${slot + 1}`}
               fill
               loading="lazy"
               decoding="async"
               sizes="(max-width: 768px) 33vw, 17vw"
-              className="object-cover"
+              className="object-cover object-center"
             />
           </div>
         ))}

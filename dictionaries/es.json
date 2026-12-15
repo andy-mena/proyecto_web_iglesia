@@ -88,7 +88,7 @@
       "motto": "Un lugar de fe, comunión y esperanza en Cristo.",
       "description": "Te invitamos a alabar con nosotros y ser parte activa de nuestra comunidad de fe, creciendo juntos bajo la luz de la Palabra viva.",
       "cta": "Planifica tu visita",
-      "placeholderTag": "Fotografía oficial del templo pendiente"
+      "photoAlt": "Fachada del templo de la Iglesia Cristiana del Dios Vivo en Somerset, Nueva Jersey"
     },
     "welcome": {
       "eyebrow": "Bienvenidos a Casa",
@@ -135,7 +135,7 @@
       "paragraph1": "La Iglesia Cristiana del Dios Vivo ha sido un refugio de fe, restauración y calidez para familias enteras durante generaciones. Fundada sobre los principios inmutables de las Sagradas Escrituras, nuestra mayor anhelo es acercar a cada ser humano a una relación viva y transformadora con Dios.",
       "paragraph2": "A través del estudio bíblico, la oración intercesora y la ayuda fraterna, cultivamos una comunidad arraigada en el amor y lista para servir al prójimo en todo momento.",
       "cta": "Saber más",
-      "placeholderLabel": "Fotografía oficial de nuestra congregación"
+      "photoAlt": "Congregación de la Iglesia Cristiana del Dios Vivo reunida leyendo la Palabra en el santuario"
     },
     "worship": {
       "eyebrow": "Horarios y Encuentros",
@@ -144,15 +144,18 @@
       "cards": [
         {
           "title": "Estudios Bíblicos",
-          "schedule": "Martes · 7:30 PM"
+          "schedule": "Martes · 7:30 PM",
+          "photoAlt": "Congregación adorando y estudiando la Palabra en el santuario durante los Estudios Bíblicos"
         },
         {
           "title": "Servicio de Adoración",
-          "schedule": "Viernes · 7:30 PM"
+          "schedule": "Viernes · 7:30 PM",
+          "photoAlt": "Familias y hermanos reunidos en el Servicio de Adoración dentro del santuario"
         },
         {
           "title": "Servicio Evangelístico",
-          "schedule": "Domingo · 10:30 AM"
+          "schedule": "Domingo · 10:30 AM",
+          "photoAlt": "Niños y familias compartiendo en comunidad frente a la entrada de la iglesia"
         }
       ],
       "ticker": [
@@ -172,23 +175,27 @@
         {
           "id": "ninos",
           "title": "Ministerio de Niños",
-          "subtitle": "Formando valores firmes con amor y alegría"
+          "subtitle": "Formando valores firmes con amor y alegría",
+          "photoAlt": "Niños participando con alegría en una presentación del Ministerio de Niños en el santuario"
         },
         {
           "id": "jovenes",
           "title": "Ministerio de Juveniles y Jóvenes",
-          "subtitle": "Una fe genuina para cada etapa"
+          "subtitle": "Una fe genuina para cada etapa",
+          "photoAlt": "Jóvenes y adultos jóvenes reunidos en oración y adoración en el santuario"
         },
         {
           "id": "misiones",
           "title": "Departamento de Misiones",
-          "subtitle": "Llevando el Evangelio a las naciones"
+          "subtitle": "Llevando el Evangelio a las naciones",
+          "photoAlt": "Voluntarios de la iglesia compartiendo el Evangelio y conversando con vecinos en la comunidad"
         }
       ]
     },
     "verse": {
       "quote": "“¡Mirad cuán bueno y cuán delicioso es habitar los hermanos juntos en armonía!”",
-      "reference": "Salmo 133:1"
+      "reference": "Salmo 133:1",
+      "photoAlt": "Comunidad reunida en unidad, adoración y comunión fraterna"
     },
     "contactCta": {
       "eyebrow": "Comunidad y Familia",
@@ -198,7 +205,15 @@
       "secondaryCta": "Contáctanos"
     },
     "gallery": {
-      "label": "Galería de la congregación"
+      "label": "Galería de la congregación",
+      "items": [
+        "Congregación adorando con manos levantadas dentro del santuario",
+        "Hermanos y familias unidos en alabanza desde las bancas de la iglesia",
+        "Actividad infantil y familiar al aire libre frente a la entrada del templo",
+        "Miembros de la iglesia reunidos leyendo la Biblia durante el servicio",
+        "Comunión y fraternidad misionera frente al altar de oración",
+        "Pastores y miembros celebrando en comunidad un tiempo especial de victoria"
+      ]
     }
   },
   "aboutPage": {

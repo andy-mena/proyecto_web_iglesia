@@ -88,7 +88,7 @@
       "motto": "A place of faith, fellowship, and hope in Christ.",
       "description": "We invite you to worship with us and become an active part of our community of faith, growing together in the light of the living Word.",
       "cta": "Plan Your Visit",
-      "placeholderTag": "Official sanctuary photography pending"
+      "photoAlt": "Exterior facade of Iglesia Cristiana del Dios Vivo sanctuary in Somerset, New Jersey"
     },
     "welcome": {
       "eyebrow": "Welcome Home",
@@ -135,7 +135,7 @@
       "paragraph1": "Iglesia Cristiana del Dios Vivo has been a refuge of faith, restoration, and warmth for entire families across generations. Founded upon the unchanging principles of Holy Scripture, our deepest longing is to lead every person into a living, transforming relationship with God.",
       "paragraph2": "Through biblical study, intercessory prayer, and loving support, we cultivate a community rooted in Christ's love and ready to serve our neighbors at all times.",
       "cta": "Learn More",
-      "placeholderLabel": "Official congregation photography"
+      "photoAlt": "Congregation of Iglesia Cristiana del Dios Vivo gathered reading Scripture in the sanctuary"
     },
     "worship": {
       "eyebrow": "Schedules & Gatherings",
@@ -144,15 +144,18 @@
       "cards": [
         {
           "title": "Bible Studies",
-          "schedule": "Tuesdays · 7:30 PM"
+          "schedule": "Tuesdays · 7:30 PM",
+          "photoAlt": "Congregation worshipping and studying the Word in the sanctuary during Bible Studies"
         },
         {
           "title": "Worship Service",
-          "schedule": "Fridays · 7:30 PM"
+          "schedule": "Fridays · 7:30 PM",
+          "photoAlt": "Families and church members gathered for the Worship Service inside the sanctuary"
         },
         {
           "title": "Evangelistic Service",
-          "schedule": "Sundays · 10:30 AM"
+          "schedule": "Sundays · 10:30 AM",
+          "photoAlt": "Children and families sharing fellowship outside the church entrance"
         }
       ],
       "ticker": [
@@ -172,23 +175,27 @@
         {
           "id": "ninos",
           "title": "Children's Ministry",
-          "subtitle": "Building strong values with love and joy"
+          "subtitle": "Building strong values with love and joy",
+          "photoAlt": "Children joyfully participating in a Children's Ministry presentation inside the sanctuary"
         },
         {
           "id": "jovenes",
           "title": "Youth & Young Adults",
-          "subtitle": "A genuine faith for every season"
+          "subtitle": "A genuine faith for every season",
+          "photoAlt": "Youth and young adults gathered in prayer and worship in the sanctuary"
         },
         {
           "id": "misiones",
           "title": "Department of Missions",
-          "subtitle": "Carrying the Gospel to the nations"
+          "subtitle": "Carrying the Gospel to the nations",
+          "photoAlt": "Church volunteers sharing the Gospel and connecting with neighbors in the community"
         }
       ]
     },
     "verse": {
       "quote": "“Behold, how good and how pleasant it is for brethren to dwell together in unity!”",
-      "reference": "Psalm 133:1"
+      "reference": "Psalm 133:1",
+      "photoAlt": "Church community gathered in unity, worship, and warm fellowship"
     },
     "contactCta": {
       "eyebrow": "Community & Family",
@@ -198,7 +205,15 @@
       "secondaryCta": "Contact Us"
     },
     "gallery": {
-      "label": "Congregation gallery"
+      "label": "Congregation gallery",
+      "items": [
+        "Congregation worshipping with raised hands inside the sanctuary",
+        "Church members and families united in praise from the sanctuary pews",
+        "Children and families enjoying an outdoor fellowship activity at the church entrance",
+        "Church members gathered reading the Bible during the service",
+        "Missionary fellowship and unity in front of the house of prayer altar",
+        "Pastors and church members celebrating a special milestone together in community"
+      ]
     }
   },
   "aboutPage": {
