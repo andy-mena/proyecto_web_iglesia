@@ -1,11 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import type { Dictionary } from "@/lib/i18n";
+import type { Dictionary, Locale } from "@/lib/i18n";
 
 type ContactFormDict = Dictionary["contactPage"]["form"];
 
 interface ContactFormProps {
+  lang: Locale;
   dict: ContactFormDict;
 }
 
@@ -16,7 +18,7 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const inputBaseClasses =
   "mt-1.5 w-full rounded border border-border-subtle bg-bg-subtle/60 px-3.5 py-2.5 font-sans text-sm text-navy-deep placeholder:text-gray-400 transition-colors focus:border-crimson-primary focus:bg-white focus:outline-2 focus:outline-crimson-primary/20";
 
-export default function ContactForm({ dict }: ContactFormProps) {
+export default function ContactForm({ lang, dict }: ContactFormProps) {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
@@ -277,8 +279,15 @@ export default function ContactForm({ dict }: ContactFormProps) {
             {status === "submitting" ? dict.submitting : dict.submit}
           </button>
 
-          <p className="text-center font-sans text-xs text-gray-500">
-            {dict.privacyNote}
+          <p className="text-center font-sans text-xs leading-relaxed text-gray-500">
+            {dict.privacyNote}{" "}
+            <Link
+              href={`/${lang}/privacidad`}
+              className="font-semibold text-crimson-primary underline underline-offset-2 transition-colors hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+            >
+              {dict.privacyLinkLabel}
+            </Link>
+            .
           </p>
         </form>
       )}

@@ -214,13 +214,7 @@ export default function Footer({ lang, dict }: FooterProps) {
               {dict.footer.bottomLinks.contact}
             </Link>
             <Link
-              href={`/${lang}/soy-nuevo`}
-              className="transition-colors hover:text-white"
-            >
-              {dict.footer.bottomLinks.faq}
-            </Link>
-            <Link
-              href={`/${lang}/contacto`}
+              href={`/${lang}/privacidad`}
               className="transition-colors hover:text-white"
             >
               {dict.footer.bottomLinks.privacy}

@@ -50,7 +50,7 @@
     "bottomLinks": {
       "contact": "Contact",
       "faq": "FAQ",
-      "privacy": "Privacy"
+      "privacy": "Privacy Policy"
     }
   },
   "pages": {
@@ -78,6 +78,11 @@
       "eyebrow": "We Are With You",
       "title": "Contact & Prayer",
       "subtitle": "Do you have a prayer request or want to reach our pastoral team? Send us a message—it will be our privilege to connect with you."
+    },
+    "privacidad": {
+      "eyebrow": "Legal Information",
+      "title": "Privacy Policy",
+      "subtitle": "How we protect and handle the information you voluntarily share with our church community."
     }
   },
   "homePage": {
@@ -497,11 +502,12 @@
         ],
         "messageLabel": "Prayer Request or Message *",
         "messagePlaceholder": "Share your prayer request, question, or pastoral inquiry with confidence...",
-        "confidentialLabel": "I would like to keep my request under strict pastoral confidentiality (only the intercessory prayer team will have access)."
+        "confidentialLabel": "I would like to keep my request under strict pastoral confidentiality (only the pastoral and intercessory prayer team will have access)."
       },
       "submit": "Send Prayer Request",
       "submitting": "Sending request...",
-      "privacyNote": "Your information is safe. We will never share your details with third parties without your consent.",
+      "privacyNote": "Your information is used solely to respond to your request and is never sold or used for advertising purposes. By submitting, you agree to our",
+      "privacyLinkLabel": "Privacy Policy",
       "validation": {
         "required": "Please complete all required fields marked with *.",
         "invalidEmail": "Please enter a valid email address."
@@ -666,6 +672,34 @@
       "subtitle": "Our pastoral team will gladly guide you and help you take your first steps in ministry.",
       "cta": "I Want to Serve"
     }
+  },
+  "privacyPage": {
+    "eyebrow": "Transparency & Trust",
+    "title": "Privacy Policy",
+    "photoAlt": "Congregation and faith community at Iglesia Cristiana del Dios Vivo",
+    "lastUpdatedLabel": "Last updated:",
+    "lastUpdatedValue": "December 2026",
+    "informationalNote": "This website is solely informational, providing details about the services, ministries, and community life of Iglesia Cristiana del Dios Vivo.",
+    "sections": [
+      {
+        "title": "1. Information We Collect",
+        "body": "We only collect the information you voluntarily submit through the contact or prayer request form (name, optional phone number, email address, subject, and message). This website does not use user accounts or automatically store personal profiles."
+      },
+      {
+        "title": "2. How We Use Your Information",
+        "body": "The information you send is used exclusively to respond to your inquiry, help plan your visit, or pray for your request. We never sell, rent, or use your information for advertising or commercial purposes."
+      },
+      {
+        "title": "3. Third-Party Services",
+        "body": "This static website is hosted on Vercel and uses EmailJS solely to forward form submissions to our pastoral inbox. We do not maintain a custom database on this website to store your messages."
+      },
+      {
+        "title": "4. Contact & Data Deletion",
+        "body": "If you would like to request the correction or deletion of a message you previously submitted, please write to our official email address with your request:"
+      }
+    ],
+    "contactEmail": "oracion@diosvivo.org",
+    "backToContact": "Back to Contact & Prayer"
   },
   "notFound": {
     "eyebrow": "PAGE NOT FOUND",

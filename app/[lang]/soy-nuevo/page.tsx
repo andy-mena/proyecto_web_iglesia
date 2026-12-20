@@ -7,7 +7,7 @@ import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const NEW_HERE_IMAGES = {
-  hero: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80",
+  hero: "/images/ministro_cristiana.webp",
   welcomePhoto: "/images/footer_2.webp",
 } as const;
 

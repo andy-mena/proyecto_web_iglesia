@@ -13,6 +13,7 @@ const ROUTES = [
   },
   { path: "/ministerios", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/contacto", changeFrequency: "monthly" as const, priority: 0.9 },
+  { path: "/privacidad", changeFrequency: "yearly" as const, priority: 0.3 },
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

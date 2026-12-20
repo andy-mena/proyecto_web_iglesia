@@ -246,7 +246,7 @@ export default async function ContactoPage({
 
           {/* Columna Derecha: Formulario Interactivo */}
           <ScrollReveal delay={120} className="lg:col-span-7">
-            <ContactForm dict={form} />
+            <ContactForm lang={lang} dict={form} />
           </ScrollReveal>
         </div>
       </section>

@@ -50,7 +50,7 @@
     "bottomLinks": {
       "contact": "Contacto",
       "faq": "Preguntas Frecuentes",
-      "privacy": "Privacidad"
+      "privacy": "Política de Privacidad"
     }
   },
   "pages": {
@@ -78,6 +78,11 @@
       "eyebrow": "Estamos Contigo",
       "title": "Contacto y Oración",
       "subtitle": "¿Tienes una petición de oración o deseas comunicarte con nuestro equipo pastoral? Escríbenos, será un privilegio atenderte."
+    },
+    "privacidad": {
+      "eyebrow": "Información Legal",
+      "title": "Política de Privacidad",
+      "subtitle": "Cómo protegemos y tratamos la información que compartes voluntariamente con nuestra comunidad."
     }
   },
   "homePage": {
@@ -497,11 +502,12 @@
         ],
         "messageLabel": "Motivo de Oración o Mensaje *",
         "messagePlaceholder": "Escribe con toda confianza tu motivo de oración, inquietud o consulta pastoral...",
-        "confidentialLabel": "Deseo mantener mi petición bajo estricta confidencialidad pastoral (solo el equipo de oración intercesora tendrá acceso)."
+        "confidentialLabel": "Deseo mantener mi petición bajo estricta confidencialidad pastoral (solo el equipo pastoral y de intercesión tendrá acceso)."
       },
       "submit": "Enviar Petición de Oración",
       "submitting": "Enviando petición...",
-      "privacyNote": "Tu información está segura. Nunca compartiremos tus datos con terceros sin tu consentimiento.",
+      "privacyNote": "Tus datos se usan únicamente para atender tu petición y nunca se venden ni se usan con fines publicitarios. Al enviar, aceptas nuestra",
+      "privacyLinkLabel": "Política de Privacidad",
       "validation": {
         "required": "Por favor completa todos los campos obligatorios marcados con *.",
         "invalidEmail": "Por favor ingresa un correo electrónico válido."
@@ -666,6 +672,34 @@
       "subtitle": "Nuestro equipo pastoral estará encantado de orientarte y ayudarte a dar tus primeros pasos en el ministerio.",
       "cta": "Quiero Servir"
     }
+  },
+  "privacyPage": {
+    "eyebrow": "Transparencia y Confianza",
+    "title": "Política de Privacidad",
+    "photoAlt": "Congregación y comunidad de fe en la Iglesia Cristiana del Dios Vivo",
+    "lastUpdatedLabel": "Última actualización:",
+    "lastUpdatedValue": "Diciembre de 2026",
+    "informationalNote": "Este sitio web tiene un carácter exclusivamente informativo sobre la vida, horarios y ministerios de la Iglesia Cristiana del Dios Vivo.",
+    "sections": [
+      {
+        "title": "1. Qué datos se recopilan",
+        "body": "Únicamente recopilamos la información que proporcionas de forma voluntaria al completar el formulario de contacto o petición de oración (nombre, teléfono opcional, correo electrónico, motivo y mensaje). Este sitio no utiliza registros de usuarios ni recopila datos personales de forma automática mediante cuentas."
+      },
+      {
+        "title": "2. Uso de la información",
+        "body": "Los datos enviados se utilizan exclusivamente para responder a tu consulta, coordinar una visita o acompañar tu petición de oración. Nunca vendemos, alquilamos ni utilizamos tu información con fines publicitarios o comerciales."
+      },
+      {
+        "title": "3. Servicios de terceros",
+        "body": "Este sitio estático se encuentra alojado en Vercel y utiliza EmailJS únicamente para reenviar los mensajes del formulario al correo de atención pastoral. No contamos con una base de datos propia que almacene tus mensajes en el sitio."
+      },
+      {
+        "title": "4. Contacto y eliminación de datos",
+        "body": "Si deseas solicitar la corrección o eliminación de un mensaje que hayas enviado anteriormente, escríbenos a nuestro correo oficial indicando tu solicitud:"
+      }
+    ],
+    "contactEmail": "oracion@diosvivo.org",
+    "backToContact": "Volver a Contacto y Oración"
   },
   "notFound": {
     "eyebrow": "PÁGINA NO ENCONTRADA",
