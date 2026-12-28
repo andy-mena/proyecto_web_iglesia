@@ -23,7 +23,14 @@ interface ActiveGallery {
 const DEFAULT_MINISTRY_IMAGE = "/images/footer_3.webp";
 
 const MINISTRY_GALLERIES: Record<string, string[]> = {
-  misiones: ["/images/footer_5.webp"],
+  misiones: [
+    "/images/footer_5.webp",
+    "/images/ministries/mission/1.webp",
+    "/images/ministries/mission/2.webp",
+    "/images/ministries/mission/3.webp",
+    "/images/ministries/mission/4.webp",
+    "/images/ministries/mission/5.webp",
+  ],
   caballeros: ["/images/ministro_caballeros.webp"],
   damas: ["/images/damas.webp"],
   educacion: ["/images/ministro_cristiana.webp"],
