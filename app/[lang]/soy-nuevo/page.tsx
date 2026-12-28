@@ -46,8 +46,8 @@ export default async function SoyNuevoPage({
 
   return (
     <>
-      {/* Hero con el mismo tono oscuro uniforme que Home */}
-      <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[500px] md:pt-40 md:pb-24">
+      {/* Hero con el mismo tono oscuro uniforme y comportamiento responsivo que Home */}
+      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[520px] md:items-center md:pt-36 md:pb-20">
         <Image
           src={NEW_HERE_IMAGES.hero}
           alt={hero.photoAlt}
@@ -62,9 +62,9 @@ export default async function SoyNuevoPage({
           className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
-        <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
-            <div className="relative mx-auto mb-6 md:mx-0">
+        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
+          <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
+            <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
@@ -80,7 +80,7 @@ export default async function SoyNuevoPage({
               {hero.title}
             </h1>
 
-            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 sm:text-lg">
+            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 md:text-lg">
               {hero.subtitle}
             </p>
           </div>
@@ -125,6 +125,15 @@ export default async function SoyNuevoPage({
                   </div>
                 </ScrollReveal>
               ))}
+            </div>
+
+            <div className="mt-6 rounded-lg border border-border-subtle bg-bg-subtle p-4">
+              <p className="font-sans text-sm leading-relaxed text-gray-600">
+                <strong className="font-semibold text-navy-deep">
+                  {expect.noteLabel}
+                </strong>{" "}
+                {expect.noteText}
+              </p>
             </div>
 
             <div className="relative mt-8 aspect-video w-full overflow-hidden rounded-xl border border-border-subtle">

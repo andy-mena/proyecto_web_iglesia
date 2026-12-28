@@ -383,30 +383,32 @@
   "newHerePage": {
     "hero": {
       "title": "I'm New",
-      "subtitle": "We want your first visit to feel peaceful, warm, and encouraging. At Iglesia Cristiana del Dios Vivo there is a place prepared especially for you and your family.",
+      "subtitle": "At Iglesia Cristiana Del Dios Vivo there is a place prepared especially for you and your family. We pray that your first visit will be peaceful and warm—and above all, that you may have an encounter with your Creator and Savior.",
       "photoAlt": "Family and congregation gathered in worship"
     },
     "expect": {
       "eyebrow": "First Visit",
-      "title": "What to Expect at Our Service?",
+      "title": "What to Expect During Your First Visit?",
       "photoAlt": "Iglesia Cristiana del Dios Vivo congregation gathered in worship",
       "steps": [
         {
           "number": "1",
-          "title": "A Family-Friendly, No-Pressure Atmosphere",
-          "description": "Come as you are. There is no strict dress code—our welcome team will greet you with a smile and help you feel at home."
+          "title": "A spiritual atmosphere where your soul can find rest.",
+          "description": "We want this to be a safe space to disconnect from the noise and pressures of the week and reconnect with the peace that only God can give."
         },
         {
           "number": "2",
-          "title": "Worship and Word-Centered Teaching",
-          "description": "We share a sincere time of praise and worship followed by practical, clear biblical teaching for everyday life."
+          "title": "A genuine Christian community that welcomes you like family.",
+          "description": "No matter where you come from or what your story has been, here you will find real people, a warm greeting, and a place where you belong."
         },
         {
           "number": "3",
-          "title": "Safe & Joyful Kids Ministry",
-          "description": "We offer a caring, age-appropriate children's ministry where kids learn about God while you enjoy the service."
+          "title": "Worship and a message centered on the Word of God.",
+          "description": "Here you will enjoy a time of genuine worship followed by biblical preaching that is clear and relevant to your daily life."
         }
-      ]
+      ],
+      "noteLabel": "Note:",
+      "noteText": "We do not offer childcare during Sunday services."
     },
     "schedules": {
       "eyebrow": "Gathering Times",

@@ -383,30 +383,32 @@
   "newHerePage": {
     "hero": {
       "title": "Soy Nuevo",
-      "subtitle": "Queremos que tu primera visita sea tranquila, cálida y reconfortante. En la Iglesia Cristiana del Dios Vivo hay un lugar preparado especialmente para ti y tu familia.",
+      "subtitle": "En la Iglesia Cristiana Del Dios Vivo hay un lugar preparado especialmente para ti y para tu familia. Oramos para que tu primera visita sea tranquila y cálida. Sobre todo, para que puedas tener un encuentro con tu Creador y Salvador.",
       "photoAlt": "Familia y congregación reunida en adoración"
     },
     "expect": {
       "eyebrow": "Primera Visita",
-      "title": "¿Qué Esperar en Nuestro Culto?",
+      "title": "¿Qué esperar durante tu primera visita?",
       "photoAlt": "Congregación de la Iglesia Cristiana del Dios Vivo reunida en adoración",
       "steps": [
         {
           "number": "1",
-          "title": "Un Ambiente Familiar y Sin Presiones",
-          "description": "Ven tal como eres. No exigimos ningún código de vestimenta estricto; nuestro equipo te recibirá con una sonrisa y una cálida bienvenida."
+          "title": "Un ambiente espiritual donde tu alma encuentre descanso.",
+          "description": "Queremos que este sea un espacio seguro para desconectarte del ruido y las presiones de la semana, y reconectarte con la paz que solo Dios puede dar."
         },
         {
           "number": "2",
-          "title": "Alabanza y Mensaje Centrado en la Palabra",
-          "description": "Disfrutamos de un tiempo de adoración sincero seguido de una enseñanza bíblica práctica y comprensible para tu vida diaria."
+          "title": "Una comunidad Cristiana genuina que te recibe en familia.",
+          "description": "No importa de dónde vengas o cómo haya sido tu historia; aquí encontrarás personas reales, un saludo cálido y un lugar al que puedes pertenecer."
         },
         {
           "number": "3",
-          "title": "Cuidado y Clases para Niños",
-          "description": "Contamos con un ministerio infantil seguro y alegre donde los pequeños aprenden de Dios mientras tú disfrutas del servicio."
+          "title": "Adoración y mensaje centrados en la palabra de Dios.",
+          "description": "Aquí disfrutarás de un tiempo de adoración genuina seguido por una predicación bíblica, comprensible y relevante para tu vida diaria."
         }
-      ]
+      ],
+      "noteLabel": "Nota:",
+      "noteText": "No ofrecemos cuidado de niños durante los servicios dominicales."
     },
     "schedules": {
       "eyebrow": "Puntos de Encuentro",
