@@ -90,41 +90,45 @@
       "churchPrefix": "IGLESIA",
       "churchName": "CRISTIANA",
       "churchSuffix": "DEL DIOS VIVO",
-      "motto": "Un lugar de fe, comunión y esperanza en Cristo.",
-      "description": "Te invitamos a alabar con nosotros y ser parte activa de nuestra comunidad de fe, creciendo juntos bajo la luz de la Palabra viva.",
+      "motto": "Un lugar de fe, comunión y esperanza en Jesús.",
+      "description": "Te invitamos a unirte a nosotros para alabar al Señor, compartir en comunidad y crecer juntos en la fe, guiados por la luz de su Palabra viva.",
       "cta": "Planifica tu visita",
       "photoAlt": "Fachada del templo de la Iglesia Cristiana del Dios Vivo en Somerset, Nueva Jersey"
     },
     "welcome": {
       "eyebrow": "Bienvenidos a Casa",
-      "title": "¡Bienvenidos a la casa del Señor, la Iglesia Cristiana del Dios Vivo!",
-      "intro": "Nosotros, la familia del Dios Vivo, sabemos lo importante que es proteger, edificar y ver florecer a tu familia en estos tiempos tan difíciles. Por eso, más que un sitio web o un edificio, aquí encontrarás un verdadero hogar espiritual: un lugar seguro para ti y cada miembro de tu hogar, donde desde los más pequeños hasta los abuelos pueden crecer en la fe, sanar su corazón y descubrir el propósito que Dios diseñó para su vida. En un mundo lleno de prisa e incertidumbre, Dios ofrece un refugio firme, una comunidad de fe y una familia lista para caminar a tu lado en cada etapa de tu trayectoria.",
+      "title": "¡Bienvenidos! La Iglesia Cristiana del Dios Vivo te da la más cordial bienvenida a la casa del Señor.",
+      "intro": [
+        "Nosotros la familia de la Iglesia Cristiana del Dios Vivo, como comunidad cristiana, reconocemos la importancia de pertenecer a una congregación donde se enseñe fielmente la Palabra de Dios, se fomente el crecimiento espiritual y se cultive un ambiente de amor, unidad y fraternidad. Esta necesidad cobra aún más importancia en medio de los tiempos difíciles e inciertos que vivimos. Más que un sitio web, un edificio o un lugar de reunión, somos una familia de fe en la que Jesucristo es el centro y la piedra angular de todo lo que somos y hacemos. Creemos que su amor y su salvación están al alcance de todos, sin importar el pasado ni las circunstancias de cada persona. En Él encontramos perdón, restauración, esperanza y una nueva vida.",
+        "Deseamos que cada persona, desde los niños hasta los más ancianos, encuentre aquí un lugar donde pueda conocer a Jesús, fortalecer su relación con Dios, crecer en la fe y descubrir el propósito que Él tiene para su vida.",
+        "En medio de un mundo apresurado, cambiante e incierto, Jesucristo sigue siendo nuestro refugio seguro y nuestra esperanza eterna. Como comunidad de fe, queremos caminar contigo, acompañarte en cada etapa de tu vida y compartir juntos las bendiciones de una vida fundamentada en su Palabra."
+      ],
       "listTitle": "Aquí encontrarás:",
       "highlights": [
         {
-          "id": "singles",
-          "title": "Si eres soltero/a",
-          "description": "Encontrarás una familia que te apoyará para que Dios te bendiga con un/a esposo/a y puedas procrear una linda familia de acuerdo al diseño de Dios."
-        },
-        {
-          "id": "children",
-          "title": "Un lugar para tus hijos",
-          "description": "Ministerios diseñados con amor para formar valores firmes, carácter cristiano y amistades sanas desde la infancia."
-        },
-        {
-          "id": "marriages",
-          "title": "Espacio de renovación para matrimonios",
-          "description": "Consejería pastoral, eventos y enseñanzas bíblicas prácticas para fortalecer el amor, la comunicación y la paz en tu hogar. Dedicamos un mes completo a la familia para fortalecer la institución más importante de nuestra sociedad: «la familia»."
+          "id": "hope",
+          "title": "Una predicación o enseñanza fundamentada en la Palabra de Dios",
+          "description": "Ofrecemos servicios y estudios bíblicos para todas las edades, fundamentados en la Palabra de Dios, que nos ayudan a fortalecer nuestra fe y renovar nuestras fuerzas semana tras semana."
         },
         {
           "id": "community",
           "title": "Una comunidad que abraza",
-          "description": "No estás solo; aquí formamos una familia que disfruta de la conexión y cooperación, comprometidos a apoyarnos unos a otros para disfrutar juntos las bendiciones de nuestro Dios."
+          "description": "«¡No estás solo! Aquí somos una familia de fe, unida por el amor de Dios, donde cultivamos la comunión, nos apoyamos mutuamente y compartimos con gozo las bendiciones de nuestro Padre Celestial»."
         },
         {
-          "id": "hope",
-          "title": "Mensajes de esperanza y fe",
-          "description": "Cultos dinámicos y transparentes direccionados hacia las diferentes edades, pero lo más importante, centrados en la Palabra de Dios para renovar tus fuerzas semana a semana."
+          "id": "children",
+          "title": "Un lugar para tus hijos",
+          "description": "Ministerios organizados con amor y propósito, fundamentados en la Palabra de Dios, para formar un carácter cristiano, fortalecer los valores bíblicos y cultivar un ambiente de amor y fraternidad."
+        },
+        {
+          "id": "marriages",
+          "title": "Fortaleciendo matrimonios y familias",
+          "description": "Creemos en la importancia de construir matrimonios sólidos y familias unidas. Por eso, ofrecemos consejería pastoral, eventos y enseñanzas bíblicas prácticas que fomentan el amor, la comunicación y la paz en el hogar. Cada año dedicamos un mes especial a la familia, creando oportunidades para fortalecer los vínculos familiares y crecer juntos bajo los principios de la Palabra de Dios."
+        },
+        {
+          "id": "singles",
+          "title": "Un lugar para ti, si eres soltero o soltera",
+          "description": "Queremos acompañarte en esta etapa de tu vida, fortaleciendo tu fe y animándote a confiar en los planes de Dios para encontrar a esa persona especial con quien construir un matrimonio sólido y formar una familia fundamentada en los principios bíblicos."
         }
       ],
       "closingInvitation": "No importa lo que estés enfrentando hoy, no importa el estado de tu fe: hay esperanza y victoria en Jesús para ti y los tuyos. Te invitamos con los brazos abiertos a acompañarnos este domingo en nuestro templo en el 870 Hamilton St., Somerset, NJ.",

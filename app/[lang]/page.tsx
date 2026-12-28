@@ -56,7 +56,7 @@ export default async function HomePage({
   return (
     <>
       {/* 1. Hero Full-Bleed alineado al contenedor principal */}
-      <section className="relative flex min-h-[460px] items-center overflow-hidden bg-navy-deep pt-28 pb-16 text-white md:min-h-[520px] md:pt-36 md:pb-20">
+      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[520px] md:items-center md:pt-36 md:pb-20">
         <Image
           src={HOME_IMAGES.hero}
           alt={hero.photoAlt}
@@ -71,11 +71,11 @@ export default async function HomePage({
           className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
-        <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
+        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
+          <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
             <h1 className="sr-only">{dict.nav.churchName}</h1>
 
-            <div className="relative mx-auto inline-block md:mx-0">
+            <div className="relative mx-auto hidden md:mx-0 md:inline-block">
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}

@@ -90,41 +90,45 @@
       "churchPrefix": "IGLESIA",
       "churchName": "CRISTIANA",
       "churchSuffix": "DEL DIOS VIVO",
-      "motto": "A place of faith, fellowship, and hope in Christ.",
-      "description": "We invite you to worship with us and become an active part of our community of faith, growing together in the light of the living Word.",
+      "motto": "A place of faith, fellowship, and hope in Jesus.",
+      "description": "We invite you to join us in praising the Lord, sharing in community, and growing together in faith, guided by the light of His living Word.",
       "cta": "Plan Your Visit",
       "photoAlt": "Exterior facade of Iglesia Cristiana del Dios Vivo sanctuary in Somerset, New Jersey"
     },
     "welcome": {
       "eyebrow": "Welcome Home",
-      "title": "Welcome to the House of the Lord, Iglesia Cristiana del Dios Vivo!",
-      "intro": "We, the family of the Living God, know how important it is to protect, build up, and see your family flourish in these challenging times. That is why, more than a website or a building, here you will find a true spiritual home: a safe place for you and every member of your household, where everyone from the youngest children to grandparents can grow in faith, find healing for their hearts, and discover the purpose God designed for their lives. In a world full of hurry and uncertainty, God offers a firm refuge, a community of faith, and a family ready to walk beside you in every stage of your journey.",
+      "title": "Welcome! Iglesia Cristiana del Dios Vivo extends its warmest welcome to the house of the Lord.",
+      "intro": [
+        "We, the family of Iglesia Cristiana del Dios Vivo, as a Christian community, recognize the importance of belonging to a congregation where the Word of God is faithfully taught, spiritual growth is nurtured, and an atmosphere of love, unity, and fellowship is cultivated. This need becomes even more vital in the midst of the difficult and uncertain times we live in. More than a website, a building, or a meeting place, we are a family of faith in which Jesus Christ is the center and cornerstone of everything we are and do. We believe that His love and salvation are within reach of everyone, regardless of each person's past or circumstances. In Him we find forgiveness, restoration, hope, and a new life.",
+        "We desire that every person, from children to the elderly, finds here a place where they can know Jesus, strengthen their relationship with God, grow in faith, and discover the purpose He has for their life.",
+        "In the midst of a hurried, changing, and uncertain world, Jesus Christ remains our safe refuge and our eternal hope. As a community of faith, we want to walk with you, accompany you in every stage of your life, and share together the blessings of a life grounded in His Word."
+      ],
       "listTitle": "Here you will find:",
       "highlights": [
         {
-          "id": "singles",
-          "title": "If You Are Single",
-          "description": "You will find a family that will support you so that God may bless you with a spouse and you can build a beautiful family according to God's design."
-        },
-        {
-          "id": "children",
-          "title": "A Place for Your Children",
-          "description": "Ministries designed with love to instill strong values, Christian character, and healthy friendships from early childhood."
-        },
-        {
-          "id": "marriages",
-          "title": "A Space of Renewal for Marriages",
-          "description": "Pastoral counseling, events, and practical biblical teachings to strengthen love, communication, and peace in your home. We dedicate an entire month to the family to strengthen the most important institution in our society: “the family.”"
+          "id": "hope",
+          "title": "Preaching and teaching grounded in the Word of God",
+          "description": "We offer services and Bible studies for all ages, grounded in the Word of God, that help us strengthen our faith and renew our strength week after week."
         },
         {
           "id": "community",
-          "title": "A Community That Embraces You",
-          "description": "You are not alone; here we form a family that enjoys connection and cooperation, committed to supporting one another so we may enjoy the blessings of our God together."
+          "title": "A community that embraces you",
+          "description": "“You are not alone! Here we are a family of faith, united by God's love, where we cultivate fellowship, support one another, and joyfully share the blessings of our Heavenly Father.”"
         },
         {
-          "id": "hope",
-          "title": "Messages of Hope and Faith",
-          "description": "Dynamic and transparent services tailored to different age groups, and most importantly, centered on the Word of God to renew your strength week after week."
+          "id": "children",
+          "title": "A place for your children",
+          "description": "Ministries organized with love and purpose, grounded in the Word of God, to build Christian character, strengthen biblical values, and cultivate an atmosphere of love and fellowship."
+        },
+        {
+          "id": "marriages",
+          "title": "Strengthening marriages and families",
+          "description": "We believe in the importance of building strong marriages and united families. That is why we offer pastoral counseling, events, and practical biblical teachings that foster love, communication, and peace in the home. Every year we dedicate a special month to the family, creating opportunities to strengthen family bonds and grow together under the principles of the Word of God."
+        },
+        {
+          "id": "singles",
+          "title": "A place for you, if you are single",
+          "description": "We want to walk alongside you in this season of your life, strengthening your faith and encouraging you to trust in God's plans to find that special person with whom to build a strong marriage and form a family grounded in biblical principles."
         }
       ],
       "closingInvitation": "No matter what you are facing today, and no matter the state of your faith: there is hope and victory in Jesus for you and your loved ones. We invite you with open arms to join us this Sunday at our sanctuary at 870 Hamilton St., Somerset, NJ.",

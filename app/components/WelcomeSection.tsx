@@ -85,9 +85,11 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
             {welcome.title}
           </h2>
           <div className="mx-auto mt-5 h-0.5 w-14 bg-crimson-primary" />
-          <p className="mx-auto mt-6 max-w-3xl font-sans text-base leading-relaxed text-gray-600 md:text-lg">
-            {welcome.intro}
-          </p>
+          <div className="mx-auto mt-6 max-w-3xl space-y-4 font-sans text-base leading-relaxed text-gray-600 md:text-lg">
+            {welcome.intro.map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
+          </div>
         </ScrollReveal>
 
         {/* Lista de 5 Puntos Destacados */}
@@ -98,7 +100,7 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
             </h3>
           </ScrollReveal>
 
-          <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-6">
+          <div className="mt-8 grid grid-cols-1 items-stretch gap-5 md:grid-cols-2 lg:grid-cols-6">
             {welcome.highlights.map((item, index) => {
               const spanClass =
                 index < 3
@@ -113,7 +115,7 @@ export default function WelcomeSection({ welcome }: { welcome: WelcomeData }) {
                   delay={index * 100}
                   className={`flex ${spanClass}`}
                 >
-                  <article className="flex w-full flex-col rounded-lg border border-border-subtle bg-bg-canvas p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]">
+                  <article className="flex h-full w-full flex-col rounded-lg border border-border-subtle bg-bg-canvas p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]">
                     <div className="flex items-start gap-4">
                       <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded bg-crimson-primary/10 text-crimson-primary">
                         <HighlightIcon id={item.id} />
