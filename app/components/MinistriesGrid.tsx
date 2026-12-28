@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import MinistryGalleryModal from "@/app/components/MinistryGalleryModal";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import type { Dictionary, Locale } from "@/lib/i18n";
 
@@ -13,21 +14,40 @@ interface MinistriesGridProps {
   dict: MinistriesCatalogDict;
 }
 
+interface ActiveGallery {
+  title: string;
+  altText: string;
+  images: string[];
+}
+
 const DEFAULT_MINISTRY_IMAGE = "/images/footer_3.webp";
 
-const MINISTRY_IMAGES: Record<string, string> = {
-  misiones: "/images/footer_5.webp",
-  caballeros: "/images/ministro_caballeros.webp",
-  damas: "/images/ministro_damas.webp",
-  educacion: "/images/ministro_cristiana.webp",
-  evangelismo: "/images/minstro_evangelismo.webp",
-  jovenes: "/images/ministro_jovenes.webp",
-  prisiones: "/images/ministro_prisiones.webp",
-  ninos: "/images/ministro_kids.webp",
+const MINISTRY_GALLERIES: Record<string, string[]> = {
+  misiones: ["/images/footer_5.webp"],
+  caballeros: ["/images/ministro_caballeros.webp"],
+  damas: ["/images/damas.webp"],
+  educacion: ["/images/ministro_cristiana.webp"],
+  evangelismo: ["/images/evangelismo.webp"],
+  jovenes: [
+    "/images/ministro_jovenes.webp",
+    "/images/ministries/youth/1.webp",
+    "/images/ministries/youth/2.webp",
+
+
+  ],
+  prisiones: ["/images/prisiones.webp"],
+  ninos: [
+    "/images/ministro_kids.webp",
+    "/images/ministries/children/2.webp",
+    "/images/ministries/children/3.webp",
+  ],
 };
 
 export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
   const [activeCategory, setActiveCategory] = useState<string>("all");
+  const [activeGallery, setActiveGallery] = useState<ActiveGallery | null>(
+    null,
+  );
 
   const filteredItems =
     activeCategory === "all"
@@ -80,69 +100,138 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
 
         {/* Cuadrícula de Ministerios */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
-          {filteredItems.map((item, index) => (
-            <ScrollReveal
-              key={item.id}
-              delay={(index % 3) * 100}
-              className="flex"
-            >
-              <article className="group flex w-full flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-navy-deep">
-                  <Image
-                    src={MINISTRY_IMAGES[item.id] ?? DEFAULT_MINISTRY_IMAGE}
-                    alt={item.photoAlt}
-                    fill
-                    loading="lazy"
-                    decoding="async"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
+          {filteredItems.map((item, index) => {
+            const galleryImages = MINISTRY_GALLERIES[item.id] ?? [];
+            const mainImage = galleryImages[0] ?? DEFAULT_MINISTRY_IMAGE;
+            const hasGallery = galleryImages.length > 0;
 
-                <div className="flex flex-1 flex-col p-6">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span
-                      className={`inline-block rounded px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] ${
-                        item.entityType === "department"
-                          ? "bg-navy-deep text-gold-warm"
-                          : "bg-crimson-primary/10 text-crimson-primary"
-                      }`}
+            const openGallery = () => {
+              if (!hasGallery) return;
+              setActiveGallery({
+                title: item.title,
+                altText: item.photoAlt,
+                images: galleryImages,
+              });
+            };
+
+            return (
+              <ScrollReveal
+                key={item.id}
+                delay={(index % 3) * 100}
+                className="flex"
+              >
+                <article className="group flex w-full flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
+                  {hasGallery ? (
+                    <button
+                      type="button"
+                      onClick={openGallery}
+                      aria-label={`${dict.galleryModal.openImageLabel}: ${item.title}`}
+                      className="relative block aspect-[16/10] w-full cursor-pointer overflow-hidden bg-navy-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
                     >
-                      {item.typeLabel}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
-                    {item.title}
-                  </h3>
-
-                  {item.subtitle && (
-                    <p className="mt-1.5 font-heading text-sm italic font-semibold leading-snug text-gold-hover">
-                      {item.subtitle}
-                    </p>
+                      <Image
+                        src={mainImage}
+                        alt={item.photoAlt}
+                        fill
+                        loading="lazy"
+                        decoding="async"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </button>
+                  ) : (
+                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-navy-deep">
+                      <Image
+                        src={mainImage}
+                        alt={item.photoAlt}
+                        fill
+                        loading="lazy"
+                        decoding="async"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
                   )}
 
-                  <div className="mt-3 flex-1 space-y-3 font-sans text-sm leading-relaxed text-gray-600">
-                    {item.description.map((paragraph, pIndex) => (
-                      <p key={pIndex}>{paragraph}</p>
-                    ))}
-                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span
+                        className={`inline-block rounded px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] ${
+                          item.entityType === "department"
+                            ? "bg-navy-deep text-gold-warm"
+                            : "bg-crimson-primary/10 text-crimson-primary"
+                        }`}
+                      >
+                        {item.typeLabel}
+                      </span>
+                    </div>
 
-                  <div className="mt-6 border-t border-border-subtle pt-4">
-                    <Link
-                      href={`/${lang}/contacto`}
-                      className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors duration-300 hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
-                    >
-                      <span>{dict.joinCta}</span>
-                      <span aria-hidden="true">→</span>
-                    </Link>
+                    <h3 className="mt-3 font-heading text-xl font-bold text-navy-deep">
+                      {item.title}
+                    </h3>
+
+                    {item.subtitle && (
+                      <p className="mt-1.5 font-heading text-sm italic font-semibold leading-snug text-gold-hover">
+                        {item.subtitle}
+                      </p>
+                    )}
+
+                    <div className="mt-3 flex-1 space-y-3 font-sans text-sm leading-relaxed text-gray-600">
+                      {item.description.map((paragraph, pIndex) => (
+                        <p key={pIndex}>{paragraph}</p>
+                      ))}
+                    </div>
+
+                    <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border-subtle pt-4">
+                      <Link
+                        href={`/${lang}/contacto`}
+                        className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors duration-300 hover:text-crimson-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                      >
+                        <span>{dict.joinCta}</span>
+                        <span aria-hidden="true">→</span>
+                      </Link>
+
+                      {hasGallery && (
+                        <button
+                          type="button"
+                          onClick={openGallery}
+                          className="inline-flex cursor-pointer items-center gap-1.5 rounded border border-border-subtle bg-bg-subtle px-3 py-1.5 font-heading text-xs font-bold uppercase tracking-[0.06em] text-navy-deep transition-colors hover:border-navy-deep hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
+                        >
+                          <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth={1.8}
+                            className="h-3.5 w-3.5 text-gold-hover"
+                          >
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <circle cx="8.5" cy="10.5" r="1.5" />
+                            <path
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              d="M21 16l-5-5-4 4-2-2-7 6"
+                            />
+                          </svg>
+                          <span>{dict.viewGalleryCta}</span>
+                        </button>
+                      )}
+                    </div>
                   </div>
-                </div>
-              </article>
-            </ScrollReveal>
-          ))}
+                </article>
+              </ScrollReveal>
+            );
+          })}
         </div>
       </div>
+
+      <MinistryGalleryModal
+        isOpen={activeGallery !== null}
+        onClose={() => setActiveGallery(null)}
+        images={activeGallery?.images ?? []}
+        title={activeGallery?.title ?? ""}
+        altText={activeGallery?.altText ?? ""}
+        labels={dict.galleryModal}
+      />
     </section>
   );
 }

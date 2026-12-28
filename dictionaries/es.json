@@ -194,10 +194,10 @@
           "photoAlt": "Jóvenes y adultos jóvenes reunidos en oración y adoración en el santuario"
         },
         {
-          "id": "misiones",
-          "title": "Departamento de Misiones",
-          "subtitle": "Llevando el Evangelio a las naciones",
-          "photoAlt": "Voluntarios de la iglesia compartiendo el Evangelio y conversando con vecinos en la comunidad"
+          "id": "damas",
+          "title": "Ministerio de Damas",
+          "subtitle": "Mujeres que aman a Cristo, sus familias y transforman su entorno",
+          "photoAlt": "Integrantes del Ministerio de Damas reunidas en oración, comunión y estudio bíblico"
         }
       ]
     },
@@ -552,6 +552,13 @@
         { "id": "service", "label": "Servicio y Alcance" }
       ],
       "joinCta": "Participar en esta área",
+      "viewGalleryCta": "Ver galería",
+      "galleryModal": {
+        "closeLabel": "Cerrar galería",
+        "previousLabel": "Foto anterior",
+        "nextLabel": "Foto siguiente",
+        "openImageLabel": "Abrir galería de fotos"
+      },
       "items": [
         {
           "id": "misiones",

@@ -19,7 +19,7 @@ const HOME_IMAGES = {
   ministries: [
     "/images/ministro_kids.webp",
     "/images/ministro_jovenes.webp",
-    "/images/minstro_evangelismo.webp",
+    "/images/damas.webp",
   ],
   verseBanner:
     "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1920&q=80",

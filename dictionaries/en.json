@@ -194,10 +194,10 @@
           "photoAlt": "Youth and young adults gathered in prayer and worship in the sanctuary"
         },
         {
-          "id": "misiones",
-          "title": "Department of Missions",
-          "subtitle": "Carrying the Gospel to the nations",
-          "photoAlt": "Church volunteers sharing the Gospel and connecting with neighbors in the community"
+          "id": "damas",
+          "title": "Women's Ministry",
+          "subtitle": "Women Who Love Christ, Their Families, and Transform Their Surroundings",
+          "photoAlt": "Women's Ministry members gathered in prayer, fellowship, and Bible study"
         }
       ]
     },
@@ -552,6 +552,13 @@
         { "id": "service", "label": "Service & Outreach" }
       ],
       "joinCta": "Get involved in this area",
+      "viewGalleryCta": "View gallery",
+      "galleryModal": {
+        "closeLabel": "Close gallery",
+        "previousLabel": "Previous photo",
+        "nextLabel": "Next photo",
+        "openImageLabel": "Open photo gallery"
+      },
       "items": [
         {
           "id": "misiones",
