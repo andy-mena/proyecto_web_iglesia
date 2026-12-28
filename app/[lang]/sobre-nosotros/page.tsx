@@ -6,16 +6,11 @@ import ScrollReveal from "@/app/components/ScrollReveal";
 import ValuesAccordion from "@/app/components/ValuesAccordion";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
-const UNSPLASH_ABOUT = {
+const ABOUT_IMAGES = {
   hero: "/images/footer_1.webp",
-  beliefPhoto: "/images/footer_2.webp",
-  historyPhoto: "/images/contact.webp",
-  leaders: [
-    "https://images.unsplash.com/photo-1759127481171-30a27de310ad?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1586751423846-9c3cdd03f6c3?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1766386795034-da17ad2781d9?auto=format&fit=crop&w=640&q=75",
-    "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=75",
-  ],
+  beliefLogo: "/logo.png",
+  historyPhoto: "/images/about.webp",
+  teams: ["/images/equipo_1.webp", "/images/equipo_2.webp"],
 } as const;
 
 export async function generateMetadata({
@@ -53,10 +48,10 @@ export default async function SobreNosotrosPage({
 
   return (
     <>
-      {/* Hero con el mismo tono oscuro uniforme que Home y Soy Nuevo */}
-      <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[500px] md:pt-40 md:pb-24">
+      {/* Hero con el mismo tono oscuro uniforme y comportamiento responsivo que Home y Soy Nuevo */}
+      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[520px] md:items-center md:pt-36 md:pb-20">
         <Image
-          src={UNSPLASH_ABOUT.hero}
+          src={ABOUT_IMAGES.hero}
           alt={hero.photoAlt}
           fill
           sizes="100vw"
@@ -69,9 +64,9 @@ export default async function SobreNosotrosPage({
           className="pointer-events-none absolute inset-0 bg-black/65"
         />
 
-        <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
-            <div className="relative mx-auto mb-6 md:mx-0">
+        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
+          <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
+            <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
               <Image
                 src="/logo.png"
                 alt={dict.nav.churchName}
@@ -87,7 +82,7 @@ export default async function SobreNosotrosPage({
               {hero.title}
             </h1>
 
-            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 sm:text-lg">
+            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 md:text-lg">
               {hero.subtitle}
             </p>
           </div>
@@ -96,8 +91,8 @@ export default async function SobreNosotrosPage({
 
       {/* Sección 1: Creemos que seguir a Jesús hace que la vida sea infinitamente mejor */}
       <section className="bg-bg-canvas py-16 md:py-24">
-        <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-start gap-12 px-4 md:grid-cols-12 md:px-8">
-          <div className="md:col-span-7">
+        <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-12 px-4 md:grid-cols-12 md:px-8">
+          <div className="text-center md:col-span-7 md:text-left">
             <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
               {belief.eyebrow}
             </p>
@@ -149,28 +144,26 @@ export default async function SobreNosotrosPage({
             </div>
           </div>
 
-          <div className="md:col-span-5">
-            <div className="relative pb-10 md:pb-12">
-              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
-                <Image
-                  src={UNSPLASH_ABOUT.beliefPhoto}
-                  alt={belief.photoAlt}
-                  fill
-                  loading="lazy"
-                  decoding="async"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 42vw"
-                  className="object-cover object-center w-full h-full"
-                />
-              </div>
+          <div className="flex flex-col items-center justify-center gap-6 md:col-span-5">
+            <div className="w-full max-w-sm">
+              <Image
+                src={ABOUT_IMAGES.beliefLogo}
+                alt={dict.nav.churchName}
+                width={380}
+                height={155}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full object-contain"
+              />
+            </div>
 
-              <div className="relative mx-4 -mt-16 rounded-lg bg-navy-deep p-5 text-white shadow-xl md:mr-8 md:-ml-6">
-                <p className="font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-gold-warm">
-                  {belief.verseOverlay.reference}
-                </p>
-                <p className="mt-1.5 font-sans text-xs leading-relaxed text-gray-200 md:text-sm">
-                  {belief.verseOverlay.quote}
-                </p>
-              </div>
+            <div className="w-full max-w-sm rounded-lg bg-navy-deep p-5 text-center text-white shadow-xl md:text-left">
+              <p className="font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-gold-warm">
+                {belief.verseOverlay.reference}
+              </p>
+              <p className="mt-1.5 font-sans text-xs leading-relaxed text-gray-200 md:text-sm">
+                {belief.verseOverlay.quote}
+              </p>
             </div>
           </div>
         </div>
@@ -179,14 +172,14 @@ export default async function SobreNosotrosPage({
       {/* Sección 2: Nuestra Historia — Nuestros Humildes Comienzos (Timeline) */}
       <section className="bg-bg-subtle py-16 md:py-24">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl text-center md:text-left">
             <span className="inline-block rounded bg-crimson-primary/10 px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.1em] text-crimson-primary">
               {history.eyebrow}
             </span>
             <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-navy-deep md:text-[40px] md:leading-[48px]">
               {history.title}
             </h2>
-            <div className="mt-4 h-0.5 w-12 bg-crimson-primary" />
+            <div className="mx-auto mt-4 h-0.5 w-12 bg-crimson-primary md:mx-0" />
             <p className="mt-5 font-sans text-base leading-relaxed text-gray-600 md:text-lg">
               {history.intro}
             </p>
@@ -203,7 +196,7 @@ export default async function SobreNosotrosPage({
                       className="absolute -left-[33px] top-6 h-4 w-4 rounded bg-crimson-primary ring-4 ring-bg-subtle sm:-left-[41px]"
                     />
                     <ScrollReveal delay={index * 100}>
-                      <article className="rounded-lg border border-border-subtle bg-bg-canvas p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]">
+                      <article className="rounded-lg border border-border-subtle bg-bg-canvas p-6 text-center shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)] md:text-left">
                         <span className="inline-block rounded border border-gold-warm/30 bg-[#FEF9EE] px-2.5 py-1 font-heading text-[11px] font-bold uppercase tracking-[0.08em] text-gold-hover">
                           {milestone.period}
                         </span>
@@ -224,7 +217,7 @@ export default async function SobreNosotrosPage({
             <div className="space-y-6 lg:sticky lg:top-28 lg:col-span-5">
               <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border-subtle shadow-[0_4px_12px_rgba(0,0,0,0.06)]">
                 <Image
-                  src={UNSPLASH_ABOUT.historyPhoto}
+                  src={ABOUT_IMAGES.historyPhoto}
                   alt={history.photoAlt}
                   fill
                   loading="lazy"
@@ -236,12 +229,12 @@ export default async function SobreNosotrosPage({
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-deep/85 via-transparent to-transparent"
                 />
-                <p className="absolute right-4 bottom-3 left-4 font-heading text-sm font-bold text-white">
+                <p className="absolute right-4 bottom-3 left-4 text-center font-heading text-sm font-bold text-white md:text-left">
                   {history.photoCaption}
                 </p>
               </div>
 
-              <div className="rounded-xl bg-navy-deep p-6 text-white shadow-[0_4px_12px_rgba(0,0,0,0.08)] sm:p-8">
+              <div className="rounded-xl bg-navy-deep p-6 text-center text-white shadow-[0_4px_12px_rgba(0,0,0,0.08)] sm:p-8 md:text-left">
                 <p className="font-heading text-[11px] font-bold uppercase tracking-[0.12em] text-gold-warm">
                   {history.closingLabel}
                 </p>
@@ -273,7 +266,7 @@ export default async function SobreNosotrosPage({
         </div>
       </section>
 
-      {/* Sección 4: Nuestro Equipo Pastoral y Liderazgo */}
+      {/* Sección 4: Nuestra Junta de Oficiales */}
       <section className="bg-bg-subtle py-16 md:py-24">
         <div className="mx-auto max-w-[1280px] px-4 md:px-8">
           <div className="mx-auto max-w-2xl text-center">
@@ -288,26 +281,21 @@ export default async function SobreNosotrosPage({
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
             {leadership.members.map((member, index) => (
               <article
                 key={member.name}
                 className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]"
               >
-                <div className="relative aspect-[3/4] w-full overflow-hidden bg-navy-deep">
-                  {/* // TODO: Reemplazar con fotografía oficial del cliente */}
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy-deep">
                   <Image
-                    src={
-                      UNSPLASH_ABOUT.leaders[
-                      index % UNSPLASH_ABOUT.leaders.length
-                      ]
-                    }
+                    src={ABOUT_IMAGES.teams[index % ABOUT_IMAGES.teams.length]}
                     alt={member.name}
                     fill
                     loading="lazy"
                     decoding="async"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover object-center"
                   />
                   <div
                     aria-hidden="true"
@@ -318,14 +306,16 @@ export default async function SobreNosotrosPage({
                   </span>
                 </div>
 
-                <div className="flex flex-1 flex-col p-5">
-                  <h3 className="font-heading text-lg font-bold text-navy-deep">
-                    {member.name}
-                  </h3>
-                  <p className="mt-2 flex-1 font-sans text-sm leading-relaxed text-gray-600">
-                    {member.bio}
-                  </p>
-                  <div className="mt-4 border-t border-border-subtle pt-3">
+                <div className="flex flex-1 flex-col items-center justify-between p-6 text-center md:items-start md:text-left">
+                  <div>
+                    <h3 className="font-heading text-xl font-bold text-navy-deep">
+                      {member.name}
+                    </h3>
+                    <p className="mt-1 font-heading text-xs font-semibold uppercase tracking-[0.08em] text-gold-hover">
+                      {member.role}
+                    </p>
+                  </div>
+                  <div className="mt-5 w-full border-t border-border-subtle pt-4">
                     <Link
                       href={`/${lang}/contacto`}
                       className="inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors hover:text-crimson-hover"

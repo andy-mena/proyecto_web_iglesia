@@ -238,7 +238,7 @@
       "quoteBox": {
         "label": "A principle of grace",
         "quote": "“We firmly believe God wants something FOR YOU, not to demand something FROM YOU.”",
-        "description": "We focus on nourishing your spirit, healing wounds, and guiding your steps through Scripture—free from legalism and filled with the power of the Holy Spirit."
+        "description": "We focus on nourishing your spirit, healing wounds, and guiding your steps through Scripture—free from bondage and filled with the power of the Holy Spirit."
       },
       "cards": [
         {
@@ -352,30 +352,18 @@
       ]
     },
     "leadership": {
-      "eyebrow": "Pastoral heart · Selfless service",
-      "title": "Our Pastoral & Leadership Team",
-      "subtitle": "Leaders consecrated to shepherd, equip, and serve the congregation with dedication and integrity of heart.",
+      "eyebrow": "Leadership & service · Commitment to the congregation",
+      "title": "Our Board of Officers",
+      "subtitle": "Men and women consecrated to the governance, care, and service of the church with dedication and integrity of heart.",
       "contactLabel": "Connect",
       "members": [
         {
-          "role": "Lead Pastor",
-          "name": "Ps. Samuel Morales",
-          "bio": "“Our passion is that you experience God's real love and walk in purpose every single day.”"
+          "role": "Leadership & Governance",
+          "name": "Board of Officers"
         },
         {
-          "role": "Associate Pastor",
-          "name": "Ps. Elena de Morales",
-          "bio": "“Building healthy, praying families is the foundation of a living and reconciled church.”"
-        },
-        {
-          "role": "Worship & Arts",
-          "name": "Ps. David Restrepo",
-          "bio": "“Worshipping in spirit and in truth opens the doors for the manifestation of God's power.”"
-        },
-        {
-          "role": "Discipleship & Kids",
-          "name": "Dr. Claudia Varela",
-          "bio": "“Intentionally shaping the next generation is the greatest legacy of love.”"
+          "role": "Congregational Care",
+          "name": "Ministry & Service Team"
         }
       ]
     }

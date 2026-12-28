@@ -238,7 +238,7 @@
       "quoteBox": {
         "label": "Un principio de gracia",
         "quote": "“Creemos firmemente que Dios desea algo PARA TI, no demandar algo DE TI.”",
-        "description": "Nos enfocamos en nutrir tu espíritu, sanar tus heridas y guiar tus pasos a través de las Escrituras, libres de ataduras legalistas y llenos del poder del Espíritu Santo."
+        "description": "Nos enfocamos en nutrir tu espíritu, sanar tus heridas y guiar tus pasos a través de las Escrituras, libres de ataduras y llenos del poder del Espíritu Santo."
       },
       "cards": [
         {
@@ -352,30 +352,18 @@
       ]
     },
     "leadership": {
-      "eyebrow": "Corazón pastoral · Servicio desinteresado",
-      "title": "Nuestro Equipo Pastoral y Liderazgo",
-      "subtitle": "Líderes consagrados a pastorear, equipar y servir a la congregación con dedicación e integridad de corazón.",
+      "eyebrow": "Liderazgo y servicio · Compromiso con la congregación",
+      "title": "Nuestra Junta de Oficiales",
+      "subtitle": "Hombres y mujeres consagrados al gobierno, cuidado y servicio de la iglesia con dedicación e integridad de corazón.",
       "contactLabel": "Contactar",
       "members": [
         {
-          "role": "Pastor Principal",
-          "name": "Pr. Samuel Morales",
-          "bio": "“Nuestra pasión es que experimentes el amor real de Dios y camines con propósito cada día.”"
+          "role": "Liderazgo y Gobierno",
+          "name": "Junta de Oficiales"
         },
         {
-          "role": "Pastora Asociada",
-          "name": "Pra. Elena de Morales",
-          "bio": "“Construir familias sanas y orantes es el cimiento de una iglesia viva y reconciliada.”"
-        },
-        {
-          "role": "Alabanza y Adoración",
-          "name": "Pr. David Restrepo",
-          "bio": "“Adorar en espíritu y en verdad abre las puertas para la manifestación del poder de Dios.”"
-        },
-        {
-          "role": "Discipulado y Niños",
-          "name": "Dra. Claudia Varela",
-          "bio": "“Formar intencionalmente a la próxima generación es el mayor legado de amor.”"
+          "role": "Acompañamiento Congregacional",
+          "name": "Equipo de Servicio y Ministerio"
         }
       ]
     }
