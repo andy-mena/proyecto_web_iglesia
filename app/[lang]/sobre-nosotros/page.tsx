@@ -8,7 +8,7 @@ import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const ABOUT_IMAGES = {
   hero: "/images/footer_1.webp",
-  beliefLogo: "/logo.png",
+  beliefLogo: "/logo.svg",
   historyPhoto: "/images/about.webp",
   teams: ["/images/equipo_1.webp", "/images/equipo_2.webp"],
 } as const;
@@ -56,7 +56,7 @@ export default async function SobreNosotrosPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority={true}
+          preload
           fetchPriority="high"
         />
         <div
@@ -68,13 +68,13 @@ export default async function SobreNosotrosPage({
           <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
             <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt={dict.nav.churchName}
                 width={380}
-                height={155}
+                height={243}
+                unoptimized
+                loading="eager"
                 className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
-                priority={true}
-                fetchPriority="high"
               />
             </div>
 
@@ -150,7 +150,8 @@ export default async function SobreNosotrosPage({
                 src={ABOUT_IMAGES.beliefLogo}
                 alt={dict.nav.churchName}
                 width={380}
-                height={155}
+                height={243}
+                unoptimized
                 loading="lazy"
                 decoding="async"
                 className="h-auto w-full object-contain"
@@ -290,7 +291,7 @@ export default async function SobreNosotrosPage({
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy-deep">
                   <Image
                     src={ABOUT_IMAGES.teams[index % ABOUT_IMAGES.teams.length]}
-                    alt={member.name}
+                    alt={member.photoAlt}
                     fill
                     loading="lazy"
                     decoding="async"

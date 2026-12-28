@@ -43,9 +43,9 @@ export async function generateMetadata({
       description: dict.metadata.description,
       images: [
         {
-          url: "/logo.png",
-          width: 380,
-          height: 155,
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
           alt: dict.metadata.title,
         },
       ],
@@ -54,7 +54,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: dict.metadata.title,
       description: dict.metadata.description,
-      images: ["/logo.png"],
+      images: ["/og-image.png"],
     },
     robots: {
       index: true,

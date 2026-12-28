@@ -223,13 +223,13 @@ export default function Navbar({ lang, dict }: NavbarProps) {
             className="flex items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
           >
             <Image
-              src="/logo.png"
+              src="/logo.svg"
               alt={dict.nav.churchName}
-              width={380}
-              height={155}
+              width={157}
+              height={100}
+              unoptimized
               loading="lazy"
               decoding="async"
-              sizes="100px"
               className="h-10 w-auto object-contain"
             />
           </Link>

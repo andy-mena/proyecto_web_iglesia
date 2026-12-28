@@ -22,7 +22,7 @@ const HOME_IMAGES = {
     "/images/damas.webp",
   ],
   verseBanner:
-    "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1920&q=80",
+    "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1920&q=80&fm=webp",
   gallery: [
     "/images/footer_1.webp",
     "/images/footer_2.webp",
@@ -63,7 +63,7 @@ export default async function HomePage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority={true}
+          preload
           fetchPriority="high"
         />
         <div
@@ -77,13 +77,13 @@ export default async function HomePage({
 
             <div className="relative mx-auto hidden md:mx-0 md:inline-block">
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt={dict.nav.churchName}
                 width={380}
-                height={155}
+                height={243}
+                unoptimized
+                loading="eager"
                 className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
-                priority={true}
-                fetchPriority="high"
               />
             </div>
 
@@ -179,7 +179,7 @@ export default async function HomePage({
                     fill
                     loading="lazy"
                     decoding="async"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />
                   <div
@@ -228,7 +228,7 @@ export default async function HomePage({
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-6 md:grid-cols-3">
           {ministries.cards.map((ministry, index) => (
             <ScrollReveal key={ministry.id} delay={index * 100}>
-              <article className="group relative flex aspect-[4/4] flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:aspect-square">
+              <article className="group relative flex aspect-square flex-col items-center justify-center overflow-hidden rounded-lg p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <Image
                   src={
                     HOME_IMAGES.ministries[
@@ -239,7 +239,7 @@ export default async function HomePage({
                   fill
                   loading="lazy"
                   decoding="async"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                 />
                 <div

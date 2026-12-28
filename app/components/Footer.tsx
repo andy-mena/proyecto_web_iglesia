@@ -29,13 +29,13 @@ export default function Footer({ lang, dict }: FooterProps) {
             className="inline-block rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
           >
             <Image
-              src="/logo.png"
+              src="/logo.svg"
               alt={dict.footer.churchName}
               width={220}
-              height={90}
+              height={141}
+              unoptimized
               loading="lazy"
               decoding="async"
-              sizes="220px"
               className="h-auto w-[220px]"
             />
           </Link>

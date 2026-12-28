@@ -22,6 +22,18 @@ export const metadata: Metadata = {
   title: "Iglesia Cristiana del Dios Vivo",
   description:
     "Sitio web oficial de la Iglesia Cristiana del Dios Vivo. Conoce nuestros eventos, ministerios y prédicas.",
+  icons: {
+    icon: [
+      { url: "/logo.svg", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png", type: "image/png", sizes: "96x96" },
+    ],
+    shortcut: "/logo.svg",
+    apple: {
+      url: "/apple-touch-icon.png",
+      sizes: "180x180",
+      type: "image/png",
+    },
+  },
 };
 
 export default function RootLayout({

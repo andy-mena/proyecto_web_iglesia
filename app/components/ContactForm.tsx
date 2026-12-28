@@ -1,5 +1,6 @@
 "use client";
 
+import { Mail, MessageCircle, Users } from "lucide-react";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import type { Dictionary, Locale } from "@/lib/i18n";
@@ -105,15 +106,32 @@ export default function ContactForm({ lang, dict }: ContactFormProps) {
 
   return (
     <div className="rounded-xl border border-border-subtle bg-white p-6 shadow-sm md:p-10">
-      <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
-        {dict.eyebrow}
-      </p>
-      <h2 className="mt-2 font-heading text-2xl font-bold tracking-tight text-navy-deep md:text-3xl">
-        {dict.title}
-      </h2>
-      <p className="mt-3 font-sans text-sm leading-relaxed text-gray-600 md:text-base">
-        {dict.subtitle}
-      </p>
+      <div className="flex flex-col items-center text-center md:items-start md:text-left">
+        <div
+          aria-hidden="true"
+          className="mb-4 flex items-center -space-x-2.5"
+        >
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold-warm/30 bg-[#FEF9EE] text-gold-hover ring-2 ring-white">
+            <Users className="h-4 w-4" strokeWidth={2} />
+          </span>
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold-warm/35 bg-gold-warm/15 text-gold-warm ring-2 ring-white">
+            <Mail className="h-4 w-4" strokeWidth={2} />
+          </span>
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-navy-deep bg-navy-deep text-gold-warm ring-2 ring-white">
+            <MessageCircle className="h-4 w-4" strokeWidth={2} />
+          </span>
+        </div>
+
+        <p className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
+          {dict.eyebrow}
+        </p>
+        <h2 className="mt-2 font-heading text-2xl font-bold tracking-tight text-navy-deep md:text-3xl">
+          {dict.title}
+        </h2>
+        <p className="mt-3 font-sans text-sm leading-relaxed text-gray-600 md:text-base">
+          {dict.subtitle}
+        </p>
+      </div>
 
       {status === "success" ? (
         <div

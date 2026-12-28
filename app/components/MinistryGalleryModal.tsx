@@ -149,7 +149,8 @@ function MinistryGalleryModalContent({
               fill
               sizes="(max-width: 768px) 92vw, 80vw"
               className="object-contain"
-              priority
+              loading="eager"
+              fetchPriority="high"
             />
           </div>
 

@@ -359,11 +359,13 @@
       "members": [
         {
           "role": "Leadership & Governance",
-          "name": "Board of Officers"
+          "name": "Board of Officers",
+          "photoAlt": "Members of the Board of Officers of Iglesia Cristiana del Dios Vivo gathered in the sanctuary"
         },
         {
           "role": "Congregational Care",
-          "name": "Ministry & Service Team"
+          "name": "Ministry & Service Team",
+          "photoAlt": "Ministry and Service Team of Iglesia Cristiana del Dios Vivo serving the congregation"
         }
       ]
     }

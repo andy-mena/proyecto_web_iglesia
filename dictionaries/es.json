@@ -359,11 +359,13 @@
       "members": [
         {
           "role": "Liderazgo y Gobierno",
-          "name": "Junta de Oficiales"
+          "name": "Junta de Oficiales",
+          "photoAlt": "Integrantes de la Junta de Oficiales de la Iglesia Cristiana del Dios Vivo reunidos en el santuario"
         },
         {
           "role": "Acompañamiento Congregacional",
-          "name": "Equipo de Servicio y Ministerio"
+          "name": "Equipo de Servicio y Ministerio",
+          "photoAlt": "Equipo de Servicio y Ministerio de la Iglesia Cristiana del Dios Vivo sirviendo a la congregación"
         }
       ]
     }

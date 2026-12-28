@@ -54,7 +54,7 @@ export default async function SoyNuevoPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority={true}
+          preload
           fetchPriority="high"
         />
         <div
@@ -66,13 +66,13 @@ export default async function SoyNuevoPage({
           <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
             <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt={dict.nav.churchName}
                 width={380}
-                height={155}
+                height={243}
+                unoptimized
+                loading="eager"
                 className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
-                priority={true}
-                fetchPriority="high"
               />
             </div>
 

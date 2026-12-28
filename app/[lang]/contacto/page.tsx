@@ -53,7 +53,7 @@ export default async function ContactoPage({
           fill
           sizes="100vw"
           className="object-cover object-center"
-          priority={true}
+          preload
           fetchPriority="high"
         />
         <div
@@ -63,6 +63,18 @@ export default async function ContactoPage({
 
         <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
           <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
+            <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
+              <Image
+                src="/logo.svg"
+                alt={dict.nav.churchName}
+                width={380}
+                height={243}
+                unoptimized
+                loading="eager"
+                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
+              />
+            </div>
+
             <h1 className="font-heading text-3xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-5xl">
               {hero.title}
             </h1>
