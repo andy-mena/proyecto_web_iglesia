@@ -358,12 +358,10 @@
       "contactLabel": "Contactar",
       "members": [
         {
-          "role": "Liderazgo y Gobierno",
           "name": "Liderazgo y gobierno",
           "photoAlt": "Liderazgo y gobierno 1 — Integrantes de la Junta de Oficiales de la Iglesia Cristiana del Dios Vivo reunidos en el santuario"
         },
         {
-          "role": "Acompañamiento Congregacional",
           "name": "Liderazgo y gobierno",
           "photoAlt": "Liderazgo y gobierno 2 — Equipo de Servicio y Ministerio de la Iglesia Cristiana del Dios Vivo sirviendo a la congregación"
         }

@@ -252,64 +252,40 @@ export default async function SobreNosotrosPage({
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
-            {leadership.members.map((member, index) => {
-              const normalizeLabel = (value: string) =>
-                value
-                  .trim()
-                  .toLowerCase()
-                  .replace(/&/g, "and")
-                  .replace(/\s+/g, " ");
-              const showRoleSubtitle =
-                member.role.trim().length > 0 &&
-                normalizeLabel(member.role) !== normalizeLabel(member.name);
+            {leadership.members.map((member, index) => (
+              <article
+                key={`${member.name}-${index}`}
+                className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]"
+              >
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy-deep">
+                  <Image
+                    src={ABOUT_IMAGES.teams[index % ABOUT_IMAGES.teams.length]}
+                    alt={member.photoAlt}
+                    fill
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover object-center"
+                  />
+                </div>
 
-              return (
-                <article
-                  key={`${member.name}-${index}`}
-                  className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]"
-                >
-                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy-deep">
-                    <Image
-                      src={ABOUT_IMAGES.teams[index % ABOUT_IMAGES.teams.length]}
-                      alt={member.photoAlt}
-                      fill
-                      loading="lazy"
-                      decoding="async"
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover object-center"
-                    />
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent"
-                    />
-                    <span className="absolute bottom-3 left-3 rounded bg-navy-deep/85 px-2.5 py-1 font-heading text-[10px] font-bold uppercase tracking-[0.08em] text-gold-warm backdrop-blur-sm">
-                      {member.role}
-                    </span>
+                <div className="flex flex-1 flex-col items-center justify-between p-6 text-center md:items-start md:text-left">
+                  <div>
+                    <h3 className="font-heading text-xl font-bold text-navy-deep">
+                      {member.name}
+                    </h3>
                   </div>
-
-                  <div className="flex flex-1 flex-col items-center justify-between p-6 text-center md:items-start md:text-left">
-                    <div>
-                      <h3 className="font-heading text-xl font-bold text-navy-deep">
-                        {member.name}
-                      </h3>
-                      {showRoleSubtitle && (
-                        <p className="mt-1 font-heading text-xs font-semibold uppercase tracking-[0.08em] text-gold-hover">
-                          {member.role}
-                        </p>
-                      )}
-                    </div>
-                    <div className="mt-5 w-full border-t border-border-subtle pt-4">
-                      <Link
-                        href={`/${lang}/contacto`}
-                        className="inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors hover:text-crimson-hover"
-                      >
-                        {leadership.contactLabel} →
-                      </Link>
-                    </div>
+                  <div className="mt-5 w-full border-t border-border-subtle pt-4">
+                    <Link
+                      href={`/${lang}/contacto`}
+                      className="inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.06em] text-crimson-primary transition-colors hover:text-crimson-hover"
+                    >
+                      {leadership.contactLabel} →
+                    </Link>
                   </div>
-                </article>
-              );
-            })}
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>
