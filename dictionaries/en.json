@@ -228,7 +228,7 @@
   "aboutPage": {
     "hero": {
       "title": "About Us",
-      "subtitle": "Discover our story, our faith, and the purpose God has placed in our hearts as a spiritual family.",
+      "subtitle": "Discover our story, our faith, and the purpose God has placed in our hearts as a spiritual family. From our humble beginnings, we have walked by His grace, serving with love and equipping every generation to follow Jesus.",
       "photoAlt": "Congregation gathered in fellowship and worship"
     },
     "belief": {
@@ -469,7 +469,7 @@
         "phoneLabel": "Phone:",
         "phoneValue": "(732) 745-5853",
         "emailLabel": "Email:",
-        "emailValue": "oracion@diosvivo.org"
+        "emailValue": "Iglesiadeldiosvivo.secretaria@gmail.com"
       }
     },
     "openDoorsCard": {
@@ -709,7 +709,7 @@
         "body": "If you would like to request the correction or deletion of a message you previously submitted, please write to our official email address with your request:"
       }
     ],
-    "contactEmail": "oracion@diosvivo.org",
+    "contactEmail": "Iglesiadeldiosvivo.secretaria@gmail.com",
     "backToContact": "Back to Contact & Prayer"
   },
   "notFound": {

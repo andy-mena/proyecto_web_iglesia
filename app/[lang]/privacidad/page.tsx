@@ -85,7 +85,7 @@ export default async function PrivacidadPage({
               />
             </div>
 
-            <h1 className="font-heading text-3xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-5xl">
+            <h1 className="font-heading text-2xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-5xl">
               {title}
             </h1>
 

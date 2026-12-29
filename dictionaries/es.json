@@ -228,7 +228,7 @@
   "aboutPage": {
     "hero": {
       "title": "Sobre Nosotros",
-      "subtitle": "Conoce nuestra historia, nuestra fe y el propósito que Dios ha puesto en nuestro corazón como familia espiritual.",
+      "subtitle": "Conoce nuestra historia, nuestra fe y el propósito que Dios ha puesto en nuestro corazón como familia espiritual. Desde nuestros humildes comienzos caminamos guiados por Su gracia, sirviendo con amor y equipando a cada generación para seguir a Jesús.",
       "photoAlt": "Congregación reunida en comunión y adoración"
     },
     "belief": {
@@ -469,7 +469,7 @@
         "phoneLabel": "Teléfono:",
         "phoneValue": "(732) 745-5853",
         "emailLabel": "Email:",
-        "emailValue": "oracion@diosvivo.org"
+        "emailValue": "Iglesiadeldiosvivo.secretaria@gmail.com"
       }
     },
     "openDoorsCard": {
@@ -709,7 +709,7 @@
         "body": "Si deseas solicitar la corrección o eliminación de un mensaje que hayas enviado anteriormente, escríbenos a nuestro correo oficial indicando tu solicitud:"
       }
     ],
-    "contactEmail": "oracion@diosvivo.org",
+    "contactEmail": "Iglesiadeldiosvivo.secretaria@gmail.com",
     "backToContact": "Volver a Contacto y Oración"
   },
   "notFound": {

@@ -23,7 +23,7 @@ export default function Footer({ lang, dict }: FooterProps) {
     <footer className="border-t border-white/10 bg-navy-deep text-white">
       <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-10 px-4 py-12 sm:grid-cols-2 md:px-8 md:py-16 lg:grid-cols-12">
         {/* Columna 1: Logo, Identidad y Redes */}
-        <div className="lg:col-span-4">
+        <div className="flex flex-col items-center text-center md:items-start md:text-left lg:col-span-4">
           <Link
             href={`/${lang}`}
             className="inline-block rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-warm"
@@ -40,11 +40,11 @@ export default function Footer({ lang, dict }: FooterProps) {
             />
           </Link>
 
-          <p className="mt-4 max-w-sm font-sans text-sm leading-relaxed text-gray-300">
+          <p className="mx-auto mt-4 max-w-sm font-sans text-sm leading-relaxed text-gray-300 md:mx-0">
             {dict.footer.tagline}
           </p>
 
-          <div className="mt-6 flex items-center gap-3">
+          <div className="mt-6 flex items-center justify-center gap-3 md:justify-start">
             <a
               href="https://facebook.com"
               target="_blank"
@@ -103,7 +103,7 @@ export default function Footer({ lang, dict }: FooterProps) {
         </div>
 
         {/* Columna 2: Navegación */}
-        <div className="lg:col-span-2">
+        <div className="flex flex-col items-center text-center md:items-start md:text-left lg:col-span-2">
           <h2 className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
             {dict.footer.navigationTitle}
           </h2>
@@ -122,7 +122,7 @@ export default function Footer({ lang, dict }: FooterProps) {
         </div>
 
         {/* Columna 3: Horarios y Sede */}
-        <div className="lg:col-span-3">
+        <div className="flex flex-col items-center text-center md:items-start md:text-left lg:col-span-3">
           <h2 className="font-heading text-xs font-bold uppercase tracking-[0.1em] text-gold-warm">
             {dict.footer.visitTitle}
           </h2>
@@ -163,8 +163,8 @@ export default function Footer({ lang, dict }: FooterProps) {
         </div>
 
         {/* Columna 4: Peticiones de Oración */}
-        <div className="lg:col-span-3">
-          <div className="flex items-center gap-2">
+        <div className="flex flex-col items-center text-center md:items-start md:text-left lg:col-span-3">
+          <div className="flex items-center justify-center gap-2 md:justify-start">
             <svg
               aria-hidden="true"
               viewBox="0 0 24 24"
@@ -203,10 +203,10 @@ export default function Footer({ lang, dict }: FooterProps) {
 
       {/* Barra inferior */}
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-3 px-4 py-6 text-xs text-gray-400 sm:flex-row md:px-8">
+        <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-3 px-4 py-6 text-center text-xs text-gray-400 sm:flex-row md:px-8 md:text-left">
           <p>© 2026 {dict.footer.copyright}</p>
 
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-5 md:justify-start">
             <Link
               href={`/${lang}/contacto`}
               className="transition-colors hover:text-white"

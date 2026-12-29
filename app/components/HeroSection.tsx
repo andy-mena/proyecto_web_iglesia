@@ -34,7 +34,7 @@ export default function HeroSection({
 }: HeroSectionProps) {
   const TitleTag = titleAs;
   const titleClasses =
-    "font-heading text-3xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-4xl";
+    "font-heading text-2xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-4xl";
 
   return (
     <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[640px] md:items-start md:pt-36 md:pb-20 lg:min-h-[680px] lg:pt-40">
