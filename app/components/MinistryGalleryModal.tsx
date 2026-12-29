@@ -9,10 +9,15 @@ export interface GalleryModalLabels {
   nextLabel: string;
 }
 
+export interface GalleryImageItem {
+  src: string;
+  caption?: string;
+}
+
 interface MinistryGalleryModalProps {
   isOpen: boolean;
   onClose: () => void;
-  images: string[];
+  images: GalleryImageItem[];
   initialIndex?: number;
   title: string;
   altText: string;
@@ -21,7 +26,7 @@ interface MinistryGalleryModalProps {
 
 interface ModalContentProps {
   onClose: () => void;
-  images: string[];
+  images: GalleryImageItem[];
   initialIndex: number;
   title: string;
   altText: string;
@@ -144,8 +149,8 @@ function MinistryGalleryModalContent({
             className="relative mx-12 h-[60vh] w-full max-w-4xl sm:mx-16 sm:h-[75vh]"
           >
             <Image
-              src={currentImage}
-              alt={`${altText} (${safeIndex + 1} / ${images.length})`}
+              src={currentImage.src}
+              alt={`${currentImage.caption ? `${currentImage.caption} — ` : ""}${altText} (${safeIndex + 1} / ${images.length})`}
               fill
               sizes="(max-width: 768px) 92vw, 80vw"
               className="object-contain"
@@ -182,17 +187,24 @@ function MinistryGalleryModalContent({
           </button>
         </div>
 
-        {/* Pie discreto con título y contador */}
+        {/* Pie discreto con subtítulo opcional, título y contador */}
         <div
           onClick={(e) => e.stopPropagation()}
-          className="mt-3 flex max-w-full items-center gap-4 rounded-lg border border-white/15 bg-navy-deep/85 px-4 py-2 text-white shadow-md"
+          className="mt-3 flex max-w-2xl flex-col items-center gap-1.5 rounded-lg border border-white/15 bg-navy-deep/85 px-4 py-2.5 text-center text-white shadow-md sm:px-6"
         >
-          <p className="truncate font-heading text-xs font-semibold text-gold-warm sm:text-sm">
-            {title}
-          </p>
-          <span className="shrink-0 font-sans text-xs font-medium tracking-wider text-gray-200">
-            {safeIndex + 1} / {images.length}
-          </span>
+          {currentImage.caption && (
+            <p className="font-sans text-sm font-medium leading-snug text-white sm:text-base">
+              {currentImage.caption}
+            </p>
+          )}
+          <div className="flex max-w-full items-center justify-center gap-3">
+            <p className="truncate font-heading text-xs font-semibold text-gold-warm sm:text-sm">
+              {title}
+            </p>
+            <span className="shrink-0 font-sans text-xs font-medium tracking-wider text-gray-200">
+              {safeIndex + 1} / {images.length}
+            </span>
+          </div>
         </div>
       </div>
     </div>

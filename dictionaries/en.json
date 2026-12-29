@@ -561,6 +561,14 @@
         "nextLabel": "Next photo",
         "openImageLabel": "Open photo gallery"
       },
+      "galleryCaptions": {
+        "missionElSalvador": "Living God Christian Church in El Salvador",
+        "missionAcapulco": "Living God Christian Church in Acapulco, Mexico",
+        "missionOmetepec": "Living God Christian Church in Ometepec, Mexico",
+        "missionOaxaca": "Living God Christian Church in Oaxaca, Mexico",
+        "missionMonterrey": "Living God Christian Church in Monterrey, Mexico",
+        "missionHonduras": "Living God Christian Church in Honduras"
+      },
       "items": [
         {
           "id": "misiones",
@@ -571,7 +579,7 @@
           "subtitle": "",
           "description": [
             "We believe the church is not a place we come to, but the Body of Christ going out to meet others. At Iglesia Cristiana del Dios Vivo, missions are the heartbeat of our church.",
-            "We have obeyed Jesus' call to share His powerful Gospel and His love, both in our neighborhood and among the nations. For this reason, we are grateful to God for allowing us to carry His Gospel and His love to other countries (such as Mexico, Honduras, and El Salvador), and we thank Him for the other nations to which He will allow us to bring His Gospel and His love."
+            "We have obeyed Jesus' call to share His powerful Gospel and His love, both in our neighborhood and among the nations. For this reason, we are grateful to God for allowing us to carry His Gospel, His love, and plant churches in other countries such as:"
           ],
           "photoAlt": "Department of Missions gathered in fellowship and unity in front of the prayer altar"
         },

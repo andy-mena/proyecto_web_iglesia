@@ -561,6 +561,14 @@
         "nextLabel": "Foto siguiente",
         "openImageLabel": "Abrir galería de fotos"
       },
+      "galleryCaptions": {
+        "missionElSalvador": "Iglesia Cristiana del Dios vivo en El Salvador",
+        "missionAcapulco": "Iglesia Cristiana del Dios vivo en Acapulco, México",
+        "missionOmetepec": "Iglesia Cristiana del Dios vivo en Ometepec, México",
+        "missionOaxaca": "Iglesia Cristiana del Dios vivo en Oaxaca, México",
+        "missionMonterrey": "Iglesia Cristiana del Dios vivo en Monterrey, México",
+        "missionHonduras": "Iglesia Cristiana del Dios vivo en Honduras"
+      },
       "items": [
         {
           "id": "misiones",
@@ -571,7 +579,7 @@
           "subtitle": "",
           "description": [
             "Nosotros creemos que la iglesia no es un lugar al que venimos, sino el Cuerpo de Cristo que sale al encuentro de los demás. En La Iglesia Cristiana del Dios Vivo, las misiones son el latido de nuestro corazón.",
-            "Hemos obedecido el llamado de Jesús de compartir su poderoso Evangelio y su amor, tanto en nuestro vecindario como en las naciones. Por ello, estamos agradecidos con Dios por habernos permitido llevar su Evangelio y su amor a otros países (como México, Honduras y El Salvador) y le damos gracias por los otros países a los que nos permitirá llevar su Evangelio y su amor."
+            "Hemos obedecido el llamado de Jesús de compartir su poderoso Evangelio y su amor, tanto en nuestro vecindario como en las naciones. Por ello, estamos agradecidos con Dios por habernos permitido llevar su Evangelio, su amor y plantar iglesias en otros países como:"
           ],
           "photoAlt": "Departamento de Misiones reunido en comunión y fraternidad frente al altar de oración"
         },

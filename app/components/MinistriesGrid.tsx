@@ -3,7 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import MinistryGalleryModal from "@/app/components/MinistryGalleryModal";
+import MinistryGalleryModal, {
+  type GalleryImageItem,
+} from "@/app/components/MinistryGalleryModal";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import type { Dictionary, Locale } from "@/lib/i18n";
 
@@ -17,36 +19,47 @@ interface MinistriesGridProps {
 interface ActiveGallery {
   title: string;
   altText: string;
-  images: string[];
+  images: GalleryImageItem[];
+}
+
+type GalleryCaptionKey = keyof MinistriesCatalogDict["galleryCaptions"];
+
+interface MinistryGalleryConfigItem {
+  src: string;
+  captionKey?: GalleryCaptionKey;
 }
 
 const DEFAULT_MINISTRY_IMAGE = "/images/footer_3.webp";
 
-const MINISTRY_GALLERIES: Record<string, string[]> = {
+const MINISTRY_GALLERIES: Record<string, MinistryGalleryConfigItem[]> = {
   misiones: [
-    "/images/footer_5.webp",
-    "/images/ministries/mission/1.webp",
-    "/images/ministries/mission/2.webp",
-    "/images/ministries/mission/3.webp",
-    "/images/ministries/mission/4.webp",
-    "/images/ministries/mission/5.webp",
+    { src: "/images/ministries/mission/01.webp", captionKey: "missionElSalvador" },
+    { src: "/images/ministries/mission/02.webp", captionKey: "missionElSalvador" },
+    { src: "/images/ministries/mission/03.webp", captionKey: "missionAcapulco" },
+    { src: "/images/ministries/mission/04.webp", captionKey: "missionAcapulco" },
+    { src: "/images/ministries/mission/05.webp", captionKey: "missionOmetepec" },
+    { src: "/images/ministries/mission/06.webp", captionKey: "missionOmetepec" },
+    { src: "/images/ministries/mission/07.webp", captionKey: "missionOaxaca" },
+    { src: "/images/ministries/mission/08.webp", captionKey: "missionOaxaca" },
+    { src: "/images/ministries/mission/09.webp", captionKey: "missionMonterrey" },
+    { src: "/images/ministries/mission/10.webp", captionKey: "missionMonterrey" },
+    { src: "/images/ministries/mission/11.webp", captionKey: "missionHonduras" },
+    { src: "/images/ministries/mission/12.webp", captionKey: "missionHonduras" },
   ],
-  caballeros: ["/images/ministro_caballeros.webp"],
-  damas: ["/images/damas.webp"],
-  educacion: ["/images/ministro_cristiana.webp"],
-  evangelismo: ["/images/evangelismo.webp"],
+  caballeros: [{ src: "/images/ministro_caballeros.webp" }],
+  damas: [{ src: "/images/damas.webp" }],
+  educacion: [{ src: "/images/ministro_cristiana.webp" }],
+  evangelismo: [{ src: "/images/evangelismo.webp" }],
   jovenes: [
-    "/images/ministro_jovenes.webp",
-    "/images/ministries/youth/1.webp",
-    "/images/ministries/youth/2.webp",
-
-
+    { src: "/images/ministro_jovenes.webp" },
+    { src: "/images/ministries/youth/1.webp" },
+    { src: "/images/ministries/youth/2.webp" },
   ],
-  prisiones: ["/images/prisiones.webp"],
+  prisiones: [{ src: "/images/prisiones.webp" }],
   ninos: [
-    "/images/ministro_kids.webp",
-    "/images/ministries/children/2.webp",
-    "/images/ministries/children/3.webp",
+    { src: "/images/ministro_kids.webp" },
+    { src: "/images/ministries/children/2.webp" },
+    { src: "/images/ministries/children/3.webp" },
   ],
 };
 
@@ -108,8 +121,15 @@ export default function MinistriesGrid({ lang, dict }: MinistriesGridProps) {
         {/* Cuadrícula de Ministerios */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
           {filteredItems.map((item, index) => {
-            const galleryImages = MINISTRY_GALLERIES[item.id] ?? [];
-            const mainImage = galleryImages[0] ?? DEFAULT_MINISTRY_IMAGE;
+            const galleryImages: GalleryImageItem[] = (
+              MINISTRY_GALLERIES[item.id] ?? []
+            ).map((entry) => ({
+              src: entry.src,
+              caption: entry.captionKey
+                ? dict.galleryCaptions[entry.captionKey]
+                : undefined,
+            }));
+            const mainImage = galleryImages[0]?.src ?? DEFAULT_MINISTRY_IMAGE;
             const hasGallery = galleryImages.length > 0;
 
             const openGallery = () => {
