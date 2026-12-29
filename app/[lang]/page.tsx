@@ -67,6 +67,7 @@ export default async function HomePage({
         srOnlyTitle={dict.nav.churchName}
         ctaLabel={hero.cta}
         ctaHref={`/${lang}/soy-nuevo`}
+        showLogo={false}
       />
 
       {/* 2. Sección de Bienvenida Oficial */}

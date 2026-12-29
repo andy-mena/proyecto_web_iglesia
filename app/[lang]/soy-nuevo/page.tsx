@@ -8,7 +8,8 @@ import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
 
 const NEW_HERE_IMAGES = {
-  hero: "/images/ministro_cristiana.webp",
+  hero: "/images/imnew.webp",
+  heroMobile: "/images/imnewmobile.webp",
   welcomePhoto: "/images/footer_2.webp",
 } as const;
 
@@ -50,10 +51,15 @@ export default async function SoyNuevoPage({
       {/* Hero centrado y simétrico */}
       <HeroSection
         imageSrc={NEW_HERE_IMAGES.hero}
+        mobileImageSrc={NEW_HERE_IMAGES.heroMobile}
         imageAlt={hero.photoAlt}
         churchName={dict.nav.churchName}
         title={hero.title}
         description={hero.subtitle}
+        showLogo={false}
+        bgPositionClass="object-top md:object-[50%_80%]"
+        mobileSectionClass="min-h-[600px] items-end pt-44 pb-24 sm:pb-28"
+        contentOffsetClass="md:pt-12 lg:pt-14"
       />
 
       {/* Sección 1: ¿Qué Esperar? + Horarios de Celebración */}

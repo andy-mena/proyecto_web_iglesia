@@ -84,7 +84,10 @@ export default function Navbar({ lang, dict }: NavbarProps) {
   }, [isMenuOpen]);
 
   const normalizedPath = pathname ? pathname.replace(/\/$/, "") : "";
-  const isLightVariant = normalizedPath !== "" && normalizedPath !== `/${lang}`;
+  const isLightVariant =
+    normalizedPath !== "" &&
+    normalizedPath !== `/${lang}` &&
+    normalizedPath !== `/${lang}/contacto`;
 
   const isActive = (href: string, exact: boolean) => {
     const normalized = (pathname ?? "").replace(/\/$/, "") || "/";

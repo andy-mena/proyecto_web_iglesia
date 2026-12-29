@@ -52,6 +52,7 @@ export default async function ContactoPage({
         churchName={dict.nav.churchName}
         title={hero.title}
         description={hero.subtitle}
+        showLogo={false}
       />
 
       {/* Sección Principal de 2 Columnas */}

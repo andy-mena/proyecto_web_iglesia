@@ -6,6 +6,7 @@ const primaryButtonClasses =
 
 interface HeroSectionProps {
   imageSrc: string;
+  mobileImageSrc?: string;
   imageAlt: string;
   churchName: string;
   title: string;
@@ -14,6 +15,10 @@ interface HeroSectionProps {
   srOnlyTitle?: string;
   ctaLabel?: string;
   ctaHref?: string;
+  showLogo?: boolean;
+  bgPositionClass?: string;
+  contentOffsetClass?: string;
+  mobileSectionClass?: string;
 }
 
 /**
@@ -23,6 +28,7 @@ interface HeroSectionProps {
  */
 export default function HeroSection({
   imageSrc,
+  mobileImageSrc,
   imageAlt,
   churchName,
   title,
@@ -31,32 +37,71 @@ export default function HeroSection({
   srOnlyTitle,
   ctaLabel,
   ctaHref,
+  showLogo = true,
+  bgPositionClass = "object-center",
+  contentOffsetClass = "",
+  mobileSectionClass = "min-h-[480px] items-end pt-44 pb-10 sm:pb-12",
 }: HeroSectionProps) {
   const TitleTag = titleAs;
   const titleClasses =
     "font-heading text-2xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-4xl";
+  const desktopTopPaddingClasses = showLogo
+    ? "md:pt-24 lg:pt-28"
+    : "md:pt-36 lg:pt-40";
 
   return (
-    <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[640px] md:items-start md:pt-36 md:pb-20 lg:min-h-[680px] lg:pt-40">
-      <Image
-        src={imageSrc}
-        alt={imageAlt}
-        fill
-        sizes="100vw"
-        className="object-cover object-center"
-        preload
-        fetchPriority="high"
-      />
+    <section
+      className={`relative flex ${mobileSectionClass} overflow-hidden bg-navy-deep text-white md:min-h-[640px] md:items-start md:pb-20 lg:min-h-[680px] ${desktopTopPaddingClasses}`}
+    >
+      {mobileImageSrc ? (
+        <>
+          <Image
+            src={mobileImageSrc}
+            alt={imageAlt}
+            fill
+            sizes="(max-width: 767px) 100vw, 1px"
+            className={`block object-cover md:hidden ${bgPositionClass}`}
+            preload
+            fetchPriority="high"
+          />
+          <Image
+            src={imageSrc}
+            alt={imageAlt}
+            fill
+            sizes="(min-width: 768px) 100vw, 1px"
+            className={`hidden object-cover md:block ${bgPositionClass}`}
+            preload
+            fetchPriority="high"
+          />
+        </>
+      ) : (
+        <Image
+          src={imageSrc}
+          alt={imageAlt}
+          fill
+          sizes="100vw"
+          className={`object-cover ${bgPositionClass}`}
+          preload
+          fetchPriority="high"
+        />
+      )}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-black/65"
       />
 
       <div className="relative mx-auto w-full max-w-[1280px] px-4 md:px-8">
-        <div className="mx-auto flex max-w-3xl flex-col items-center justify-end text-center md:justify-start">
+        <div
+          className={`mx-auto flex max-w-3xl flex-col items-center justify-end text-center md:justify-start ${contentOffsetClass}`}
+        >
           {srOnlyTitle && <h1 className="sr-only">{srOnlyTitle}</h1>}
 
-          <div className="relative mx-auto hidden md:-mb-12 md:inline-block">
+          <div
+            aria-hidden={!showLogo || undefined}
+            className={`relative mx-auto hidden md:-mb-12 md:inline-block ${
+              showLogo ? "" : "invisible pointer-events-none select-none"
+            }`}
+          >
             <Image
               src="/logo.svg"
               alt={churchName}
