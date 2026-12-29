@@ -254,7 +254,7 @@ export default async function SobreNosotrosPage({
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
             {leadership.members.map((member, index) => (
               <article
-                key={member.name}
+                key={`${member.name}-${index}`}
                 className="flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-bg-canvas transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_6px_18px_rgba(0,0,0,0.07)]"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-navy-deep">
