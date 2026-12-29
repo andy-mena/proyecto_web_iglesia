@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import ContactForm from "@/app/components/ContactForm";
+import HeroSection from "@/app/components/HeroSection";
 import LazyMapEmbed from "@/app/components/LazyMapEmbed";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
@@ -45,46 +45,14 @@ export default async function ContactoPage({
 
   return (
     <>
-      {/* Hero con el mismo tono oscuro uniforme y comportamiento responsivo que Home, Soy Nuevo y Sobre Nosotros */}
-      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[520px] md:items-center md:pt-36 md:pb-20">
-        <Image
-          src={CONTACT_IMAGES.hero}
-          alt={hero.photoAlt}
-          fill
-          sizes="100vw"
-          className="object-cover object-center"
-          preload
-          fetchPriority="high"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/65"
-        />
-
-        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
-            <div className="relative mx-auto hidden md:mx-0 md:mb-6 md:inline-block">
-              <Image
-                src="/logo.svg"
-                alt={dict.nav.churchName}
-                width={380}
-                height={243}
-                unoptimized
-                loading="eager"
-                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
-              />
-            </div>
-
-            <h1 className="font-heading text-3xl italic font-semibold tracking-tight text-gold-warm sm:text-4xl md:text-5xl">
-              {hero.title}
-            </h1>
-
-            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 md:text-lg">
-              {hero.subtitle}
-            </p>
-          </div>
-        </div>
-      </section>
+      {/* Hero centrado y simétrico */}
+      <HeroSection
+        imageSrc={CONTACT_IMAGES.hero}
+        imageAlt={hero.photoAlt}
+        churchName={dict.nav.churchName}
+        title={hero.title}
+        description={hero.subtitle}
+      />
 
       {/* Sección Principal de 2 Columnas */}
       <section className="bg-bg-canvas py-16 md:py-24">

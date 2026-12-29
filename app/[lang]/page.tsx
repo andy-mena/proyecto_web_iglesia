@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import HeroSection from "@/app/components/HeroSection";
 import ScrollReveal from "@/app/components/ScrollReveal";
 import WelcomeSection from "@/app/components/WelcomeSection";
 import { getDictionary, isValidLocale } from "@/lib/i18n";
@@ -55,56 +56,18 @@ export default async function HomePage({
 
   return (
     <>
-      {/* 1. Hero Full-Bleed alineado al contenedor principal */}
-      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-navy-deep pt-44 pb-10 text-white sm:pb-12 md:min-h-[520px] md:items-center md:pt-36 md:pb-20">
-        <Image
-          src={HOME_IMAGES.hero}
-          alt={hero.photoAlt}
-          fill
-          sizes="100vw"
-          className="object-cover object-center"
-          preload
-          fetchPriority="high"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-black/65"
-        />
-
-        <div className="relative mx-auto w-full max-w-[1280px] px-4 md:my-auto md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-end text-center md:mx-0 md:items-start md:justify-center md:text-left">
-            <h1 className="sr-only">{dict.nav.churchName}</h1>
-
-            <div className="relative mx-auto hidden md:mx-0 md:inline-block">
-              <Image
-                src="/logo.svg"
-                alt={dict.nav.churchName}
-                width={380}
-                height={243}
-                unoptimized
-                loading="eager"
-                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
-              />
-            </div>
-
-            <p className="mt-5 font-heading text-xl italic leading-snug text-gold-warm md:text-2xl">
-              {hero.motto}
-            </p>
-            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 md:text-lg">
-              {hero.description}
-            </p>
-
-            <div className="mt-7 flex w-full justify-center md:w-auto md:justify-start">
-              <Link
-                href={`/${lang}/soy-nuevo`}
-                className={`${primaryButtonClasses} mx-auto md:mx-0`}
-              >
-                {hero.cta}
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 1. Hero Full-Bleed centrado y simétrico */}
+      <HeroSection
+        imageSrc={HOME_IMAGES.hero}
+        imageAlt={hero.photoAlt}
+        churchName={dict.nav.churchName}
+        title={hero.motto}
+        description={hero.description}
+        titleAs="p"
+        srOnlyTitle={dict.nav.churchName}
+        ctaLabel={hero.cta}
+        ctaHref={`/${lang}/soy-nuevo`}
+      />
 
       {/* 2. Sección de Bienvenida Oficial */}
       <WelcomeSection welcome={welcome} />

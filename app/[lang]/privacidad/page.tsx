@@ -56,7 +56,7 @@ export default async function PrivacidadPage({
 
   return (
     <>
-      <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[500px] md:pt-40 md:pb-24">
+      <section className="relative flex min-h-[440px] items-center overflow-hidden bg-navy-deep pt-32 pb-16 text-white md:min-h-[640px] md:pt-40 md:pb-24 lg:min-h-[680px]">
         <Image
           src="/images/footer_1.webp"
           alt={photoAlt}
@@ -72,8 +72,8 @@ export default async function PrivacidadPage({
         />
 
         <div className="relative mx-auto my-auto w-full max-w-[1280px] px-4 md:px-8">
-          <div className="mx-auto flex max-w-2xl flex-col items-center justify-center text-center md:mx-0 md:items-start md:text-left">
-            <div className="relative mx-auto mb-6 md:mx-0">
+          <div className="mx-auto flex max-w-3xl flex-col items-center justify-center text-center">
+            <div className="relative mx-auto -mb-6 inline-block md:-mb-12">
               <Image
                 src="/logo.svg"
                 alt={dict.nav.churchName}
@@ -81,7 +81,7 @@ export default async function PrivacidadPage({
                 height={243}
                 unoptimized
                 loading="eager"
-                className="relative mx-auto h-auto w-[260px] sm:w-[320px] md:mx-0 md:w-[380px]"
+                className="relative mx-auto h-auto w-[260px] drop-shadow-[0_2px_12px_rgba(255,255,255,0.45)] sm:w-[320px] md:w-[380px]"
               />
             </div>
 
@@ -89,7 +89,7 @@ export default async function PrivacidadPage({
               {title}
             </h1>
 
-            <p className="mt-3 max-w-xl font-sans text-base leading-relaxed text-gray-200 sm:text-lg">
+            <p className="mx-auto mt-2 max-w-2xl font-sans text-base leading-relaxed text-gray-200 sm:text-lg">
               <span className="font-semibold text-white">{lastUpdatedLabel}</span>{" "}
               {lastUpdatedValue}
             </p>
